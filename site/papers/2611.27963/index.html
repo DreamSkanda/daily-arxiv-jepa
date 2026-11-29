@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Non-penetrating World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="针对交互式视频世界模型中“物体穿透墙壁等障碍物”的物理违规问题进行首次研究 发现现有开源视频世界模型无法可靠防止此类穿透现象，但模型内部的 DiT 隐藏状态已经包含了预测碰撞所需的信息 提出 NoPeWorld 框架，利用冻结扩散变压器的隐藏状态训练轻量级预测头来检测不安全动作，并将其替换为最符合原始意图的安全动作" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Non-penetrating World Models</h1>
             <div class="detail-meta">2026-11-20 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.27963" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.27963" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.27963</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">针对交互式视频世界模型中“物体穿透墙壁等障碍物”的物理违规问题进行首次研究 发现现有开源视频世界模型无法可靠防止此类穿透现象，但模型内部的 DiT 隐藏状态已经包含了预测碰撞所需的信息 提出 NoPeWorld 框架，利用冻结扩散变压器的隐藏状态训练轻量级预测头来检测不安全动作，并将其替换为最符合原始意图的安全动作</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Learning &amp; Generation Lab, The Hong Kong Polytechni…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">针对交互式视频世界模型中“物体穿透墙壁等障碍物”的物理违规问题进行首次研究</p>
+  <ul class="reading-intro-points"><li>针对交互式视频世界模型中“物体穿透墙壁等障碍物”的物理违规问题进行首次研究</li><li>发现现有开源视频世界模型无法可靠防止此类穿透现象，但模型内部的 DiT 隐藏状态已经包含了预测碰撞所需的信息</li><li>提出 NoPeWorld 框架，利用冻结扩散变压器的隐藏状态训练轻量级预测头来检测不安全动作，并将其替换为最符合原始意图的安全动作</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Learning & Generation Lab, The Hong Kong Polytechnic University</strong>（学习与生成实验室，香港理工大学）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>针对交互式视频世界模型中“物体穿透墙壁等障碍物”的物理违规问题进行首次研究</li><li>发现现有开源视频世界模型无法可靠防止此类穿透现象，但模型内部的 DiT 隐藏状态已经包含了预测碰撞所需的信息</li><li>提出 <strong>NoPeWorld</strong> 框架，利用冻结扩散变压器的隐藏状态训练轻量级预测头来检测不安全动作，并将其替换为最符合原始意图的安全动作</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>首次提出并研究了视频世界模型中防止物体穿透的问题</li><li>提出 <strong>NoPeWorld</strong> 框架，通过探测冻结 DiT 的隐藏状态检测碰撞风险，并用保留用户意图的安全运动替换不安全指令</li><li>揭示了冻结的世界生成器在生成未来帧之前就已编码碰撞信息，且该能力可跨视觉域、跨视角及动态障碍物利用而无需重新训练</li><li>构建了 <strong>NoPeBench</strong> 基准测试，专门评估视频世界模型在面对物理障碍时的防穿透响应能力</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>在冻结的视频扩散变压器 上附加一个参数量小于 2M 的轻量级预测头，通过交叉注意力机制读取中间到深层 DiT 块的隐藏状态</li><li>利用 <strong>Unreal Engine</strong> 仿真器生成的真实占据图和碰撞滑动响应作为监督信号，通过多任务损失训练预测头输出安全性概率、障碍物间隙和意图得分</li><li>推理阶段包含两种闭环模式：<strong>预测模式</strong> 在前一个 chunk 生成后读取缓存状态预测下一动作安全性；<strong>碰撞模式</strong> 在当前 chunk 的初始去噪步中读取特征并按需重置动作</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>UnrealZoo</strong> 的 44 个训练场景和 32 个留出测试场景构建 <strong>NoPeBench</strong> 数据集</li><li>涉及评估的视频世界模型包括 <strong>LingBot-World 2.0</strong> (18.5B)、<strong>HY-WorldPlay</strong> (8.6B)、<strong>Echo-WM</strong> (19.8B)、<strong>Evoke-Turbo</strong> (14.3B)、<strong>WorldPlay2</strong> (35B)、<strong>Hy-Nomas</strong> (8.6B)</li><li>预测头模型参数量少于 2M，所有基座视频生成模型参数保持冻结</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>在 <strong>NoPeBench</strong> 基准上进行评估，包含三项任务：单步动作检测、几何闭环视频生成、以及由 <strong>VLM</strong> (如 GPT-6、Claude Opus 5.5) 评判的开放域测试</li><li>主要指标包括 <strong>安全意图得分</strong>、违规率和滑动比例</li><li>实验结果表明，<strong>NoPeWorld</strong> 将六个模型的平均物理违规率从 <strong>74%</strong> 显著降至 <strong>16%</strong></li><li>在 <strong>LingBot-World 2.0</strong> 模型上违规率从 89% 降至 4%，并在开放域图像、第三人称视角及动态障碍物场景中展现出强大的零样本泛化能力</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>
