@@ -1,5 +1,1101 @@
 [
   {
+    "date": "2026-11-27",
+    "title": "Mundo: Towards Customizable World Models",
+    "link": "http://arxiv.org/abs/2611.37932",
+    "arxiv_id": "2611.37932",
+    "detail_path": "papers/2611.37932/",
+    "cover_path": "covers/2611.37932/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37932.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37932.webp",
+    "preview_text": "提出Mundo，一个可定制的世界模型，通过可编辑、可执行的场景程序表示物体及其物理属性，将空间布局与外观分离。 解决现有视频世界模型中隐式场景状态导致无法直接控制物体和物理属性的问题，支持在保留场景外观的同时进行空间探索和可控物理模拟。 通过在推理时组合感知、推理、模拟和视频生成能力，构建可执行的显式世界状态，而非依赖单一的端到端模型。",
+    "research_unit": "S-Lab, Nanyang Technological University",
+    "hook_text": "提出Mundo，一个可定制的世界模型，通过可编辑、可执行的场景程序表示物体及其物理属性，将空间布局与外观分离。",
+    "key_points": [
+      "提出Mundo，一个可定制的世界模型，通过可编辑、可执行的场景程序表示物体及其物理属性，将空间布局与外观分离。",
+      "解决现有视频世界模型中隐式场景状态导致无法直接控制物体和物理属性的问题，支持在保留场景外观的同时进行空间探索和可控物理模拟。",
+      "通过在推理时组合感知、推理、模拟和视频生成能力，构建可执行的显式世界状态，而非依赖单一的端到端模型。"
+    ],
+    "reading_minutes": 5,
+    "section_count": 6,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Learning Patient Representations from Partial Observations through Reconstruction and Latent Prediction",
+    "link": "http://arxiv.org/abs/2611.37749",
+    "arxiv_id": "2611.37749",
+    "detail_path": "papers/2611.37749/",
+    "cover_path": "covers/2611.37749/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37749.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37749.webp",
+    "preview_text": "针对ICU电子健康记录中测量数据稀疏、不规则、噪声大以及标签稀缺的问题，提出了自监督预训练模型 GLIMPSE 该模型是一个稀疏掩码自编码器，仅编码已观测的测量值，同时结合掩码重建和潜在预测两个互补目标 目标是从部分观测中学习可复用的患者表征，在标签有限时仍能保持良好的下游任务表现",
+    "research_unit": "ETH Zurich 计算机科学系（Julia E. Vogt, Thomas M. Sutter…",
+    "hook_text": "针对ICU电子健康记录中测量数据稀疏、不规则、噪声大以及标签稀缺的问题，提出了自监督预训练模型 GLIMPSE",
+    "key_points": [
+      "针对ICU电子健康记录中测量数据稀疏、不规则、噪声大以及标签稀缺的问题，提出了自监督预训练模型 GLIMPSE",
+      "该模型是一个稀疏掩码自编码器，仅编码已观测的测量值，同时结合掩码重建和潜在预测两个互补目标",
+      "目标是从部分观测中学习可复用的患者表征，在标签有限时仍能保持良好的下游任务表现"
+    ],
+    "reading_minutes": 5,
+    "section_count": 6,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening",
+    "link": "http://arxiv.org/abs/2611.37632",
+    "arxiv_id": "2611.37632",
+    "detail_path": "papers/2611.37632/",
+    "cover_path": "covers/2611.37632/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37632.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37632.webp",
+    "preview_text": "提出了 LaGarNet，一种用于准静态拾取与放置衣物平整化任务的目标条件循环状态空间模型（GC-RSSM）。 旨在解决布料操作中因高自由度带来的巨大状态-动作空间导致学习控制极其困难的挑战。 探索了连续控制中常用的潜变量世界模型在准静态、非时间连续观测的离散原语操作设置下是否仍然有效。",
+    "research_unit": "University of York（计算机科学系）",
+    "hook_text": "提出了 LaGarNet，一种用于准静态拾取与放置衣物平整化任务的目标条件循环状态空间模型（GC-RSSM）。",
+    "key_points": [
+      "提出了 LaGarNet，一种用于准静态拾取与放置衣物平整化任务的目标条件循环状态空间模型（GC-RSSM）。",
+      "旨在解决布料操作中因高自由度带来的巨大状态-动作空间导致学习控制极其困难的挑战。",
+      "探索了连续控制中常用的潜变量世界模型在准静态、非时间连续观测的离散原语操作设置下是否仍然有效。"
+    ],
+    "reading_minutes": 4,
+    "section_count": 6,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics",
+    "link": "http://arxiv.org/abs/2611.37579",
+    "arxiv_id": "2611.37579",
+    "detail_path": "papers/2611.37579/",
+    "cover_path": "covers/2611.37579/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37579.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37579.webp",
+    "preview_text": "论文提出JEP-AV，一种联合嵌入预测架构（JEPA），使用单一Transformer在共享时间轴上编码视频、音频或两者同时编码，解决音视频自监督学习中两流分别编码、仅在片段级对齐的问题 引入AVJ-WM自回归世界模型，基于JEP-AV表示空间预测未来音视频特征并通过轻量级动作适配器进行规划 提出两个新基准IntPhys-X和AVNav-Bench，分别评估跨模态直觉物理理解和音视觉导航规划能力",
+    "research_unit": "Meta Superintelligence Labs",
+    "hook_text": "论文提出JEP-AV，一种联合嵌入预测架构（JEPA），使用单一Transformer在共享时间轴上编码视频、音频或两者同时编码，解决音视频自监督学习中两流分别编码、仅在片段级对齐的问题",
+    "key_points": [
+      "论文提出JEP-AV，一种联合嵌入预测架构（JEPA），使用单一Transformer在共享时间轴上编码视频、音频或两者同时编码，解决音视频自监督学习中两流分别编码、仅在片段级对齐的问题",
+      "引入AVJ-WM自回归世界模型，基于JEP-AV表示空间预测未来音视频特征并通过轻量级动作适配器进行规划",
+      "提出两个新基准IntPhys-X和AVNav-Bench，分别评估跨模态直觉物理理解和音视觉导航规划能力"
+    ],
+    "reading_minutes": 5,
+    "section_count": 6,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "GALA-3D: Self-Supervised Global and Local Anatomical Pretraining for Label-Efficient 3D Medical Image Segmentation",
+    "link": "http://arxiv.org/abs/2611.37515",
+    "arxiv_id": "2611.37515",
+    "detail_path": "papers/2611.37515/",
+    "cover_path": "covers/2611.37515/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37515.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37515.webp",
+    "preview_text": "提出 GALA-3D，一种无需教师网络的自监督预训练框架，将 LeJEPA 的联合嵌入目标扩展到 3D 医学图像，用于标签高效的 3D 医学图像分割 解决现有自监督方法在 3D 医学图像中的两个关键问题：独立采样的裁剪可能包含完全不同的解剖区域，以及图像级目标无法显式鼓励空间分辨的解剖信息 通过解剖感知的多视图采样和密集掩码潜在预测两个组件，联合学习全局一致和局部信息丰富的解剖表示",
+    "research_unit": "Polytechnique Montréal（蒙特利尔理工学院）",
+    "hook_text": "提出 GALA-3D，一种无需教师网络的自监督预训练框架，将 LeJEPA 的联合嵌入目标扩展到 3D 医学图像，用于标签高效的 3D 医学图像分割",
+    "key_points": [
+      "提出 GALA-3D，一种无需教师网络的自监督预训练框架，将 LeJEPA 的联合嵌入目标扩展到 3D 医学图像，用于标签高效的 3D 医学图像分割",
+      "解决现有自监督方法在 3D 医学图像中的两个关键问题：独立采样的裁剪可能包含完全不同的解剖区域，以及图像级目标无法显式鼓励空间分辨的解剖信息",
+      "通过解剖感知的多视图采样和密集掩码潜在预测两个组件，联合学习全局一致和局部信息丰富的解剖表示"
+    ],
+    "reading_minutes": 7,
+    "section_count": 6,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models",
+    "link": "http://arxiv.org/abs/2611.37459",
+    "arxiv_id": "2611.37459",
+    "detail_path": "papers/2611.37459/",
+    "cover_path": "covers/2611.37459/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37459.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37459.webp",
+    "preview_text": "提出 PseudoWorld 框架，利用视觉基础模型从带位姿的多视角图像生成 3D 语义伪标签，实现无需人工标注和 LiDAR 数据的语义占用世界模型训练 解决现有 2D 渲染监督对 3D 几何约束不足的问题，以及使用语义类别作为运动代理导致动态物体表示不完整的问题 通过显式区分静态与动态物体并完成移动物体 3D 形状，生成运动感知伪标签以改善世界模型的动态场景学习",
+    "research_unit": "University of Freiburg（弗莱堡大学）",
+    "hook_text": "提出 PseudoWorld 框架，利用视觉基础模型从带位姿的多视角图像生成 3D 语义伪标签，实现无需人工标注和 LiDAR 数据的语义占用世界模型训练",
+    "key_points": [
+      "提出 PseudoWorld 框架，利用视觉基础模型从带位姿的多视角图像生成 3D 语义伪标签，实现无需人工标注和 LiDAR 数据的语义占用世界模型训练",
+      "解决现有 2D 渲染监督对 3D 几何约束不足的问题，以及使用语义类别作为运动代理导致动态物体表示不完整的问题",
+      "通过显式区分静态与动态物体并完成移动物体 3D 形状，生成运动感知伪标签以改善世界模型的动态场景学习"
+    ],
+    "reading_minutes": 5,
+    "section_count": 6,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
+    "link": "http://arxiv.org/abs/2611.37359",
+    "arxiv_id": "2611.37359",
+    "detail_path": "papers/2611.37359/",
+    "cover_path": "covers/2611.37359/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37359.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37359.webp",
+    "preview_text": "提出 MemoRenderer，一种具有几何对齐视觉记忆的生成式世界渲染器，旨在解决代码驱动世界模型中长时间流式渲染导致的外观不一致问题。 利用引擎提供的法线图、实例图、世界坐标图（WCMs）和实例级规范坐标图，建立跨视点和物体运动的表面对应关系，以约束场景结构和运动。 引入持久化且基于实例的记忆库，通过代码驱动检索历史外观补丁，显著提升了长时序视频生成中的外观一致性。",
+    "research_unit": "北京航空航天大学 (Beihang University)",
+    "hook_text": "提出 MemoRenderer，一种具有几何对齐视觉记忆的生成式世界渲染器，旨在解决代码驱动世界模型中长时间流式渲染导致的外观不一致问题。",
+    "key_points": [
+      "提出 MemoRenderer，一种具有几何对齐视觉记忆的生成式世界渲染器，旨在解决代码驱动世界模型中长时间流式渲染导致的外观不一致问题。",
+      "利用引擎提供的法线图、实例图、世界坐标图（WCMs）和实例级规范坐标图，建立跨视点和物体运动的表面对应关系，以约束场景结构和运动。",
+      "引入持久化且基于实例的记忆库，通过代码驱动检索历史外观补丁，显著提升了长时序视频生成中的外观一致性。"
+    ],
+    "reading_minutes": 6,
+    "section_count": 6,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "SocialDreamer: Imagining Social Futures for Individual Decision-Making",
+    "link": "http://arxiv.org/abs/2611.37264",
+    "arxiv_id": "2611.37264",
+    "detail_path": "papers/2611.37264/",
+    "cover_path": "covers/2611.37264/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37264.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37264.webp",
+    "preview_text": "论文提出了 SocialDreamer，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据 该模型通过维护关于结构化状态假设的分布，区分每个参与者的物理环境、可用信息和隐藏心理状态，从而在复杂社交环境中进行决策 解决了现有社交世界模型仅预测单一未来状态、无法处理多参与者不同视角和信息边界的问题",
+    "research_unit": "Kailai Sun: MIT, SMART",
+    "hook_text": "论文提出了 SocialDreamer，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据",
+    "key_points": [
+      "论文提出了 SocialDreamer，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据",
+      "该模型通过维护关于结构化状态假设的分布，区分每个参与者的物理环境、可用信息和隐藏心理状态，从而在复杂社交环境中进行决策",
+      "解决了现有社交世界模型仅预测单一未来状态、无法处理多参与者不同视角和信息边界的问题"
+    ],
+    "reading_minutes": 4,
+    "section_count": 6,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
+    "link": "http://arxiv.org/abs/2611.37129",
+    "arxiv_id": "2611.37129",
+    "detail_path": "papers/2611.37129/",
+    "cover_path": "covers/2611.37129/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37129.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37129.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation",
+    "link": "http://arxiv.org/abs/2611.37049",
+    "arxiv_id": "2611.37049",
+    "detail_path": "papers/2611.37049/",
+    "cover_path": "covers/2611.37049/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37049.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37049.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "World-R0: A Unified Representation for World Modeling",
+    "link": "http://arxiv.org/abs/2611.37003",
+    "arxiv_id": "2611.37003",
+    "detail_path": "papers/2611.37003/",
+    "cover_path": "covers/2611.37003/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.37003.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37003.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Which World-Model Errors Matter for Training Language Agents?",
+    "link": "http://arxiv.org/abs/2611.36982",
+    "arxiv_id": "2611.36982",
+    "detail_path": "papers/2611.36982/",
+    "cover_path": "covers/2611.36982/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36982.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36982.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization",
+    "link": "http://arxiv.org/abs/2611.36926",
+    "arxiv_id": "2611.36926",
+    "detail_path": "papers/2611.36926/",
+    "cover_path": "covers/2611.36926/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36926.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36926.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors",
+    "link": "http://arxiv.org/abs/2611.36881",
+    "arxiv_id": "2611.36881",
+    "detail_path": "papers/2611.36881/",
+    "cover_path": "covers/2611.36881/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36881.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36881.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "title": "SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models",
+    "link": "http://arxiv.org/abs/2611.36798",
+    "arxiv_id": "2611.36798",
+    "detail_path": "papers/2611.36798/",
+    "cover_path": "covers/2611.36798/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36798.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36798.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
+    "link": "http://arxiv.org/abs/2611.36676",
+    "arxiv_id": "2611.36676",
+    "detail_path": "papers/2611.36676/",
+    "cover_path": "covers/2611.36676/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36676.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36676.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Planning with Expected Free Energy in Learned World Models",
+    "link": "http://arxiv.org/abs/2611.36588",
+    "arxiv_id": "2611.36588",
+    "detail_path": "papers/2611.36588/",
+    "cover_path": "covers/2611.36588/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36588.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36588.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Fresh, Not Full: Closed-Loop Latent Prediction for Cooperative Perception over Real C-V2X Links",
+    "link": "http://arxiv.org/abs/2611.36561",
+    "arxiv_id": "2611.36561",
+    "detail_path": "papers/2611.36561/",
+    "cover_path": "covers/2611.36561/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36561.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36561.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Peeled Depth as a Unified Action Interface for Dexterous World Models",
+    "link": "http://arxiv.org/abs/2611.36535",
+    "arxiv_id": "2611.36535",
+    "detail_path": "papers/2611.36535/",
+    "cover_path": "covers/2611.36535/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36535.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36535.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+    "link": "http://arxiv.org/abs/2611.36517",
+    "arxiv_id": "2611.36517",
+    "detail_path": "papers/2611.36517/",
+    "cover_path": "covers/2611.36517/",
+    "paper_image_path": "assets/paper-images/thumbs/2611.36517.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.36517.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "CamCanvas: Absolute Camera Placement in Video World Models",
+    "link": "http://arxiv.org/abs/2611.36476",
+    "arxiv_id": "2611.36476",
+    "detail_path": "papers/2611.36476/",
+    "cover_path": "covers/2611.36476/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Apollo World: Building Driveable Worlds at Scale",
+    "link": "http://arxiv.org/abs/2611.36445",
+    "arxiv_id": "2611.36445",
+    "detail_path": "papers/2611.36445/",
+    "cover_path": "covers/2611.36445/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception",
+    "link": "http://arxiv.org/abs/2611.36413",
+    "arxiv_id": "2611.36413",
+    "detail_path": "papers/2611.36413/",
+    "cover_path": "covers/2611.36413/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving",
+    "link": "http://arxiv.org/abs/2611.36334",
+    "arxiv_id": "2611.36334",
+    "detail_path": "papers/2611.36334/",
+    "cover_path": "covers/2611.36334/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models",
+    "link": "http://arxiv.org/abs/2611.36153",
+    "arxiv_id": "2611.36153",
+    "detail_path": "papers/2611.36153/",
+    "cover_path": "covers/2611.36153/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "link": "http://arxiv.org/abs/2611.36088",
+    "arxiv_id": "2611.36088",
+    "detail_path": "papers/2611.36088/",
+    "cover_path": "covers/2611.36088/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model",
+    "link": "http://arxiv.org/abs/2611.35702",
+    "arxiv_id": "2611.35702",
+    "detail_path": "papers/2611.35702/",
+    "cover_path": "covers/2611.35702/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "CrashDojo: Accident-Grounded World Models as Closed-Loop Safety Examiners for Autonomous Driving Planners",
+    "link": "http://arxiv.org/abs/2611.35682",
+    "arxiv_id": "2611.35682",
+    "detail_path": "papers/2611.35682/",
+    "cover_path": "covers/2611.35682/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
+    "link": "http://arxiv.org/abs/2611.35609",
+    "arxiv_id": "2611.35609",
+    "detail_path": "papers/2611.35609/",
+    "cover_path": "covers/2611.35609/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models",
+    "link": "http://arxiv.org/abs/2611.35605",
+    "arxiv_id": "2611.35605",
+    "detail_path": "papers/2611.35605/",
+    "cover_path": "covers/2611.35605/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
+    "link": "http://arxiv.org/abs/2611.35487",
+    "arxiv_id": "2611.35487",
+    "detail_path": "papers/2611.35487/",
+    "cover_path": "covers/2611.35487/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+    "link": "http://arxiv.org/abs/2611.35375",
+    "arxiv_id": "2611.35375",
+    "detail_path": "papers/2611.35375/",
+    "cover_path": "covers/2611.35375/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "title": "ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion",
+    "link": "http://arxiv.org/abs/2611.35314",
+    "arxiv_id": "2611.35314",
+    "detail_path": "papers/2611.35314/",
+    "cover_path": "covers/2611.35314/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "title": "A World Model for Assembly Sequence Planning",
+    "link": "http://arxiv.org/abs/2611.35251",
+    "arxiv_id": "2611.35251",
+    "detail_path": "papers/2611.35251/",
+    "cover_path": "covers/2611.35251/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Counterfactual Debugging the World Model Transfer Gap",
+    "link": "http://arxiv.org/abs/2611.35226",
+    "arxiv_id": "2611.35226",
+    "detail_path": "papers/2611.35226/",
+    "cover_path": "covers/2611.35226/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Learning Graph Representations via Predictive Language Supervision",
+    "link": "http://arxiv.org/abs/2611.35168",
+    "arxiv_id": "2611.35168",
+    "detail_path": "papers/2611.35168/",
+    "cover_path": "covers/2611.35168/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "title": "J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds",
+    "link": "http://arxiv.org/abs/2611.35165",
+    "arxiv_id": "2611.35165",
+    "detail_path": "papers/2611.35165/",
+    "cover_path": "covers/2611.35165/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Cross-Scale Latent Predictive Pretraining for Whole-Slide Images",
+    "link": "http://arxiv.org/abs/2611.35136",
+    "arxiv_id": "2611.35136",
+    "detail_path": "papers/2611.35136/",
+    "cover_path": "covers/2611.35136/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "title": "BRepJEPA: Predictive Self-Supervised Learning on Heterogeneous B-Rep Graphs",
+    "link": "http://arxiv.org/abs/2611.35067",
+    "arxiv_id": "2611.35067",
+    "detail_path": "papers/2611.35067/",
+    "cover_path": "covers/2611.35067/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+    "link": "http://arxiv.org/abs/2611.35062",
+    "arxiv_id": "2611.35062",
+    "detail_path": "papers/2611.35062/",
+    "cover_path": "covers/2611.35062/",
+    "paper_image_path": "",
+    "paper_image_full_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
     "date": "2026-11-25",
     "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
     "link": "http://arxiv.org/abs/2611.34830",

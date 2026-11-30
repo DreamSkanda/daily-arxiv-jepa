@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SocialDreamer: Imagining Social Futures for Individual Decision-Making - JEPA / 世界模型 每日论文卡</title>
+    <meta name="description" content="论文提出了 SocialDreamer，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据 该模型通过维护关于结构化状态假设的分布，区分每个参与者的物理环境、可用信息和隐藏心理状态，从而在复杂社交环境中进行决策 解决了现有社交世界模型仅预测单一未来状态、无法处理多参与者不同视角和信息边界的问题" />
+    
+    <script>
+      (function() {
+        try {
+          var themePreference = window.localStorage.getItem('color-theme') || 'system';
+          var systemUsesDarkTheme = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolvedTheme = themePreference === 'system'
+            ? (systemUsesDarkTheme ? 'dark' : 'light')
+            : themePreference;
+          document.documentElement.dataset.theme = resolvedTheme;
+          document.documentElement.dataset.themePreference = themePreference;
+          document.documentElement.style.colorScheme = resolvedTheme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+          document.documentElement.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EJ%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../assets/style.css" />
+  </head>
+  <body class="detail-page" data-paper-id="2611.37264">
+    <div class="page-noise"></div>
+    <div class="page-blur page-blur-a"></div>
+    <div class="page-blur page-blur-b"></div>
+
+    <header class="header detail-page-header">
+      <div class="container">
+        <div class="detail-page-topbar">
+          <a class="back-link" href="../../index.html">返回列表</a>
+          <div class="detail-topbar-actions">
+            <span class="detail-site-name">JEPA / 世界模型 每日论文卡</span>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="当前主题：设备，点击切换主题" title="当前主题：设备">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+  <span class="theme-toggle-label" data-theme-toggle-label>设备</span>
+</button>
+          </div>
+        </div>
+
+        <div class="detail-hero-grid">
+          <div class="detail-hero-cover"><figure class="paper-figure-card paper-figure-card-detail">
+  <img class="paper-figure-image" src="https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2611.37264.webp" alt="SocialDreamer: Imagining Social Futures for Individual Decision-Making" loading="lazy" onclick="window.openPaperFigureImage && window.openPaperFigureImage(this)" />
+  <figcaption class="paper-figure-caption">论文提出了 SocialDreamer，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据</figcaption>
+</figure></div>
+          <div class="detail-hero-copy">
+            <p class="eyebrow">论文详情</p>
+            <h1 class="detail-page-title">SocialDreamer: Imagining Social Futures for Individual Decision-Making</h1>
+            <div class="detail-meta">2026-11-27 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.37264" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.37264" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.37264</span></div>
+            <p class="detail-summary">论文提出了 SocialDreamer，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据 该模型通过维护关于结构化状态假设的分布，区分每个参与者的物理环境、可用信息和隐藏心理状态，从而在复杂社交环境中进行决策 解决了现有社交世界模型仅预测单一未来状态、无法处理多参与者不同视角和信息边界的问题</p>
+            <div class="detail-micro-meta">
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Kailai Sun: MIT, SMART</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container detail-layout">
+      <div class="detail-shell">
+        <article id="detail-body" class="reading-flow"><section class="reading-card reading-card-intro">
+  <div class="reading-card-topline">
+    <span class="reading-badge">一眼看懂</span>
+  </div>
+  <p class="reading-intro-hook">论文提出了 SocialDreamer，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据</p>
+  <ul class="reading-intro-points"><li>论文提出了 SocialDreamer，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据</li><li>该模型通过维护关于结构化状态假设的分布，区分每个参与者的物理环境、可用信息和隐藏心理状态，从而在复杂社交环境中进行决策</li><li>解决了现有社交世界模型仅预测单一未来状态、无法处理多参与者不同视角和信息边界的问题</li></ul>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Kailai Sun</strong>: <strong>MIT</strong>, <strong>SMART</strong></li><li><strong>Xiaochen Chang</strong>: <strong>UCASS</strong></li><li><strong>Ziyou Zhang</strong>: <strong>THU</strong></li><li><strong>Baotong Mi</strong>: <strong>Renlab AI</strong></li><li><strong>Yunpeng Chai</strong>: <strong>RUC</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
+    <span class="reading-step-note">论文概述</span>
+  </div>
+  <h2>论文概述</h2>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>SocialDreamer</strong>，一个自我中心的社交世界模型，将其他参与者的响应视为社会变化的驱动力和隐藏社会状态的证据</li><li>该模型通过维护关于结构化状态假设的分布，区分每个参与者的物理环境、可用信息和隐藏心理状态，从而在复杂社交环境中进行决策</li><li>解决了现有社交世界模型仅预测单一未来状态、无法处理多参与者不同视角和信息边界的问题</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出了一种结构化的社交状态表示方法，区分各参与者的物理状态与潜在心理状态，同时保留了个人信息边界</li><li>开发了 <strong>Social Predictor</strong> 和 <strong>Social Representor</strong>：预测器显式建模其他参与者的响应，表示器利用预测与实际交互之间的兼容性进行贝叶斯状态估计更新</li><li>将社交预测和状态估计集成到一个统一的决策框架中，在不确定性下评估可能的社交未来并优化行动</li><li>引入预测置信度和行为支持约束，以应对学习到的社交动态中的不确定性</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>SocialDreamer</strong> 扩展了基于世界模型的潜在想象机制至社交环境，核心包含三个组件</li><li><strong>Social Predictor</strong>：采用两阶段交互过程预测社交未来。首先预测自我行动的中间物理-心理状态结果，然后基于各参与者的内部状态预测其响应，最后生成完整的后续状态</li><li><strong>Social Representor</strong>：通过交互历史推断潜在社交状态，维护可能状态假设的概率分布。当观察到新交互时，使用贝叶斯更新重新加权状态假设，减少无根据的估计漂移</li><li><strong>Social Planner</strong>：评估预测的社交未来，根据自我智能体的目标完善候选行动，考虑当前状态和未来交互的双重不确定性</li><li>创新点在于将其他参与者的行动建模为内生响应而非环境噪声，使交互结果同时作为状态转换和状态估计的证据</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>SOTOPIA-Hard</strong> 基准数据集进行实验评估</li><li>实现采用固定的预训练语言模型，未涉及额外模型训练</li><li>论文未提及具体的模型参数量和训练硬件资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准为 <strong>SOTOPIA-Hard</strong>，对比方法包括直接推理和 <strong>Foresee and Act</strong></li><li>主要评估指标为目标达成得分</li><li><strong>SocialDreamer</strong> 达到了 <strong>4.49</strong> 的目标达成得分，比直接推理（<strong>3.44</strong>）提升了 <strong>30.5%</strong></li><li>相比 <strong>Foresee and Act</strong>（<strong>3.58</strong>），<strong>SocialDreamer</strong> 提升了 <strong>25.4%</strong> 的性能</li><li>消融实验验证了结构化状态表示、交互预测和贝叶斯状态更新等各组件的有效性</li></ul></div>
+</section></article>
+        <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
+          <p class="detail-toc-title">阅读目录</p>
+          <nav id="detail-toc-nav" class="detail-toc-nav"></nav>
+        </aside>
+      </div>
+      <nav class="paper-nav"><a class="paper-nav-link paper-nav-prev" href="../../papers/2611.37359/"><span class="paper-nav-label">← 上一篇</span><span class="paper-nav-title">MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory</span></a>
+      <a class="paper-nav-link paper-nav-next" href="../../papers/2611.37129/"><span class="paper-nav-label">下一篇 →</span><span class="paper-nav-title">EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization</span></a></nav>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>内容来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a>，阅读卡片由静态站点生成器构建。</p>
+      </div>
+    </footer>
+
+    <script src="../../assets/theme.js"></script>
+    <script src="../../assets/media.js"></script>
+    <script src="../../assets/analytics.js"></script>
+    <script src="../../assets/paper.js"></script>
+  </body>
+</html>
