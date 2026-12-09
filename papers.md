@@ -1,5 +1,36 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-08 | Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models | http://arxiv.org/abs/2612.13701 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents | http://arxiv.org/abs/2612.13675 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models | http://arxiv.org/abs/2612.13611 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | What Memory Do World Models Need? | http://arxiv.org/abs/2612.13504 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents | http://arxiv.org/abs/2612.13437 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games | http://arxiv.org/abs/2612.13376 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation | http://arxiv.org/abs/2612.13337 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Height-Aware World Modeling for Continuous Vision-and-Language Navigation | http://arxiv.org/abs/2612.13264 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis | http://arxiv.org/abs/2612.13258 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | JanusWorld: Your World Generator is Also a World Memorizer | http://arxiv.org/abs/2612.13205 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling | http://arxiv.org/abs/2612.13192 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models | http://arxiv.org/abs/2612.13170 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models | http://arxiv.org/abs/2612.13168 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics | http://arxiv.org/abs/2612.13120 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation | http://arxiv.org/abs/2612.13049 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | RayMem: Ray-Indexed Memory for Consistent Video World Models | http://arxiv.org/abs/2612.13043 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling | http://arxiv.org/abs/2612.13011 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | HS-CVR: Test-Time Scaling with World Models for Spatial Reasoning | http://arxiv.org/abs/2612.13006 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model | http://arxiv.org/abs/2612.12818 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization | http://arxiv.org/abs/2612.12812 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | IGAS: Imagination-Guided Automated Attack Search for World Models | http://arxiv.org/abs/2612.12801 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Journey Dataset: Connecting Scenes and Motion Along a 400km Walk | http://arxiv.org/abs/2612.12714 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model | http://arxiv.org/abs/2612.12622 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction | http://arxiv.org/abs/2612.12429 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Kinodynamic Motion Diffusion via Temporal-Difference Learning | http://arxiv.org/abs/2612.12040 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Laminar: Querying Biology at Any Scale with Tissue Embedding Fields | http://arxiv.org/abs/2612.12003 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models | http://arxiv.org/abs/2612.11970 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments | http://arxiv.org/abs/2612.11927 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning | http://arxiv.org/abs/2612.11873 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots | http://arxiv.org/abs/2612.11864 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | WorldTruth: Benchmarking Failure Fidelity in Robotic World Models | http://arxiv.org/abs/2612.11851 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-07 | Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation | http://arxiv.org/abs/2612.11706 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-07 | ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model | http://arxiv.org/abs/2612.11705 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-07 | WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling | http://arxiv.org/abs/2612.11702 | <details><summary>展开</summary>待生成</details> |
