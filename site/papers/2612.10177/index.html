@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>SealWM: Structured Visual World Model for Reinforcement Learning - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出了 SealWM，一种受神经科学启发的结构化视觉世界模型，用于基于模型的强化学习（MBRL）。 针对现有世界模型仅依赖 RGB 重建无法保证捕捉环境演化潜在机制的问题，SealWM 引入了互补的语义和物理表征。 模型通过专门化的组件协同建模场景内容、空间结构和运动，从而提供更有效的“想象”轨迹以支持策略学习。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">SealWM: Structured Visual World Model for Reinforcement Learning</h1>
             <div class="detail-meta">2026-12-07 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.10177" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.10177" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.10177</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出了 SealWM，一种受神经科学启发的结构化视觉世界模型，用于基于模型的强化学习（MBRL）。 针对现有世界模型仅依赖 RGB 重建无法保证捕捉环境演化潜在机制的问题，SealWM 引入了互补的语义和物理表征。 模型通过专门化的组件协同建模场景内容、空间结构和运动，从而提供更有效的“想象”轨迹以支持策略学习。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Case Western Reserve University（凯斯西储大学）</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出了 SealWM，一种受神经科学启发的结构化视觉世界模型，用于基于模型的强化学习（MBRL）。</p>
+  <ul class="reading-intro-points"><li>论文提出了 SealWM，一种受神经科学启发的结构化视觉世界模型，用于基于模型的强化学习（MBRL）。</li><li>针对现有世界模型仅依赖 RGB 重建无法保证捕捉环境演化潜在机制的问题，SealWM 引入了互补的语义和物理表征。</li><li>模型通过专门化的组件协同建模场景内容、空间结构和运动，从而提供更有效的“想象”轨迹以支持策略学习。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Case Western Reserve University</strong>（凯斯西储大学）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>SealWM</strong>，一种受神经科学启发的结构化视觉世界模型，用于基于模型的强化学习（MBRL）。</li><li>针对现有世界模型仅依赖 RGB 重建无法保证捕捉环境演化潜在机制的问题，SealWM 引入了互补的<strong>语义</strong>和<strong>物理</strong>表征。</li><li>模型通过专门化的组件协同建模场景内容、空间结构和运动，从而提供更有效的“想象”轨迹以支持策略学习。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出了受神经科学启发的结构化世界模型 <strong>SealWM</strong>，将确定性循环状态分解为语义、几何、运动和自由四个专门化组件。</li><li>设计了循环动态中的结构化信息流，允许语义信息指导物理动态，同时几何与运动组件进行双向交互。</li><li>引入了预观测监督机制，在目标观测纳入后验之前，利用预训练视觉模型（如 <strong>DINOv2</strong>）和物理属性对专门化组件进行辅助监督。</li><li>在 <strong>Atari100k</strong> 和 <strong>DeepMind Control Suite (DMC)</strong> 基准上进行了广泛实验，相较于 <strong>DreamerV3</strong> 等基线取得了显著性能提升。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>采用循环状态空间模型（<strong>RSSM</strong>）作为骨干网络，将确定性循环状态 $h_t$ 分解为语义（S）、几何（G）、运动（M）和自由（F）四个组件。</li><li>引入结构化循环交互机制：语义组件单向为几何和运动组件提供上下文指导，几何与运动组件之间双向通信，自由组件读取所有组件信息。</li><li>使用梯度停止防止物理组件的损失反向传播干扰语义组件，同时保留通过共享随机状态的间接耦合。</li><li>设计预测监督目标：语义组件使用冻结的 <strong>DINOv2</strong> 特征进行监督；几何组件使用深度信息监督；运动组件使用光流或场景流监督，所有预测均在观测当前状态前进行。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>Atari100k</strong>（26个离散控制游戏，10万次交互）、<strong>DeepMind Control Suite (DMC)</strong>（10个连续控制任务，50万次交互）</li><li>使用的外部预训练模型：<strong>DINOv2</strong>（提供语义特征）、<strong>RAFT</strong>（提供光流估计）</li><li>论文未明确提及具体的模型参数量和训练所用的计算硬件资源（GPU/TPU）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：<strong>Atari100k</strong> 和 <strong>DMC</strong> 基准测试集，所有结果均在5个随机种子上取平均。</li><li>主要评估指标：人类归一化得分均值、中位数、四分位均值（IQM）、最优差距；DMC任务的平均回报和中位数回报。</li><li>关键实验结果：在 <strong>Atari100k</strong> 上，IQM 相比 <strong>DreamerV3</strong> 提升 <strong>65.1%</strong>，HNS 均值从 1.150 提升至 <strong>2.589</strong>；在 <strong>DMC</strong> 上，平均回报相比 <strong>DreamerV3</strong> 提升 <strong>31.6%</strong>（从 606.3 提升至 <strong>797.9</strong>），在多项任务中达到 SOTA。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Adaptive Residual Transport for Counterfactual World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="针对 Counterfactual World Models (CWMs) 在推断同一事件中采取替代动作（反事实）时的结果预测问题，提出了 Adaptive Residual Transport (ART) 方法 解决了当动作改变扰动效应的幅度或方向时，直接重用观察到的残差（包含预测误差和读出噪声）进行反事实预测会导致误差增加的问题 通过分离协方差的尺度和形状，从事实数据中选择合适的扰动几何结构（常数、增益、旋转或组合），并对残差进行校准以实现更准确的反事实预测" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Adaptive Residual Transport for Counterfactual World Models</h1>
             <div class="detail-meta">2026-12-06 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09871" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09871" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09871</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">针对 Counterfactual World Models (CWMs) 在推断同一事件中采取替代动作（反事实）时的结果预测问题，提出了 Adaptive Residual Transport (ART) 方法 解决了当动作改变扰动效应的幅度或方向时，直接重用观察到的残差（包含预测误差和读出噪声）进行反事实预测会导致误差增加的问题 通过分离协方差的尺度和形状，从事实数据中选择合适的扰动几何结构（常数、增益、旋转或组合），并对残差进行校准以实现更准确的反事实预测</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">作者 Ning Ning 隶属于 Texas A&amp;M University 统计系</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">针对 Counterfactual World Models (CWMs) 在推断同一事件中采取替代动作（反事实）时的结果预测问题，提出了 Adaptive Residual Transport (ART) 方法</p>
+  <ul class="reading-intro-points"><li>针对 Counterfactual World Models (CWMs) 在推断同一事件中采取替代动作（反事实）时的结果预测问题，提出了 Adaptive Residual Transport (ART) 方法</li><li>解决了当动作改变扰动效应的幅度或方向时，直接重用观察到的残差（包含预测误差和读出噪声）进行反事实预测会导致误差增加的问题</li><li>通过分离协方差的尺度和形状，从事实数据中选择合适的扰动几何结构（常数、增益、旋转或组合），并对残差进行校准以实现更准确的反事实预测</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li>作者 Ning Ning 隶属于 <strong>Texas A&M University</strong> 统计系</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>针对 <strong>Counterfactual World Models (CWMs)</strong> 在推断同一事件中采取替代动作（反事实）时的结果预测问题，提出了 <strong>Adaptive Residual Transport (ART)</strong> 方法</li><li>解决了当动作改变扰动效应的幅度或方向时，直接重用观察到的残差（包含预测误差和读出噪声）进行反事实预测会导致误差增加的问题</li><li>通过分离协方差的尺度和形状，从事实数据中选择合适的扰动几何结构（常数、增益、旋转或组合），并对残差进行校准以实现更准确的反事实预测</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>构建了分离尺度与形状的结构化协方差族，利用不相交的事实验证选择复杂度，并将选定的几何结构与校准后的残差预测相结合（<strong>自适应残差修正</strong>）</li><li>在显式共享误差假设下，刻画了最优线性残差规则并确定了解析相对帧的条件，同时区分了协方差拟合与同一事件耦合的辨识（<strong>总体分析与帧辨识</strong>）</li><li>在包含 30 个数据集的机制实验和 10 个配对种子块的外观敏感性实验中，将 ART 与匹配的读出后 CWM 修正进行了对比评估，并进行了组件消融和校准敏感性测试（<strong>匹配评估与消融实验</strong>）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>将事实残差分解为预测误差、物理扰动和读出误差，并估计协方差代理以进行修正</li><li>拟合涵盖常数、正增益、旋转和组合几何结构的 16 种协方差候选模型，并使用事实验证事件通过一标准误差偏好选择最简模型</li><li>基于总体最优线性残差修正规则计算物理传输映射和正则化事实残差协方差，最终结合校准后的预测误差和传输扰动估计生成反事实预测</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用冻结的 <strong>DINOv2-small</strong> 编码器进行视觉特征提取</li><li><strong>机制研究</strong> 包含 30 个独立数据集，涵盖各向异性旋转、加性扰动、正增益和球面隐式旋转四种扰动机制</li><li><strong>外观研究</strong> 在 10 个配对种子块中测试了 4 种设置，共产生 40 个拟合的视觉流水线</li><li>包含 2,048 个测试事件，每个事件具有 16 种替代动作；校准使用了 500 对事实图像/端点对；并进行了数据预算消融（128, 64, 32, 16 个事实事件）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估指标主要为池化物理归一化均方误差（NMSE），以及描述性规划成功率</li><li>在机制研究中，ART 在各向异性旋转下将 NMSE 降低了 <strong>56.9%</strong>（CWM: 0.79287, ART: 0.34188），在正增益下降低了 <strong>34.2%</strong>（CWM: 0.11920, ART: 0.07849）</li><li>在持续外观的外观研究中，ART 在旋转下将 NMSE 降低了 <strong>60.0%</strong>，在组合增益/旋转下降低了 <strong>50.8%</strong>；但在外观变化时增益显著缩小</li><li>在持续外观的描述性规划对比中，ART 在旋转和增益/旋转场景下将规划成功率分别提高了 <strong>13.5</strong> 和 <strong>12.1</strong> 个百分点</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

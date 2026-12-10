@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文旨在解决直接从视觉观测和交互中学习一阶符号世界模型的开放性挑战，无需预定义物体状态或显式技能到物体的参数绑定。 提出一种框架，能够从 RGB-D 观测和不透明技能 ID 中自主发现物体、学习离散表示，并使用约束优化联合发现谓词、提升算子和目标绑定条件。 目标是使机器人能够在抽象层级进行推理，跨长时域规划并泛化到包含更多物体的未见场景。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation</h1>
             <div class="detail-meta">2026-12-06 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09464" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09464" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09464</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文旨在解决直接从视觉观测和交互中学习一阶符号世界模型的开放性挑战，无需预定义物体状态或显式技能到物体的参数绑定。 提出一种框架，能够从 RGB-D 观测和不透明技能 ID 中自主发现物体、学习离散表示，并使用约束优化联合发现谓词、提升算子和目标绑定条件。 目标是使机器人能够在抽象层级进行推理，跨长时域规划并泛化到包含更多物体的未见场景。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Worcester Polytechnic Institute (WPI)，机器人工程系</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文旨在解决直接从视觉观测和交互中学习一阶符号世界模型的开放性挑战，无需预定义物体状态或显式技能到物体的参数绑定。</p>
+  <ul class="reading-intro-points"><li>论文旨在解决直接从视觉观测和交互中学习一阶符号世界模型的开放性挑战，无需预定义物体状态或显式技能到物体的参数绑定。</li><li>提出一种框架，能够从 RGB-D 观测和不透明技能 ID 中自主发现物体、学习离散表示，并使用约束优化联合发现谓词、提升算子和目标绑定条件。</li><li>目标是使机器人能够在抽象层级进行推理，跨长时域规划并泛化到包含更多物体的未见场景。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Worcester Polytechnic Institute</strong> (WPI)，机器人工程系</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文旨在解决直接从视觉观测和交互中学习一阶符号世界模型的开放性挑战，无需预定义物体状态或显式技能到物体的参数绑定。</li><li>提出一种框架，能够从 <strong>RGB-D</strong> 观测和不透明技能 <strong>ID</strong> 中自主发现物体、学习离散表示，并使用约束优化联合发现谓词、提升算子和目标绑定条件。</li><li>目标是使机器人能够在抽象层级进行推理，跨长时域规划并泛化到包含更多物体的未见场景。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出首个直接从 <strong>RGB-D</strong> 观测和不透明技能 <strong>ID</strong> 学习一阶 <strong>STRIPS</strong> 世界模型的框架，无需真实物体掩码、位姿或技能参数。</li><li>开发了一种将每个物体编码为离散码的方法，能够分离受技能影响的动态属性和保持不变的不变属性。</li><li>使用 <strong>CP-SAT</strong> 约束求解器从离散转换中归纳物体谓词、目标绑定规则和提升 <strong>STRIPS</strong> 算子。</li><li>实验证明，仅在 <strong>3</strong> 物体场景上训练的模型能够零样本泛化到未见过的 <strong>4-6</strong> 物体重排任务，包括非单调的拾取和推动组合。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>分为三个阶段：<strong>Object Discovery</strong>（物体发现）、<strong>Learning Discrete Object-Level Representations</strong>（离散对象级表示学习）和 <strong>Symbolic Model Learning</strong>（符号模型学习）。</li><li>物体发现：利用固定相机背景不变性，结合颜色、深度和 <strong>DINOv2</strong> 特征进行像素分组，无需真实掩码即可分割物体。</li><li>离散编码：使用共享卷积编码器和 <strong>Finite Scalar Quantization (FSQ)</strong> 将每个掩码区域映射为离散码，包含动态部分和不变部分。</li><li>动态分支训练：通过前向模型预测技能执行后受影响的物体及其代码变化，结合逆模型预测技能 <strong>ID</strong> 以防止代码坍缩。</li><li>不变分支训练：使用 <strong>VICReg</strong> 和边界损失将同一物体在不同位置的特征拉近，将同帧中不同物体的特征推远。</li><li>符号模型学习：使用 <strong>CP-SAT</strong> 学习谓词表和提升算子，将观察到的适用性、后继状态一致性和缺失技能作为软约束，通过两步拟合优化模型。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>仿真环境：<strong>MuJoCo</strong> 数字孪生环境，包含 <strong>UR16e</strong> 机械臂和固定俯视 <strong>RGB-D</strong> 相机。</li><li>物体集：<strong>YCB</strong> 物体（金枪鱼罐头、明胶盒）以及一个宽饼干盒（超出夹爪宽度，只能推）。</li><li>技能库：<strong>34</strong> 个不透明技能，涵盖拾取、放置和推动。</li><li>训练数据：<strong>160</strong> 个训练回合（<strong>4,592</strong> 次转换），场景包含 <strong>3</strong> 个不同物体。</li><li>测试数据：<strong>66</strong> 个未见过的布局任务，包含 <strong>4-6</strong> 个物体，分为 <strong>5</strong> 个任务族。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：<strong>5</strong> 个任务族，包括 Free、Blocked、Swap、Affordance Swap 和 Pocket Trap，测试零样本泛化和多步规划能力。</li><li>评估指标：有效规划率、开环仿真执行成功率、精确后继状态预测准确率。</li><li>关键结果：完整广度优先搜索（<strong>BFS</strong>）在 <strong>198</strong> 个任务中找到有效规划的成功率为 <strong>99.0%</strong>（<strong>196/198</strong>），开环执行成功率为 <strong>87.4%</strong>（<strong>173/198</strong>）。</li><li>在最难的 <strong>6</strong> 物体布局中，开环执行成功率达到 <strong>91.7%</strong>（<strong>44/48</strong>）。</li><li>仅使用 <strong>40</strong> 个训练回合（四分之一数据），模型仍能达到 <strong>94.0%</strong> 的转换准确率和 <strong>96.5%</strong> 的有效规划率。</li><li>与受限搜索基线相比，完整 <strong>BFS</strong> 在需要非单调移动的 Pocket Trap 任务中解决率达到 <strong>100%</strong>（<strong>72/72</strong>），验证了学习到的算子能够捕捉抓取和推开的耦合关系。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

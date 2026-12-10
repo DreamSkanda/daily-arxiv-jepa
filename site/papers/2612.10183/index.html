@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="针对世界模型在物理状态演化中常产生物理不合理结果的问题，提出 PhyEvo-Bench 基准，基于 State Persistence (SP) 和 Interaction Evolution (IE) 两大准则进行评估 现有基准无法有效识别预测模型和生成模型中的两种失败模式，且自动评估器的 AUROC 接近随机猜测水平 提出 History-Guided State Rectification (HSR) 免训练方法，利用可靠早期状态修正后续不合理状态" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification</h1>
             <div class="detail-meta">2026-12-07 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.10183" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.10183" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.10183</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">针对世界模型在物理状态演化中常产生物理不合理结果的问题，提出 PhyEvo-Bench 基准，基于 State Persistence (SP) 和 Interaction Evolution (IE) 两大准则进行评估 现有基准无法有效识别预测模型和生成模型中的两种失败模式，且自动评估器的 AUROC 接近随机猜测水平 提出 History-Guided State Rectification (HSR) 免训练方法，利用可靠早期状态修正后续不合理状态</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">作者 Liming Wan、Lisheng Wen、Lei Zhang 隶属于 重庆大学</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">针对世界模型在物理状态演化中常产生物理不合理结果的问题，提出 PhyEvo-Bench 基准，基于 State Persistence (SP) 和 Interaction Evolution (IE) 两大准则进行评估</p>
+  <ul class="reading-intro-points"><li>针对世界模型在物理状态演化中常产生物理不合理结果的问题，提出 PhyEvo-Bench 基准，基于 State Persistence (SP) 和 Interaction Evolution (IE) 两大准则进行评估</li><li>现有基准无法有效识别预测模型和生成模型中的两种失败模式，且自动评估器的 AUROC 接近随机猜测水平</li><li>提出 History-Guided State Rectification (HSR) 免训练方法，利用可靠早期状态修正后续不合理状态</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li>作者 <strong>Liming Wan</strong>、<strong>Lisheng Wen</strong>、<strong>Lei Zhang</strong> 隶属于 <strong>重庆大学</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>针对<strong>世界模型</strong>在物理状态演化中常产生物理不合理结果的问题，提出 <strong>PhyEvo-Bench</strong> 基准，基于 <strong>State Persistence (SP)</strong> 和 <strong>Interaction Evolution (IE)</strong> 两大准则进行评估</li><li>现有基准无法有效识别预测模型和生成模型中的两种失败模式，且自动评估器的 AUROC 接近随机猜测水平</li><li>提出 <strong>History-Guided State Rectification (HSR)</strong> 免训练方法，利用可靠早期状态修正后续不合理状态</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>State Persistence (SP)</strong> 和 <strong>Interaction Evolution (IE)</strong> 两大物理合理性评估准则</li><li>构建 <strong>PhyEvo-Bench</strong> 基准，包含预测视频对和生成式提示，支持对世界模型物理状态演化的系统化评估</li><li>设计 <strong>Pairwise Accuracy (PairAcc)</strong> 和 <strong>Violation-Sensitive Accuracy (VSA)</strong> 指标，能够在违反发生时刻精确评估预测合理性</li><li>提出 <strong>History-Guided State Rectification (HSR)</strong> 免训练修正方法，通过历史状态约束修正后续不合理状态</li><li>在 <strong>18</strong> 个预测和生成式世界模型上进行试点实验，验证方法的普适性和有效性</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>PhyEvo-Bench</strong> 使用 <strong>Blender</strong> 渲染预测视频对（合理 vs 不合理），并在生成模型中使用不指定结果的提示词</li><li>预测模型评估：将预测未来与合理/不合理未来进行距离比较，结合 <strong>PairAcc</strong> 和 <strong>VSA</strong> 两个指标</li><li>生成模型评估：由三名标注员进行通过/失败判断，涵盖 <strong>PA</strong>、<strong>AC</strong>、<strong>TC</strong>（SP）和 <strong>MC</strong>、<strong>IC</strong>（IE）五个二值指标</li><li><strong>HSR</strong> 方法基于约束卡尔曼滤波的投影原理，从历史观测中估计状态正常范围（球体约束），将超出范围的预测状态投影回边界</li><li>生成模型修正中，使用 <strong>MYRIAD</strong> 预测轨迹、<strong>SAM3</strong> 分割物体位置，并在去噪步骤中通过马氏距离约束混合参考帧与当前帧的潜变量</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>预测模型评估：<strong>SP</strong> 和 <strong>IE</strong> 各 <strong>300</strong> 对视频对</li><li>生成模型评估：<strong>300</strong> 个 <strong>SP</strong> 提示词和 <strong>300</strong> 个 <strong>IE</strong> 提示词</li><li>质量控制中使用 <strong>GPT-5.4</strong> 和 <strong>DeepSeek-V4</strong> 检查语义冲突</li><li>评估模型包括 <strong>VideoMAE-V2</strong>、<strong>OCVPSeq</strong>、<strong>SAVi</strong>、<strong>DINO-Foresight+</strong>、<strong>V-JEPA 2 (ViT-G/L)</strong>、<strong>DDLP</strong>、<strong>SlotFormer</strong>、<strong>G-SWM</strong> 等</li><li>辅助工具：<strong>MYRIAD</strong>（轨迹预测）、<strong>SAM3</strong>（物体分割）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境基于 <strong>PhyEvo-Bench</strong>，预测模型指标包括 <strong>PairAcc</strong>、<strong>VSA</strong>、<strong>AUC</strong>、<strong>Loc. MAE</strong></li><li>现有自动评估器（<strong>VideoPhy-2</strong>、<strong>PhyJudge</strong> 等）AUROC 接近随机水平，无法可靠区分合理与不合理视频</li><li><strong>V-JEPA 2 (ViT-G)</strong> 表现最优，SP 得分 <strong>95.33</strong>，PairAcc 达 <strong>97.00</strong></li><li><strong>HSR</strong> 在多个模型上带来显著提升，例如 <strong>SlotFormer</strong> 的 SP 得分从 <strong>70.33</strong> 提升至 <strong>73.33</strong>（+3.00），PairAcc 从 <strong>72.33</strong> 提升至 <strong>75.33</strong></li><li><strong>HSR</strong> 对弱模型提升更明显，如 <strong>VideoMAE-V2</strong> 的 AUC 提升 <strong>1.97</strong>，<strong>OCVPSeq</strong> 的 AUC 提升 <strong>2.20</strong></li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

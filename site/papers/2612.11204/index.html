@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="针对自动驾驶策略在闭环部署时因动作误差累积导致偏离专家数据分布，且缺乏纠正监督的问题 提出了 Wander 框架，采用训练-蒸馏-适应 三阶段策略，将探索与部署分离 利用世界模型专家提供查询式监督，避免最终策略承担高昂的在线探索成本" />
     
     <script>
       (function() {
@@ -62,17 +62,17 @@
         <div class="detail-hero-grid">
           <div class="detail-hero-cover"><figure class="paper-figure-card paper-figure-card-detail">
   <img class="paper-figure-image" src="https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.11204.webp" alt="Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy" loading="lazy" onclick="window.openPaperFigureImage && window.openPaperFigureImage(this)" />
-  <figcaption class="paper-figure-caption">待生成</figcaption>
+  <figcaption class="paper-figure-caption">针对自动驾驶策略在闭环部署时因动作误差累积导致偏离专家数据分布，且缺乏纠正监督的问题</figcaption>
 </figure></div>
           <div class="detail-hero-copy">
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy</h1>
             <div class="detail-meta">2026-12-07 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.11204" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.11204" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.11204</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">针对自动驾驶策略在闭环部署时因动作误差累积导致偏离专家数据分布，且缺乏纠正监督的问题 提出了 Wander 框架，采用训练-蒸馏-适应 三阶段策略，将探索与部署分离 利用世界模型专家提供查询式监督，避免最终策略承担高昂的在线探索成本</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">同济大学 交通学院</span>
             </div>
           </div>
         </div>
@@ -85,16 +85,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">针对自动驾驶策略在闭环部署时因动作误差累积导致偏离专家数据分布，且缺乏纠正监督的问题</p>
+  <ul class="reading-intro-points"><li>针对自动驾驶策略在闭环部署时因动作误差累积导致偏离专家数据分布，且缺乏纠正监督的问题</li><li>提出了 Wander 框架，采用训练-蒸馏-适应 三阶段策略，将探索与部署分离</li><li>利用世界模型专家提供查询式监督，避免最终策略承担高昂的在线探索成本</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>同济大学</strong> 交通学院</li><li><strong>北卡罗来纳大学教堂山分校</strong> 计算机科学系</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>针对<strong>自动驾驶策略</strong>在闭环部署时因动作误差累积导致偏离专家数据分布，且缺乏纠正监督的问题</li><li>提出了 <strong>Wander</strong> 框架，采用<strong>训练-蒸馏-适应</strong> 三阶段策略，将探索与部署分离</li><li>利用<strong>世界模型专家</strong>提供查询式监督，避免最终策略承担高昂的在线探索成本</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>将多个循环<strong>世界模型专家</strong>的软动作分布蒸馏为统一的 <strong>Transformer-MoE</strong> 学生策略，该策略仅依赖有界观测历史进行动作</li><li>提出<strong>状态跟踪重标记</strong>的 <strong>On-Policy Distillation (OPD)</strong>，在学生自身诱导的闭环状态上重新查询专家，提供密集的纠正监督</li><li>引入<strong>道路到代理</strong>的先验条件，贯穿三个阶段，改善了专家学习、指导了学生模型的 MoE 路由并聚焦了 OPD 更新</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>第一阶段：使用 <strong>DreamerV3</strong> 风格的结构化世界模型强化学习训练场景专家，将表示分为道路和代理分支，实现道路上下文对代理动态的单向条件化</li><li>第二阶段：将专家的软动作分布离线蒸馏至 <strong>Transformer-MoE</strong> 学生模型，通过逐时间步动作 KL 散度和动作组 KL 散度进行优化，并通过路由信号分配条件容量</li><li>第三阶段：进行 <strong>OPD</strong> 适应，收集学生闭环轨迹，使用学生执行的动作推进专家的 RSSM 状态以进行重标记，冻结道路分支仅更新交互相关的网络模块</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>评估数据集基于 <strong>CARLA</strong> 模拟器中的 <strong>CarDreamer</strong> 基准（左转、右转、并道、环岛、超车5个交互驾驶任务）</li><li>论文未明确提及具体的模型规模和参数量</li><li>论文未明确提及使用的 GPU/TPU 等具体计算资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境为 <strong>CARLA</strong> 模拟器，主要指标为<strong>闭环成功率</strong>和专家训练的<strong>回合回报</strong></li><li>场景专家的平均闭环成功率达 <strong>97.9%</strong></li><li>离线蒸馏后的学生模型平均成功率为 <strong>76.8%</strong>，优于 Hard BC (71.3%) 和 DenseFFN (72.3%)</li><li>经过 <strong>OPD</strong> 适应后，平均成功率显著提升至 <strong>90.4%</strong>，而同等更新次数下的继续离线蒸馏下降至 <strong>68.5%</strong></li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

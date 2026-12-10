@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出一种在单 GPU 上 15 分钟内训练即可在真实人形机器人上运行的全身运动跟踪策略 核心原则是“双重匹配硬件”：参考动作重定向和训练机器人模型都需要匹配目标机器人的物理特性 旨在解决将仿真中快速训练的策略部署到真实机器人时的参考动作不可行性（自穿透、无法实现的接触）以及仿真到现实的鸿沟问题" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot</h1>
             <div class="detail-meta">2026-12-06 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09601" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09601" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09601</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出一种在单 GPU 上 15 分钟内训练即可在真实人形机器人上运行的全身运动跟踪策略 核心原则是“双重匹配硬件”：参考动作重定向和训练机器人模型都需要匹配目标机器人的物理特性 旨在解决将仿真中快速训练的策略部署到真实机器人时的参考动作不可行性（自穿透、无法实现的接触）以及仿真到现实的鸿沟问题</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">作者为 Huy Quang Dao 和 Le Chuong Nguyen</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出一种在单 GPU 上 15 分钟内训练即可在真实人形机器人上运行的全身运动跟踪策略</p>
+  <ul class="reading-intro-points"><li>论文提出一种在单 GPU 上 15 分钟内训练即可在真实人形机器人上运行的全身运动跟踪策略</li><li>核心原则是“双重匹配硬件”：参考动作重定向和训练机器人模型都需要匹配目标机器人的物理特性</li><li>旨在解决将仿真中快速训练的策略部署到真实机器人时的参考动作不可行性（自穿透、无法实现的接触）以及仿真到现实的鸿沟问题</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li>作者为 <strong>Huy Quang Dao</strong> 和 <strong>Le Chuong Nguyen</strong></li><li>论文声明为<strong>独立研究</strong>，未隶属于或受相关作品作者或 <strong>Unitree</strong> 认可</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出一种在<strong>单 GPU 上 15 分钟</strong>内训练即可在真实人形机器人上运行的全身运动跟踪策略</li><li>核心原则是“<strong>双重匹配硬件</strong>”：参考动作重定向和训练机器人模型都需要匹配目标机器人的物理特性</li><li>旨在解决将仿真中快速训练的策略部署到真实机器人时的参考动作不可行性（自穿透、无法实现的接触）以及仿真到现实的鸿沟问题</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出在 <strong>15 分钟</strong>内完成真实机器人运动跟踪的训练方案，结合物理感知重定向和带有域随机化的训练机器人模型</li><li>验证了数据质量的重要性：基于物理重定向数据训练的策略在仿真到仿真转移中更鲁棒，尤其是在延迟条件下表现显著提升</li><li>提供基于公开机器人软件的部署路径，控制器能精确匹配训练观测，并支持小空间内的原地运动片段</li><li>在真实的 <strong>Unitree G1</strong> 机器人上成功进行了实际运行验证</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>参考运动重定向</strong>：在包含关节摩擦和自碰撞代理的机器人模型上进行物理感知重定向，使用 <strong>blinkReactor</strong> 实现，消除参考动作中的自穿透现象</li><li><strong>训练策略</strong>：使用 <strong>InstantTrack</strong> 在 <strong>4096 个并行 MuJoCo Warp 环境</strong>中训练单一策略覆盖所有动作剪辑，训练机器人引入与重定向相同的物理效应并进行广泛的域随机化（摩擦、质量、延迟等）</li><li><strong>部署机制</strong>：策略导出为 <strong>ONNX</strong> 文件在机载计算机运行（50Hz 观测与策略，1kHz PD 控制），包含朝向对齐和防摔倒阻尼，并采用原地运动片段适应小空间测试</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>LAFAN1</strong>（48 个片段）和 <strong>AMASS</strong>（149 个舞蹈片段用于泛化验证）</li><li>机器人平台：<strong>Unitree G1</strong>（29 自由度）</li><li>训练资源：<strong>1 个 GPU</strong>，训练时间为 <strong>15 分钟</strong>，使用 <strong>4096 个并行 MuJoCo Warp 环境</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：<strong>Unitree G1</strong> 真实机器人测试及仿真到仿真跨独立模型评估</li><li>主要评估指标：自穿透帧比例、零失败剪辑率、仿真到仿真存活率（不同扰动条件）</li><li>重定向效果：将参考动作的自穿透帧从 <strong>26.9% 降至 0.5%</strong></li><li>训练速度：在 <strong>LAFAN1</strong> 数据上训练 <strong>9 分钟</strong>即达到零失败剪辑</li><li>Sim-to-sim 鲁棒性：基于物理重定向数据的策略在所有运行中存活 <strong>240/252</strong>，在 20ms 延迟下存活率 <strong>100%</strong>（基线仅为 82%）</li><li>真实机器人表现：机载推理每步平均 <strong>3.9ms</strong>，成功执行了 <strong>7 个 LAFAN1</strong> 片段，包括舞蹈和带跳跃的打斗序列</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Source Motion Forcing for Trajectory-Consistent Causal Video Generation - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="针对块因果自回归（AR）视频扩散模型中的空间信用分配问题，标准teacher forcing的flow matching（FM）仅监督噪声未来目标块，干净历史token只能通过跨块注意力间接接收运动反馈 论文发现缓存的干净历史键和值能够控制生成轨迹，且未来位移信息在中间历史层中提前出现 提出Source Motion Forcing（SMF）方法，通过轻量级仅训练时使用的辅助头部直接从中间干净历史对象token回归2D位移，以零推理开销加速轨迹学习" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Source Motion Forcing for Trajectory-Consistent Causal Video Generation</h1>
             <div class="detail-meta">2026-12-07 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.10325" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.10325" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.10325</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">针对块因果自回归（AR）视频扩散模型中的空间信用分配问题，标准teacher forcing的flow matching（FM）仅监督噪声未来目标块，干净历史token只能通过跨块注意力间接接收运动反馈 论文发现缓存的干净历史键和值能够控制生成轨迹，且未来位移信息在中间历史层中提前出现 提出Source Motion Forcing（SMF）方法，通过轻量级仅训练时使用的辅助头部直接从中间干净历史对象token回归2D位移，以零推理开销加速轨迹学习</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">清华大学</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">针对块因果自回归（AR）视频扩散模型中的空间信用分配问题，标准teacher forcing的flow matching（FM）仅监督噪声未来目标块，干净历史token只能通过跨块注意力间接接收运动反馈</p>
+  <ul class="reading-intro-points"><li>针对块因果自回归（AR）视频扩散模型中的空间信用分配问题，标准teacher forcing的flow matching（FM）仅监督噪声未来目标块，干净历史token只能通过跨块注意力间接接收运动反馈</li><li>论文发现缓存的干净历史键和值能够控制生成轨迹，且未来位移信息在中间历史层中提前出现</li><li>提出Source Motion Forcing（SMF）方法，通过轻量级仅训练时使用的辅助头部直接从中间干净历史对象token回归2D位移，以零推理开销加速轨迹学习</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>清华大学</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>针对<strong>块因果自回归（AR）视频扩散模型</strong>中的空间信用分配问题，标准teacher forcing的flow matching（FM）仅监督噪声未来目标块，干净历史token只能通过跨块注意力间接接收运动反馈</li><li>论文发现缓存的干净历史键和值能够控制生成轨迹，且未来位移信息在中间历史层中提前出现</li><li>提出<strong>Source Motion Forcing（SMF）</strong>方法，通过轻量级仅训练时使用的辅助头部直接从中间干净历史对象token回归2D位移，以零推理开销加速轨迹学习</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li><strong>缓存运动机制分析</strong>：通过KV干预实验发现缓存的干净历史键和值控制<strong>Wan2.1</strong>轨迹，中间层值带（L11-L20）影响最大，运动信息分布在中间特征中而非单一方向或注意力头</li><li><strong>Source Motion Forcing方法</strong>：提出零推理开销的训练目标，直接从中间干净历史对象token回归下一块的2D位移，绕过间接的跨块信用分配</li><li><strong>更快的收敛和更强的轨迹</strong>：在多种任务上（网格、抛物线、单/多视角3D台球）加速学习并提高轨迹精度，包括使用现成的<strong>VGGT-Ω</strong>对应关系</li><li><strong>机制解释</strong>：揭示了历史注意力通过2D RoPE相位将位置变化转化为运动表示，并通过关键相位几何引导未来寻址</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>在预训练<strong>Wan2.1-T2V-1.3B</strong>的第<strong>L20层</strong>（30层中的中间层）附加轻量级两层SiLU MLP头部，对干净历史对象token进行位移回归监督</li><li>每个空间补丁预测<strong>4×4=16</strong>个2D偏移量，对应源子帧和目标子帧的所有配对组合</li><li>使用<strong>径向松弛（δ_slack=8px）</strong>和<strong>Huber损失</strong>容忍补丁中心离散化和对应噪声</li><li>总损失为<strong>L = L_FM + λ·L_SMF</strong>（λ=100），推理时丢弃辅助头部保持原生KV缓存不变</li><li>创新点在于直接监督写入KV缓存的源状态，而非通过噪声未来token间接传递梯度</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>预训练模型：<strong>Wan2.1-T2V-1.3B</strong>（30层因果视频扩散Transformer）</li><li>训练数据：<strong>NVIDIA PhysicalAI台球视频</strong>（4096场景），抛物线运动模拟（384×384，9帧），16×16合成网格任务</li><li>台球标准训练：8192序列，2000更新；扩展多视角训练：20480序列，6000更新</li><li>对应关系工具：<strong>VGGT-Ω</strong>、<strong>TAPNext++</strong>、<strong>YOLO</strong>检测器</li><li>训练资源未在文中明确说明</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：抛物线运动预测（N=256测试集）、3D台球自回归视频预测（256场景高运动测试集及扩展集）</li><li>主要指标：成功率（误差≤8px）、ADE（平均位移误差）、FDE（最终位移误差）、Latent MSE、未匹配率、LPIPS</li><li>抛物线5 epoch结果：<strong>SMF成功率48.32%</strong> vs FM 37.99%，ADE降低<strong>25.3%</strong>，Latent MSE降低<strong>24.8%</strong></li><li>抛物线70 epoch结果：SMF成功率<strong>80.11%</strong> vs FM 77.77%</li><li>三种子重复实验：SMF一致性提升<strong>+10.80±2.57 pp</strong>（48.27% vs 37.47%），每个种子均优于FM</li><li>在所有基线方法（<strong>GAD</strong>、<strong>Target-Weighted FM</strong>、<strong>VideoREPA</strong>、<strong>Destination Disp.</strong>）中表现最优</li><li>台球预测中SMF在FDE、ADE等指标上均优于FM和其他基线方法</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

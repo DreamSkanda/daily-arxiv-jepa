@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Decoupling Spatial Memory in Navigation World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文研究导航世界模型在未见场景中泛化能力差的问题，发现这是由于模型学习了空间记忆捷径，即通过定位当前观测并检索记忆中的场景结构来预测未来视图 提出了 DS-NWM（Decoupling Spatial Memory in Navigation World Models）框架，通过对抗学习抑制场景特定的空间记忆知识，使其与可迁移的预测知识解耦 进一步扩展提出 DS-NWM-Mem，在已知场景预测中引入场景特定的记忆模块，证明分开存储的空间记忆是有用的" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Decoupling Spatial Memory in Navigation World Models</h1>
             <div class="detail-meta">2026-12-06 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09794" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09794" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09794</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文研究导航世界模型在未见场景中泛化能力差的问题，发现这是由于模型学习了空间记忆捷径，即通过定位当前观测并检索记忆中的场景结构来预测未来视图 提出了 DS-NWM（Decoupling Spatial Memory in Navigation World Models）框架，通过对抗学习抑制场景特定的空间记忆知识，使其与可迁移的预测知识解耦 进一步扩展提出 DS-NWM-Mem，在已知场景预测中引入场景特定的记忆模块，证明分开存储的空间记忆是有用的</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">清华大学精密仪器系精密测量技术与仪器国家重点实验室</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文研究导航世界模型在未见场景中泛化能力差的问题，发现这是由于模型学习了空间记忆捷径，即通过定位当前观测并检索记忆中的场景结构来预测未来视图</p>
+  <ul class="reading-intro-points"><li>论文研究导航世界模型在未见场景中泛化能力差的问题，发现这是由于模型学习了空间记忆捷径，即通过定位当前观测并检索记忆中的场景结构来预测未来视图</li><li>提出了 DS-NWM（Decoupling Spatial Memory in Navigation World Models）框架，通过对抗学习抑制场景特定的空间记忆知识，使其与可迁移的预测知识解耦</li><li>进一步扩展提出 DS-NWM-Mem，在已知场景预测中引入场景特定的记忆模块，证明分开存储的空间记忆是有用的</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>清华大学</strong>精密仪器系精密测量技术与仪器国家重点实验室</li><li><strong>北京信息科技大学</strong></li><li><strong>Shadow AI</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文研究导航世界模型在未见场景中泛化能力差的问题，发现这是由于模型学习了空间记忆捷径，即通过定位当前观测并检索记忆中的场景结构来预测未来视图</li><li>提出了 DS-NWM（Decoupling Spatial Memory in Navigation World Models）框架，通过对抗学习抑制场景特定的空间记忆知识，使其与可迁移的预测知识解耦</li><li>进一步扩展提出 DS-NWM-Mem，在已知场景预测中引入场景特定的记忆模块，证明分开存储的空间记忆是有用的</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>理论分解了下一观测预测过程，揭示了潜在的"先定位后检索"捷径机制</li><li>通过探针实验证明了绝对位姿可以从预训练的 NWM 中间特征中恢复，验证了空间记忆捷径的存在</li><li>提出 DS-NWM 框架，使用梯度反转层（GRL）和位姿探针进行对抗学习，抑制主干网络中的场景特定空间记忆</li><li>扩展提出 DS-NWM-Mem，在已知场景预测中引入场景特定的记忆模块，证明分离存储的空间记忆知识是有益的</li><li>实验证明 DS-NWM 在未见场景预测和新环境微调方面均优于基线模型</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>基于条件流匹配模型构建导航世界模型主干网络，预测未来观测的潜变量</li><li>在选定的中间特征块后附加一个两层 MLP 位姿探针，用于预测绝对位姿和场景索引</li><li>在中间特征和探针之间放置梯度反转层（GRL），前向传播时保持不变，反向传播时反转并缩放梯度</li><li>探针通过位姿回归损失和场景分类损失进行优化，而主干网络通过预测损失并最小化对抗损失进行优化，迫使主干网络不暴露位姿信息</li><li>在 DS-NWM-Mem 扩展中，为每个 transformer 层添加场景特定的 MemBlock，并使用 StopGrad 防止对抗梯度流入记忆分支</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>Habitat</strong> 仿真平台和 <strong>Matterport3D (MP3D)</strong> 室内场景数据集</li><li>数据集划分为 20 个训练场景和 10 个未见测试场景</li><li>模型采用 <strong>NWM-B</strong> 架构（基于条件扩散 transformer），包含 12 个 DiT 块，参数量约为 190M</li><li>DS-NWM-Mem 扩展额外每个场景增加约 8M 参数</li><li>训练资源为 <strong>1 张 NVIDIA A100 GPU</strong>，训练 400k 步，学习率为 8e-5</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准包括未见场景的单步直接预测（1s, 2s, 4s）、自回归滚动预测、已知场景预测以及在新环境上的微调</li><li>主要评估指标为 DINO 距离、DreamSim、FID 和 LPIPS（均为越低越好）</li><li>DS-NWM 在所有预测时间跨度和所有指标上均优于 <strong>NWM</strong> 基线</li><li>探针实验证明 DS-NWM 中间特征更难恢复绝对位姿，验证了空间记忆捷径被有效抑制</li><li>图像目标导航成功率从 43% 提升至 55%</li><li>微调实验显示 DS-NWM 预训练能更快适应新环境</li><li>DS-NWM-Mem 在已知场景预测中表现最佳，验证了分离场景特定记忆的有效性</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

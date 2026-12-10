@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models - JEPA / 世界模型 每日论文卡</title>
+    <meta name="description" content="论文针对基于 Transformer 的视觉世界模型在处理视觉观测时存在时间冗余、计算效率低下和动作不敏感等问题，提出了 AMODE（Action-Grounded Motion Decomposition）方法。 AMODE 将潜在表示分解为缓慢变化的内容和快速变化的运动，通过锚定前一个潜在状态并仅预测动作驱动的运动残差，实现高效的序列建模。 研究目标是在严格的计算和内存预算下，提升世界模型的预测性能、长期可控性和 rollout 稳定性。" />
+    
+    <script>
+      (function() {
+        try {
+          var themePreference = window.localStorage.getItem('color-theme') || 'system';
+          var systemUsesDarkTheme = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolvedTheme = themePreference === 'system'
+            ? (systemUsesDarkTheme ? 'dark' : 'light')
+            : themePreference;
+          document.documentElement.dataset.theme = resolvedTheme;
+          document.documentElement.dataset.themePreference = themePreference;
+          document.documentElement.style.colorScheme = resolvedTheme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+          document.documentElement.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EJ%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../assets/style.css" />
+  </head>
+  <body class="detail-page" data-paper-id="2612.15008">
+    <div class="page-noise"></div>
+    <div class="page-blur page-blur-a"></div>
+    <div class="page-blur page-blur-b"></div>
+
+    <header class="header detail-page-header">
+      <div class="container">
+        <div class="detail-page-topbar">
+          <a class="back-link" href="../../index.html">返回列表</a>
+          <div class="detail-topbar-actions">
+            <span class="detail-site-name">JEPA / 世界模型 每日论文卡</span>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="当前主题：设备，点击切换主题" title="当前主题：设备">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+  <span class="theme-toggle-label" data-theme-toggle-label>设备</span>
+</button>
+          </div>
+        </div>
+
+        <div class="detail-hero-grid">
+          <div class="detail-hero-cover"><figure class="paper-figure-card paper-figure-card-detail">
+  <img class="paper-figure-image" src="https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.15008.webp" alt="AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models" loading="lazy" onclick="window.openPaperFigureImage && window.openPaperFigureImage(this)" />
+  <figcaption class="paper-figure-caption">论文针对基于 Transformer 的视觉世界模型在处理视觉观测时存在时间冗余、计算效率低下和动作不敏感等问题，提出了 AMODE（Action-Grounded Motion Decomposition）方法。</figcaption>
+</figure></div>
+          <div class="detail-hero-copy">
+            <p class="eyebrow">论文详情</p>
+            <h1 class="detail-page-title">AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models</h1>
+            <div class="detail-meta">2026-12-09 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.15008" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.15008" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.15008</span></div>
+            <p class="detail-summary">论文针对基于 Transformer 的视觉世界模型在处理视觉观测时存在时间冗余、计算效率低下和动作不敏感等问题，提出了 AMODE（Action-Grounded Motion Decomposition）方法。 AMODE 将潜在表示分解为缓慢变化的内容和快速变化的运动，通过锚定前一个潜在状态并仅预测动作驱动的运动残差，实现高效的序列建模。 研究目标是在严格的计算和内存预算下，提升世界模型的预测性能、长期可控性和 rollout 稳定性。</p>
+            <div class="detail-micro-meta">
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">VinUniversity（越南河内）</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container detail-layout">
+      <div class="detail-shell">
+        <article id="detail-body" class="reading-flow"><section class="reading-card reading-card-intro">
+  <div class="reading-card-topline">
+    <span class="reading-badge">一眼看懂</span>
+  </div>
+  <p class="reading-intro-hook">论文针对基于 Transformer 的视觉世界模型在处理视觉观测时存在时间冗余、计算效率低下和动作不敏感等问题，提出了 AMODE（Action-Grounded Motion Decomposition）方法。</p>
+  <ul class="reading-intro-points"><li>论文针对基于 Transformer 的视觉世界模型在处理视觉观测时存在时间冗余、计算效率低下和动作不敏感等问题，提出了 AMODE（Action-Grounded Motion Decomposition）方法。</li><li>AMODE 将潜在表示分解为缓慢变化的内容和快速变化的运动，通过锚定前一个潜在状态并仅预测动作驱动的运动残差，实现高效的序列建模。</li><li>研究目标是在严格的计算和内存预算下，提升世界模型的预测性能、长期可控性和 rollout 稳定性。</li></ul>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>VinUniversity</strong>（越南河内）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
+    <span class="reading-step-note">论文概述</span>
+  </div>
+  <h2>论文概述</h2>
+  <div class="reading-card-content"><ul><li>论文针对基于 Transformer 的视觉世界模型在处理视觉观测时存在时间冗余、计算效率低下和动作不敏感等问题，提出了 <strong>AMODE</strong>（Action-Grounded Motion Decomposition）方法。</li><li><strong>AMODE</strong> 将潜在表示分解为缓慢变化的<strong>内容</strong>和快速变化的<strong>运动</strong>，通过锚定前一个潜在状态并仅预测动作驱动的运动残差，实现高效的序列建模。</li><li>研究目标是在严格的计算和内存预算下，提升世界模型的预测性能、长期可控性和 rollout 稳定性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>识别了 Transformer 世界模型中时间冗余是导致潜在序列建模低效和 rollout 不稳定的关键原因。</li><li>提出了 <strong>AMODE</strong>，一种轻量级的以运动为中心的潜在动力学公式，将持久内容传播与压缩的动作条件残差预测分离开来。</li><li>引入了辅助的动作敏感性正则化目标（包括动作接地的多样性正则化和时间判别器），以改善可控性和长期 rollout 一致性。</li><li>从理论和实验两方面证明了将动力学限制在紧凑的运动表示上可以改善多个 TSSM 世界模型骨干网络的计算-性能权衡。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>运动提取与压缩</strong>：通过阈值后向差分操作提取相邻潜在状态的运动残差，利用轻量级运动压缩器将其投影到低维紧凑空间，去除静态内容冗余。</li><li><strong>运动中心动力学学习</strong>：使用 Transformer State-Space Model (TSSM) 在紧凑运动空间预测未来的动作条件运动残差，并通过加性转换将其提升回原维度作为下一个潜在状态，以原状态作为内容锚点。</li><li><strong>动作接地多样性正则化</strong>：通过采样替代动作并惩罚不同动作产生过度相似的运动残差，防止模型出现动作不敏感的转换崩溃现象。</li><li><strong>时间判别器</strong>：引入多尺度、动作条件的对抗判别器来区分真实与想象的轨迹，确保长程 rollout 的时间连贯性和动作一致性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>Atari100K</strong>（26款游戏）、<strong>DeepMind Visual Control Suite</strong>（20个连续控制任务）</li><li>模型规模：AMODE 变体的隐藏层大小设定为 <strong>384</strong>，而无约束的基准模型默认为 <strong>512</strong></li><li>训练资源：使用单张 <strong>NVIDIA H100 80GB GPU</strong>，采用混合精度计算，未使用梯度检查点</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：Atari100K 和 DeepMind Visual Control Suite (DMC)</li><li>基准对比：与 SimPLe, IRIS, DreamerV3, <strong>Δ-IRIS</strong>, TWM, STORM, <strong>TWISTER</strong> 等模型对比</li><li>主要指标：人类标准化得分均值/中位数、任务得分均值/中位数、FLOPs、内存消耗、长程 rollout 误差</li><li>关键结果：</li></ul>
+<p> - 在 Atari100K 上，<strong>TWISTER+AMODE</strong> 取得了最优的聚合表现，HNS 均值为 <strong>178%</strong>，中位数为 <strong>89%</strong>，达到人类水平的游戏数为 <strong>13</strong>。</p>
+<p> - 在 DMC 上，<strong>TWISTER+AMODE</strong> 同样取得最佳，任务均值达到 <strong>832.9</strong>，中位数达到 <strong>913.4</strong>。</p>
+<p> - 资源效率方面，AMODE 在保持或提升性能的同时，显著减少了 FLOPs 和峰值内存使用。</p>
+<p> - 长程可控性方面，AMODE 有效减缓了 MAE 随 rollout 步数的增长速率，表现出更稳定的长期预测能力。</p></div>
+</section></article>
+        <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
+          <p class="detail-toc-title">阅读目录</p>
+          <nav id="detail-toc-nav" class="detail-toc-nav"></nav>
+        </aside>
+      </div>
+      <nav class="paper-nav"><a class="paper-nav-link paper-nav-prev" href="../../papers/2612.15199/"><span class="paper-nav-label">← 上一篇</span><span class="paper-nav-title">DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding</span></a>
+      <a class="paper-nav-link paper-nav-next" href="../../papers/2612.14899/"><span class="paper-nav-label">下一篇 →</span><span class="paper-nav-title">MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies</span></a></nav>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>内容来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a>，阅读卡片由静态站点生成器构建。</p>
+      </div>
+    </footer>
+
+    <script src="../../assets/theme.js"></script>
+    <script src="../../assets/media.js"></script>
+    <script src="../../assets/analytics.js"></script>
+    <script src="../../assets/paper.js"></script>
+  </body>
+</html>

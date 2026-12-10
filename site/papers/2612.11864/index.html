@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="本文提出了一种将 SE(3) 全身轨迹优化（Whole-Body Trajectory Optimization）与在线可微世界模型模仿学习相结合的框架，用于轮式四足机器人的敏捷运动控制 解决了轮式四足机器人缺乏生物学动作捕捉参考、传统轨迹优化需针对不同技能重新调参，以及模仿学习难以覆盖连续指令范围且内存或运行时开销高的问题" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots</h1>
             <div class="detail-meta">2026-12-07 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.11864" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.11864" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.11864</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">本文提出了一种将 SE(3) 全身轨迹优化（Whole-Body Trajectory Optimization）与在线可微世界模型模仿学习相结合的框架，用于轮式四足机器人的敏捷运动控制 解决了轮式四足机器人缺乏生物学动作捕捉参考、传统轨迹优化需针对不同技能重新调参，以及模仿学习难以覆盖连续指令范围且内存或运行时开销高的问题</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">南京理工大学机械工程学院</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">本文提出了一种将 SE(3) 全身轨迹优化（Whole-Body Trajectory Optimization）与在线可微世界模型模仿学习相结合的框架，用于轮式四足机器人的敏捷运动控制</p>
+  <ul class="reading-intro-points"><li>本文提出了一种将 SE(3) 全身轨迹优化（Whole-Body Trajectory Optimization）与在线可微世界模型模仿学习相结合的框架，用于轮式四足机器人的敏捷运动控制</li><li>解决了轮式四足机器人缺乏生物学动作捕捉参考、传统轨迹优化需针对不同技能重新调参，以及模仿学习难以覆盖连续指令范围且内存或运行时开销高的问题</li><li>提出了一种集成的离线轨迹优化与本体感受模仿学习流水线，覆盖了全向跳跃、双足倒立与后轮站立以及长时序复合机动等敏捷技能</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>南京理工大学机械工程学院</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>本文提出了一种将 <strong>SE(3) 全身轨迹优化</strong>（Whole-Body Trajectory Optimization）与<strong>在线可微世界模型模仿学习</strong>相结合的框架，用于轮式四足机器人的敏捷运动控制</li><li>解决了轮式四足机器人缺乏生物学动作捕捉参考、传统轨迹优化需针对不同技能重新调参，以及模仿学习难以覆盖连续指令范围且内存或运行时开销高的问题</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出了一种集成的离线轨迹优化与本体感受模仿学习流水线，覆盖了全向跳跃、双足倒立与后轮站立以及长时序复合机动等敏捷技能</li><li>提出了单权重 <strong>SE(3) 全身轨迹优化</strong>公式，结合 <strong>SE(3) 流形 SRBD 热启动</strong>、全身动力学残差校正和关节扭矩初始化，在物理量归一化下实现一套冻结权重集生成多种敏捷动作</li><li>提出了共享的世界模型模仿训练框架与策略架构，同时支持固定长时序轨迹和连续指令可调技能，并设计了结合解析缩放与离线预计算 IK 查表的在线运动增强方法</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>在轨迹生成阶段，采用 <strong>SE(3) 李群与切空间参数化</strong>，避免了大俯仰角下的万向节奇异性，通过 SRBD 热启动、全身动力学残差校正和全身轨迹优化进行状态传播</li><li>定义了三态接触相位模板，结合物理量归一化的分段代价函数，使得不同时间尺度与物理尺度的敏捷动作无需重新调整权重</li><li>在模仿学习阶段，采用在线可微世界模型计算解析策略梯度，通过在线运动增强方案（结合解析姿态/速度缩放、离线预计算双足 IK 查找表和在线线性插值）覆盖连续指令空间</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>仿真环境使用 <strong>MuJoCo</strong>，采用自研轮式四足机器人 <strong>ZW1</strong> 的刚体模型</li><li>轨迹优化使用 <strong>Pinocchio</strong> 计算解析导数，并采用 <strong>IPOPT</strong> 内点法求解器</li><li>模仿学习训练迭代 8,000 次</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>在 <strong>MuJoCo</strong> 仿真环境中对 11 种敏捷动作进行了全面评估</li><li>主要评估指标包括求解时间、训练时间、迭代吞吐量和轨迹跟踪误差</li><li>在单一冻结权重集下，11 种动作总求解时间仅 24.03 秒，较无 SRBD 热启动实现 1.69 倍加速（减少 40.8% 求解时间）</li><li>在线运动增强相较于实时 GPU 在线 IK，将训练时间从 41.4 分钟降至 16.2 分钟（2.56 倍加速），稳态迭代吞吐量提升 2.90 倍（从 3.25 提升至 9.42 it/s）</li><li>所有 8 个连续可调技能和 3 个固定复合技能的评估 rollout 均达到 100% 成功率，平移跳跃平均跟踪误差仅 0.69–1.45 cm，偏航跳跃误差 0.61–0.75 度</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>
