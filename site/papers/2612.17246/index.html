@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Understanding and Harnessing Latent Knowledge in Large Foundation Models - JEPA / 世界模型 每日论文卡</title>
+    <meta name="description" content="本文是一篇关于大型基础模型中潜在知识的综合性综述，系统性地定义了潜在知识为模型已学习但在特定任务和访问条件下表达或使用受限的信息与规律。 论文旨在解决模型学习与实际表现之间的差距问题（如重新表述问题导致事实召回失败，或视觉问答中未使用图像却能作答），并追踪潜在知识的形成、组织、发现与验证。 全面探讨了如何通过提示、干预等手段引出和控制潜在知识，以及如何在不同模型间转移和融合这些知识，同时评估其稳定性与可靠性。" />
+    
+    <script>
+      (function() {
+        try {
+          var themePreference = window.localStorage.getItem('color-theme') || 'system';
+          var systemUsesDarkTheme = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolvedTheme = themePreference === 'system'
+            ? (systemUsesDarkTheme ? 'dark' : 'light')
+            : themePreference;
+          document.documentElement.dataset.theme = resolvedTheme;
+          document.documentElement.dataset.themePreference = themePreference;
+          document.documentElement.style.colorScheme = resolvedTheme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+          document.documentElement.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EJ%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../assets/style.css" />
+  </head>
+  <body class="detail-page" data-paper-id="2612.17246">
+    <div class="page-noise"></div>
+    <div class="page-blur page-blur-a"></div>
+    <div class="page-blur page-blur-b"></div>
+
+    <header class="header detail-page-header">
+      <div class="container">
+        <div class="detail-page-topbar">
+          <a class="back-link" href="../../index.html">返回列表</a>
+          <div class="detail-topbar-actions">
+            <span class="detail-site-name">JEPA / 世界模型 每日论文卡</span>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="当前主题：设备，点击切换主题" title="当前主题：设备">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+  <span class="theme-toggle-label" data-theme-toggle-label>设备</span>
+</button>
+          </div>
+        </div>
+
+        <div class="detail-hero-grid">
+          <div class="detail-hero-cover"><figure class="paper-figure-card paper-figure-card-detail">
+  <img class="paper-figure-image" src="https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.17246.webp" alt="Understanding and Harnessing Latent Knowledge in Large Foundation Models" loading="lazy" onclick="window.openPaperFigureImage && window.openPaperFigureImage(this)" />
+  <figcaption class="paper-figure-caption">本文是一篇关于大型基础模型中潜在知识的综合性综述，系统性地定义了潜在知识为模型已学习但在特定任务和访问条件下表达或使用受限的信息与规律。</figcaption>
+</figure></div>
+          <div class="detail-hero-copy">
+            <p class="eyebrow">论文详情</p>
+            <h1 class="detail-page-title">Understanding and Harnessing Latent Knowledge in Large Foundation Models</h1>
+            <div class="detail-meta">2026-12-10 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.17246" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.17246" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.17246</span></div>
+            <p class="detail-summary">本文是一篇关于大型基础模型中潜在知识的综合性综述，系统性地定义了潜在知识为模型已学习但在特定任务和访问条件下表达或使用受限的信息与规律。 论文旨在解决模型学习与实际表现之间的差距问题（如重新表述问题导致事实召回失败，或视觉问答中未使用图像却能作答），并追踪潜在知识的形成、组织、发现与验证。 全面探讨了如何通过提示、干预等手段引出和控制潜在知识，以及如何在不同模型间转移和融合这些知识，同时评估其稳定性与可靠性。</p>
+            <div class="detail-micro-meta">
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">National University of Singapore（新加坡国立大学）</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container detail-layout">
+      <div class="detail-shell">
+        <article id="detail-body" class="reading-flow"><section class="reading-card reading-card-intro">
+  <div class="reading-card-topline">
+    <span class="reading-badge">一眼看懂</span>
+  </div>
+  <p class="reading-intro-hook">本文是一篇关于大型基础模型中潜在知识的综合性综述，系统性地定义了潜在知识为模型已学习但在特定任务和访问条件下表达或使用受限的信息与规律。</p>
+  <ul class="reading-intro-points"><li>本文是一篇关于大型基础模型中潜在知识的综合性综述，系统性地定义了潜在知识为模型已学习但在特定任务和访问条件下表达或使用受限的信息与规律。</li><li>论文旨在解决模型学习与实际表现之间的差距问题（如重新表述问题导致事实召回失败，或视觉问答中未使用图像却能作答），并追踪潜在知识的形成、组织、发现与验证。</li><li>全面探讨了如何通过提示、干预等手段引出和控制潜在知识，以及如何在不同模型间转移和融合这些知识，同时评估其稳定性与可靠性。</li></ul>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>National University of Singapore</strong>（新加坡国立大学）</li><li><strong>NExT++ Research Centre</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
+    <span class="reading-step-note">论文概述</span>
+  </div>
+  <h2>论文概述</h2>
+  <div class="reading-card-content"><ul><li>本文是一篇关于大型基础模型中<strong>潜在知识</strong>的综合性综述，系统性地定义了潜在知识为模型已学习但在特定任务和访问条件下表达或使用受限的信息与规律。</li><li>论文旨在解决模型学习与实际表现之间的差距问题（如重新表述问题导致事实召回失败，或视觉问答中未使用图像却能作答），并追踪潜在知识的形成、组织、发现与验证。</li><li>全面探讨了如何通过提示、干预等手段引出和控制潜在知识，以及如何在不同模型间转移和融合这些知识，同时评估其稳定性与可靠性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>相对于任务及其访问条件定义了<strong>潜在知识</strong>，澄清了其与参数化知识、隐式知识、暗知识等相关概念的区别，并将事实召回、感知判断和实践技能纳入统一框架。</li><li>提出从<strong>知识内容、内部载体、研究操作和验证证据</strong>四个分析维度比较代表性研究，明确了行为比较、读数和干预在验证知识获取及其在决策中作用的不同证据效力。</li><li>研究了如何通过提示和干预引出与控制潜在知识，并从接收者视角评估知识的转移与融合，区分了对已有知识的线索、为单例提供的证据以及在新增入上的能力重用。</li><li>将评估划分为<strong>项目级、响应级和模型级</strong>三个层次，将其与评估知识稳定性、答案可靠性和模型整体能力所需的证据相对应，并权衡了使用潜在知识的收益与计算成本。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>采用文献综述与多维分类的方法，通过四个维度（内容、载体、操作、证据）系统梳理了大型基础模型潜在知识的相关研究。</li><li>回顾了多种发现与验证技术，包括跨条件行为比较、线性探针、参数与组件功能解释（如知识神经元）、跨层信息流追踪及因果干预测试（如反事实测试和激活修补）。</li><li>探讨了知识引出与控制方法，如提示与解码策略、构建任务读数、对神经元/特征/子空间进行干预以及跨层信息流控制。</li><li>分析了跨模型知识转移与融合的机制，包括识别可重用知识、对齐表示与组件、测试目标模型对转移信息的使用，以及管理多源知识合并时的干扰。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>涉及的基准与数据集：<strong>VQA v2.0</strong>、<strong>LPAQA</strong>、<strong>LAMA</strong>、<strong>TOFU</strong>（虚构知识遗忘）、<strong>RULER</strong>（长上下文基准）、<strong>MMBench CircularEval</strong> 等。</li><li>涉及的代表性模型：<strong>BERT</strong>、<strong>ELMo</strong>、<strong>Gemma 2</strong>（2B 和 9B 参数）、<strong>SmolLM3</strong>、<strong>LLaVA-v1.5-7B</strong>、<strong>Othello-GPT</strong> 等。</li><li>作为综述论文，未涉及统一的训练过程，但详细列举了所调研文献中使用的各类模型规模与基准资源。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境覆盖多模态稳定性实验、事实正确性隐藏状态分析以及跨条件（如不同提示模板、语言、模态）的行为对比。</li><li>主要评估指标包括：Top-1 准确率、召回差异、任务准确率、选项排序敏感性、安全差距及生成控制能力等。</li><li>关键实验结论示例：在 <strong>Othello-GPT</strong> 中，修改内部棋盘状态会使预测转向修改后合法的走法；<strong>CALM</strong> 通过接口连接两个独立准确率不足 1% 的模型，在留存表达式上达到了 84.3% 的准确率；在 <strong>Gemma 2</strong> 上的 <strong>AxBench</strong> 测试表明，简单的激活方向能有效检测概念，但直接提示在控制生成文本方面表现最佳。</li></ul></div>
+</section></article>
+        <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
+          <p class="detail-toc-title">阅读目录</p>
+          <nav id="detail-toc-nav" class="detail-toc-nav"></nav>
+        </aside>
+      </div>
+      <nav class="paper-nav"><a class="paper-nav-link paper-nav-prev" href="../../papers/2612.17284/"><span class="paper-nav-label">← 上一篇</span><span class="paper-nav-title">Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead</span></a>
+      <a class="paper-nav-link paper-nav-next" href="../../papers/2612.17162/"><span class="paper-nav-label">下一篇 →</span><span class="paper-nav-title">DONK: Multiplayer World Models with Generative World State</span></a></nav>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>内容来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a>，阅读卡片由静态站点生成器构建。</p>
+      </div>
+    </footer>
+
+    <script src="../../assets/theme.js"></script>
+    <script src="../../assets/media.js"></script>
+    <script src="../../assets/analytics.js"></script>
+    <script src="../../assets/paper.js"></script>
+  </body>
+</html>
