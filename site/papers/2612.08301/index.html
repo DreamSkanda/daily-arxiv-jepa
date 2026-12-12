@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Action-Efficient Planning with Memory-Augmented Latent World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文研究机器人在部署时动力学发生变化时，如何利用预测误差更快地达到当前目标的问题 提出了一种小型外部 动作门控记忆（action-gated memory） 模块，每次尝试开始时为空白，每5个动作后根据预测误差更新记忆，在下一次规划时由候选动作控制存储修正对预测的影响强度 目标是在动作预算有限的情况下，通过记忆增强的潜在世界模型让机器人更高效地达到目标" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Action-Efficient Planning with Memory-Augmented Latent World Models</h1>
             <div class="detail-meta">2026-12-04 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08301" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08301" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08301</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文研究机器人在部署时动力学发生变化时，如何利用预测误差更快地达到当前目标的问题 提出了一种小型外部 动作门控记忆（action-gated memory） 模块，每次尝试开始时为空白，每5个动作后根据预测误差更新记忆，在下一次规划时由候选动作控制存储修正对预测的影响强度 目标是在动作预算有限的情况下，通过记忆增强的潜在世界模型让机器人更高效地达到目标</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">New York University（纽约大学），作者为 Dongkyu Cho 和 Rumi Ch…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文研究机器人在部署时动力学发生变化时，如何利用预测误差更快地达到当前目标的问题</p>
+  <ul class="reading-intro-points"><li>论文研究机器人在部署时动力学发生变化时，如何利用预测误差更快地达到当前目标的问题</li><li>提出了一种小型外部 动作门控记忆（action-gated memory） 模块，每次尝试开始时为空白，每5个动作后根据预测误差更新记忆，在下一次规划时由候选动作控制存储修正对预测的影响强度</li><li>目标是在动作预算有限的情况下，通过记忆增强的潜在世界模型让机器人更高效地达到目标</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>New York University</strong>（纽约大学），作者为 <strong>Dongkyu Cho</strong> 和 <strong>Rumi Chunara</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文研究机器人在部署时动力学发生变化时，如何利用预测误差更快地达到当前目标的问题</li><li>提出了一种小型外部 <strong>动作门控记忆（action-gated memory）</strong> 模块，每次尝试开始时为空白，每5个动作后根据预测误差更新记忆，在下一次规划时由候选动作控制存储修正对预测的影响强度</li><li>目标是在动作预算有限的情况下，通过记忆增强的潜在世界模型让机器人更高效地达到目标</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出了 <strong>动作门控记忆</strong> 机制，每个动作为每个注意力头缩放一个向量，仅占用 <strong>12 KiB</strong> 存储空间</li><li>在两组独立的模拟推动目标上，将记忆添加到 <strong>AdaJEPA</strong> 的标准更新中，使采样规划器在50个动作内多达到约 <strong>12%</strong> 的目标，并在150动作预算下平均每次尝试少用 <strong>3-4个动作</strong></li><li>证明了即使冻结世界模型权重，仅启用记忆写入也能节省大量动作（采样规划节省 <strong>29个动作</strong>，梯度规划节省 <strong>19个动作</strong>）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>基于 <strong>AdaJEPA</strong> 的潜在世界模型，使用 <strong>ResNet</strong> 图像编码器和 <strong>Transformer</strong> 预测器</li><li>每5个执行动作后，比较预测结果与观测结果，用 <strong>Adam</strong> 一步优化更新记忆向量</li><li>门控函数为 $g_h(a) = 1 + \tanh((e(a) - e(0))^\top p_h)$，其中 $e(a)$ 为候选动作嵌入，$p_h$ 为固定方向，使不同方向的动作获得不同的记忆读取强度</li><li>记忆存储 <strong>6,144个值</strong>（16位精度），通过层内现有的输出投影映射为修正项并加到注意力输出上</li><li>使用两种规划器：<strong>CEM（交叉熵方法）</strong> 采样规划器和 <strong>梯度规划器</strong>，均每5个动作重新规划</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li><strong>PushObj</strong>：基于平面推动任务，7种物体形状，每种150个目标，3个规划器种子，共两组1,050个配对目标</li><li><strong>PointMaze</strong>：来自 <strong>D4RL</strong> 的点质量环境（PointMaze-Medium），150个配对目标，3种动力学设置（默认、低质量、高阻尼）</li><li>使用 <strong>AdaJEPA</strong> 的发布检查点，模型参数量为 <strong>3,660,448</strong></li><li>记忆模块仅 <strong>12 KiB</strong>（6,144个值）</li><li>论文未明确提及具体GPU/TPU训练资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境为模拟推动和导航任务，基准为 <strong>AdaJEPA</strong> 的标准权重更新</li><li>主要指标：给定动作预算下达到目标的比例、每次尝试的平均动作数</li><li>推动任务中，添加记忆在50个动作内将成功率从450提升至505（第一组）、457至511（第二组），CEM在150动作预算下分别节省 <strong>3.85</strong> 和 <strong>3.45</strong> 个动作/尝试</li><li>冻结权重实验中，在64个L-block和square目标上，启用写入相对禁用写入节省 <strong>29.45</strong> 个动作（CEM）和 <strong>19.45</strong> 个动作（梯度规划）</li><li>I-block实验中，写入使CEM在100个动作内成功率从38提升至71个目标</li><li>PointMaze中，低质量设置下50个动作内多达到8个目标，但整体导航任务中收益有限</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

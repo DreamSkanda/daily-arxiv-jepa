@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出了 SoundMimic，一种能够同时跟踪人类手部运动和接触声音的反馈策略，用于复现 ASMR 风格的敲击、叩击和刮擦等操作技能。 机器人手仅跟随人类手部运动无法获得正确的接触，而录制的声音携带了缺失的接触信息（如时间、部位和力度）。 研究旨在解决开环计划无法在毫秒和毫米级别保持接触精度的问题，通过将声音作为参考信号来指导策略产生正确的接触。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model</h1>
             <div class="detail-meta">2026-12-06 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09444" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09444" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09444</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出了 SoundMimic，一种能够同时跟踪人类手部运动和接触声音的反馈策略，用于复现 ASMR 风格的敲击、叩击和刮擦等操作技能。 机器人手仅跟随人类手部运动无法获得正确的接触，而录制的声音携带了缺失的接触信息（如时间、部位和力度）。 研究旨在解决开环计划无法在毫秒和毫米级别保持接触精度的问题，通过将声音作为参考信号来指导策略产生正确的接触。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Robotics and Mechanisms Laboratory (RoMeLa), Depart…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,59 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出了 SoundMimic，一种能够同时跟踪人类手部运动和接触声音的反馈策略，用于复现 ASMR 风格的敲击、叩击和刮擦等操作技能。</p>
+  <ul class="reading-intro-points"><li>论文提出了 SoundMimic，一种能够同时跟踪人类手部运动和接触声音的反馈策略，用于复现 ASMR 风格的敲击、叩击和刮擦等操作技能。</li><li>机器人手仅跟随人类手部运动无法获得正确的接触，而录制的声音携带了缺失的接触信息（如时间、部位和力度）。</li><li>研究旨在解决开环计划无法在毫秒和毫米级别保持接触精度的问题，通过将声音作为参考信号来指导策略产生正确的接触。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Robotics and Mechanisms Laboratory (RoMeLa)</strong>, Department of Mechanical and Aerospace Engineering, <strong>University of California, Los Angeles</strong>, CA 90095, USA</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>SoundMimic</strong>，一种能够同时跟踪人类手部运动和接触声音的反馈策略，用于复现 ASMR 风格的敲击、叩击和刮擦等操作技能。</li><li>机器人手仅跟随人类手部运动无法获得正确的接触，而录制的声音携带了缺失的接触信息（如时间、部位和力度）。</li><li>研究旨在解决开环计划无法在毫秒和毫米级别保持接触精度的问题，通过将声音作为参考信号来指导策略产生正确的接触。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出了同时跟踪运动和接触声音的任务，针对结果为声音的操作技能。</li><li>开发了一种仅从人类演示中学习的声学世界模型，该模型基于手部无关的接触描述和物体声音特征，可预测机器人手接触的声音，且在手的运动上可微。</li><li>构建了一条从关节指令到声音的可微链，包含学习到的机器人动力学、接触几何和声学世界模型。</li><li>训练了一个单一的反馈策略，用于未见过的演示，通过该可微链进行训练。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>数据收集与处理</strong>：使用两台立体相机和便携录音机记录人类在刚性物体上的点击、轻拍、叩击和刮擦声音。使用 <strong>FoundationPose</strong> 跟踪物体位姿，<strong>WiLoR</strong> 重建手部。</li><li><strong>接触描述</strong>：通过一个向量描述手指与物体表面的关系，包括间隙、闭合速度、滑动速度和指甲/皮肤的接近度。该描述为人手和机器人手共享。</li><li><strong>声学世界模型</strong>：基于模态声音合成原理，使用循环神经网络根据接触描述和物体的带状特征预测声音。模型在 <strong>ObjectFolder 2.0</strong> 模拟数据上预训练，并在真实录制数据上微调。</li><li><strong>策略与训练</strong>：策略网络读取机器人状态和参考预览（包括运动、声音和敲击时间表），输出关节位置目标修正。通过可微链将运动和声音误差反向传播以训练策略。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li><strong>数据集</strong>：Set A（8个物体，73分钟录制，4577个声音），Set B（6个未见物体，35分钟录制，1342个声音）；<strong>ObjectFolder 2.0</strong> 模拟数据用于预训练。</li><li><strong>模型规模</strong>：声学世界模型有 60 万参数；策略网络为三层 512 单元的网络。</li><li><strong>训练资源</strong>：一次训练运行在单个 GPU 上需要 100 分钟；使用 <strong>MuJoCo</strong> 模拟器在 GPU 上并行运行 1024 个机器人。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li><strong>评估环境</strong>：在物理模拟器中对 35 个保留的演示进行测试，并进行了一次在真实硬件上的序列实验。</li><li><strong>主要评估指标</strong>：接触成功率（%）、使用演示手指部位的成功率（%）、响度匹配度、音调误差。</li><li><strong>关键实验结果</strong>：</li></ul>
+<p> - 在模拟中，<strong>SoundMimic</strong> 在保留的点击和轻拍演示中实现了 <strong>83%</strong> 的接触成功率，而开环重放为 <strong>67%</strong>，仅运动策略为 <strong>55%</strong>。</p>
+<p> - 在模型存在误差（如手部关节偏移 4 度）的情况下，<strong>SoundMimic</strong> 结合优化指令保持了 <strong>85%</strong> 的接触成功率，而开环优化指令降至 <strong>79%</strong>。</p>
+<p> - 在真实硬件实验中，包含 48 个点击的序列中，<strong>SoundMimic</strong> 成功完成全部 <strong>48</strong> 个，而没有反馈的开环计划仅完成 <strong>40</strong> 个。</p></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

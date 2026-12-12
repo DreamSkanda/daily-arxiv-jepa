@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Recover, Then Reinforce: Post-Training Distilled World Models for Long-Horizon Interaction - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="实时视频到视频世界模型依赖蒸馏后的自回归生成器，但蒸馏过程会抑制稀有交互轨迹，导致长时交互难以维持。 论文提出 RTR (Recover, Then Reinforce) 两阶段后训练框架，旨在恢复并增强蒸馏模型的长时交互能力。 解决了蒸馏模型无法可靠执行长时交互，且直接监督微调或强化学习效果差或计算昂贵的问题。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Recover, Then Reinforce: Post-Training Distilled World Models for Long-Horizon Interaction</h1>
             <div class="detail-meta">2026-12-06 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09450" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09450" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09450</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">实时视频到视频世界模型依赖蒸馏后的自回归生成器，但蒸馏过程会抑制稀有交互轨迹，导致长时交互难以维持。 论文提出 RTR (Recover, Then Reinforce) 两阶段后训练框架，旨在恢复并增强蒸馏模型的长时交互能力。 解决了蒸馏模型无法可靠执行长时交互，且直接监督微调或强化学习效果差或计算昂贵的问题。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Decart.ai</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">实时视频到视频世界模型依赖蒸馏后的自回归生成器，但蒸馏过程会抑制稀有交互轨迹，导致长时交互难以维持。</p>
+  <ul class="reading-intro-points"><li>实时视频到视频世界模型依赖蒸馏后的自回归生成器，但蒸馏过程会抑制稀有交互轨迹，导致长时交互难以维持。</li><li>论文提出 RTR (Recover, Then Reinforce) 两阶段后训练框架，旨在恢复并增强蒸馏模型的长时交互能力。</li><li>解决了蒸馏模型无法可靠执行长时交互，且直接监督微调或强化学习效果差或计算昂贵的问题。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Decart.ai</strong></li><li><strong>Massachusetts Institute of Technology</strong></li><li><strong>INSIGHT Lab, Ben-Gurion University of the Negev, Israel</strong></li><li><strong>Google DeepMind</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>实时视频到视频世界模型依赖蒸馏后的自回归生成器，但蒸馏过程会抑制稀有交互轨迹，导致长时交互难以维持。</li><li>论文提出 <strong>RTR</strong> (Recover, Then Reinforce) 两阶段后训练框架，旨在恢复并增强蒸馏模型的长时交互能力。</li><li>解决了蒸馏模型无法可靠执行长时交互，且直接监督微调或强化学习效果差或计算昂贵的问题。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>识别了实时视频世界模型中由于蒸馏导致长时交互轨迹被抑制的挑战，指出直接微调或强化学习无法有效恢复。</li><li>提出 <strong>RTR</strong> 框架，通过任务向量转移无需重新蒸馏即可将交互能力恢复到蒸馏模型中。</li><li>引入 <strong>DAVPO</strong> (Dual-horizon Autoregressive Video Policy Optimization) 算法，首次为自回归视频世界模型设计双时间跨度信用分配。</li><li>在 <strong>Lucy</strong> 模型上的三种交互场景中显著降低轨迹误差，并通过实时部署验证了有效性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>恢复阶段：在非蒸馏教师模型上微调交互数据，提取权重差作为任务向量，直接转移到蒸馏模型，使成功交互回到可采样分布。</li><li>强化阶段：在恢复的模型上附加 <strong>LoRA</strong> 适配器，使用 <strong>DAVPO</strong> 算法基于自身采样进行策略优化。</li><li><strong>DAVPO</strong> 创新：对每个生成的视频块在两个时间跨度上分配信用，短期信用捕捉直接后果，长期信用捕捉对整个回合的持久影响。</li><li>使用基于状态的奖励，比较交互对象与目标状态，捕捉交互的时机和持久性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>数据集：交互数据集（包含球交互、猫跟随、打沙袋交互、拉拉链等场景数据）</li><li>模型：<strong>Lucy</strong>（实时视频到视频世界模型），包含非蒸馏教师模型和蒸馏学生模型</li><li>训练资源：未在提供文本中明确提及</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：<strong>Lucy</strong> 实时视频世界模型</li><li>评估场景：球交互、猫跟随、打沙袋交互</li><li>主要评估指标：轨迹误差</li><li>关键实验结果：相比基线模型，<strong>RTR</strong> 在球交互任务上降低轨迹误差 <strong>73.6%</strong>，猫跟随任务降低 <strong>67.8%</strong>，打沙袋交互任务降低 <strong>21.3%</strong>，实时部署验证了改进的持久性。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

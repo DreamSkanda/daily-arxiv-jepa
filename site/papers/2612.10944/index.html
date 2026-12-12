@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出 JAM（Joint-Embedding Predictive Action Model），一种用于多视角、语言引导机器人控制的联合嵌入预测动作模型 将每个多视角观测编码为单一场景状态令牌，通过共享因果预测器同时承担世界模型和控制策略的角色 解决现有世界动作模型（WAMs）在固定视觉表示空间预测目标、依赖昂贵采样规划而非直接语言引导控制的问题" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control</h1>
             <div class="detail-meta">2026-12-04 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.10944" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.10944" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.10944</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出 JAM（Joint-Embedding Predictive Action Model），一种用于多视角、语言引导机器人控制的联合嵌入预测动作模型 将每个多视角观测编码为单一场景状态令牌，通过共享因果预测器同时承担世界模型和控制策略的角色 解决现有世界动作模型（WAMs）在固定视觉表示空间预测目标、依赖昂贵采样规划而非直接语言引导控制的问题</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">上海交通大学人工智能学院（School of Artificial Intelligence, Sha…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出 JAM（Joint-Embedding Predictive Action Model），一种用于多视角、语言引导机器人控制的联合嵌入预测动作模型</p>
+  <ul class="reading-intro-points"><li>提出 JAM（Joint-Embedding Predictive Action Model），一种用于多视角、语言引导机器人控制的联合嵌入预测动作模型</li><li>将每个多视角观测编码为单一场景状态令牌，通过共享因果预测器同时承担世界模型和控制策略的角色</li><li>解决现有世界动作模型（WAMs）在固定视觉表示空间预测目标、依赖昂贵采样规划而非直接语言引导控制的问题</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>上海交通大学人工智能学院</strong>（School of Artificial Intelligence, Shanghai Jiao Tong University）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出 <strong>JAM</strong>（Joint-Embedding Predictive Action Model），一种用于多视角、语言引导机器人控制的联合嵌入预测动作模型</li><li>将每个多视角观测编码为单一场景状态令牌，通过共享因果预测器同时承担世界模型和控制策略的角色</li><li>解决现有世界动作模型（WAMs）在固定视觉表示空间预测目标、依赖昂贵采样规划而非直接语言引导控制的问题</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出通过共享因果预测器统一动力学预测和语言引导动作生成的框架，每个观测仅用一个学习状态令牌表示</li><li>联合优化观测状态、未来目标和策略，结合转换损失、动作损失、分布正则化和运动对齐，鼓励信息丰富的预测状态</li><li>在 <strong>LIBERO</strong> 上以仅 <strong>0.09B</strong> 参数实现 <strong>98.4%</strong> 平均成功率，推理延迟 <strong>25.7ms</strong>，比 <strong>π₀.₅</strong> 快 <strong>10.1×</strong>、比 <strong>Fast-WAM</strong> 快 <strong>20.1×</strong></li><li>框架扩展至 <strong>RoboTwin 2.0</strong> 双臂操作任务，<strong>0.37B</strong> 变体达到 <strong>84.64%</strong> 平均成功率</li><li>通过控制消融和冻结状态/运动读出分析所学表示的质量</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>视觉编码器：<strong>DINOv3</strong> 初始化的 <strong>ViT</strong> 骨干网络 + <strong>MLP Aggregator</strong>，将多视角观测融合为单一场景状态令牌</li><li>共享因果预测器：一个因果 <strong>Transformer</strong> 同时支持世界分支（动作条件下预测下一状态转换）和策略分支（语言条件下生成动作块并预测状态变化）</li><li>联合训练目标：转换损失（MSE匹配潜在速度）+ 动作损失 + 子空间分布正则化（VISReg，鼓励高斯分布）+ 运动对齐（将潜在位移与编码图像差异对齐）</li><li>闭环推理：单次前向传播生成动作块，执行后新观测刷新历史，无需本体感觉输入</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li><strong>LIBERO</strong>：40个任务（Spatial/Object/Goal/Long四个套件），使用Fast-WAM预处理数据，224×224 RGB，OSC动作</li><li><strong>RoboTwin 2.0</strong>：50个双臂操作任务，Clean和Random两种条件</li><li>模型规模：LIBERO <strong>0.09B</strong>；RoboTwin <strong>Small 0.09B</strong> 和 <strong>Base 0.37B</strong>（不含冻结的 <strong>SigLIP</strong> 文本编码器）</li><li>训练资源：<strong>4× A100 GPU</strong>，LIBERO训练约 <strong>2.0小时</strong>，全局batch size 64，AdamW优化器，BF16精度</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：<strong>LIBERO</strong>（50个初始状态×40任务=2000次试验）和 <strong>RoboTwin 2.0</strong>（100次/任务×50任务×2条件）</li><li>主要指标：任务成功率（%）、模型参数量、查询延迟</li><li><strong>LIBERO</strong> 结果：平均 <strong>98.4%</strong> 成功率，延迟 <strong>25.7ms</strong>，优于 <strong>OpenVLA</strong>（76.5%）、<strong>π₀.₅</strong>（96.9%, 259.1ms）、<strong>Fast-WAM</strong>（97.6%, 515.7ms）</li><li><strong>RoboTwin 2.0</strong> 结果：<strong>JAM Base</strong>（0.37B）达到 <strong>84.64%</strong> 平均成功率，<strong>JAM Small</strong>（0.09B）达到 <strong>72.44%</strong></li><li>消融实验：仅动作模仿为 <strong>88.0%</strong>（vs 完整目标 <strong>98.4%</strong>），冻结编码器降至 <strong>93.9%</strong>，去除运动对齐降至 <strong>94.2%</strong></li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

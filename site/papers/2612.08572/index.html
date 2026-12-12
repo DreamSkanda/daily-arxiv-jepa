@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出 LuBan，一个世界模型 BPTT 框架，通过在学习的残差世界模型中进行短想象展开，优化由 PPO 初始化的多步态策略。 解决了四足机器人在超出稀疏平地演示范围（如不同速度、高度和地形）时保持自然步态的难题。 引入连续梯度条件(CGC)来解决对抗性 BPTT 中存在的一阶梯度消失、冲突和不连续问题。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08572" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08572" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08572</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出 LuBan，一个世界模型 BPTT 框架，通过在学习的残差世界模型中进行短想象展开，优化由 PPO 初始化的多步态策略。 解决了四足机器人在超出稀疏平地演示范围（如不同速度、高度和地形）时保持自然步态的难题。 引入连续梯度条件(CGC)来解决对抗性 BPTT 中存在的一阶梯度消失、冲突和不连续问题。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">北京建筑大学 (Beijing University of Civil Engineering and…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出 LuBan，一个世界模型 BPTT 框架，通过在学习的残差世界模型中进行短想象展开，优化由 PPO 初始化的多步态策略。</p>
+  <ul class="reading-intro-points"><li>提出 LuBan，一个世界模型 BPTT 框架，通过在学习的残差世界模型中进行短想象展开，优化由 PPO 初始化的多步态策略。</li><li>解决了四足机器人在超出稀疏平地演示范围（如不同速度、高度和地形）时保持自然步态的难题。</li><li>引入连续梯度条件(CGC)来解决对抗性 BPTT 中存在的一阶梯度消失、冲突和不连续问题。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>北京建筑大学</strong> (Beijing University of Civil Engineering and Architecture) 智能科学与技术学院</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出 <strong>LuBan</strong>，一个世界模型 BPTT 框架，通过在学习的残差世界模型中进行短想象展开，优化由 <strong>PPO</strong> 初始化的多步态策略。</li><li>解决了四足机器人在超出稀疏平地演示范围（如不同速度、高度和地形）时保持自然步态的难题。</li><li>引入连续梯度条件(CGC)来解决对抗性 BPTT 中存在的一阶梯度消失、冲突和不连续问题。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>连续梯度条件(CGC)</strong>：结合无裁剪的高度调制风格先验、目标高度重置、可微着陆、平滑碰撞和直通地形梯度，解决对抗性世界模型 BPTT 中的梯度病态问题。</li><li>设计 <strong>双模态优化机制</strong>：在共享的单位范数步态潜在空间中结合残差世界模型、软生存加权和分离的潜在锚定。</li><li>在 <strong>Qua</strong> 低成本四足机器人上实现 <strong>零样本</strong> 硬件部署，涵盖站立、蹲伏、五种命令步态、干扰恢复及自适应崎岖地形穿越。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>双模态潜在执行器</strong>：通过15维单位范数步态潜在空间共享底层执行器，包含命令模式和自适应模式，并采用分离的潜在锚定保持自适应行为的自然性。</li><li><strong>在线模型拟合</strong>：训练残差世界模型预测状态增量与接触信息，结合均匀采样、优先级采样和罕见事件归档提高模型在复杂接触动态下的拟合能力。</li><li><strong>世界模型 BPTT</strong>：在冻结世界模型、判别器和评论家网络的情况下，通过32步想象展开和软生存加权回报优化执行器网络。</li><li><strong>连续梯度条件(CGC)</strong>：分为风格梯度条件（未裁剪且随高度线性衰减的风格奖励）和接触/地形梯度条件（可微正向运动学着陆、平滑碰撞惩罚及直通平滑地形高度图查询）。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>数据集/演示：使用 <strong>10个</strong> 平地 <strong>TOWR</strong> 运动片段（覆盖walk, trot, pace, pronk, bound等步态），速度约0.30和0.65 m/s，高度0.30 m。</li><li>模型架构：全为多层感知机(MLP)，其中 Shared Actor 为 [256,128,64]，World Model 为 [1024,1024,1024]。</li><li>训练资源：单张 <strong>RTX 2080 Ti</strong> 显卡，在 <strong>Isaac Gym</strong> 仿真器中并行运行 <strong>4096</strong> 个环境。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：在 <strong>Isaac Gym</strong> 仿真器中进行消融和对比实验，并在自研的 <strong>Qua</strong> 四足机器人上进行真实世界零样本测试。</li><li>主要评估指标：平均基础高度、有效速度的平均绝对误差(MAE)、直线偏航漂移、足部着陆速度。</li><li>关键实验结果：在高度 [0.15, 0.30] m 和速度 [0.2, 2.0] m/s 范围内实现了超出稀疏演示的多步态外推，显著降低了着陆冲击并保持了步态对称性；真实世界实验成功展示了蹲伏执行、地形自适应和干扰恢复能力。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

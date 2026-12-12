@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Recovering Body-Specific Motion in Visual World Models of Cartoon Characters - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="研究视频世界模型在预测动画角色未来帧时，如何保持和恢复身体特定的运动差异（如由于软硬程度不同导致的跳跃高度差异） 诊断了模型在编码器、预测器和解码器三个阶段中丢失角色动力学差异的具体位置，发现差异主要在预测阶段被丢弃 提出了一种Profile-Rank Loss来监督身体编码器，以减少预测过程中身体特定运动的丢失" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Recovering Body-Specific Motion in Visual World Models of Cartoon Characters</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08822" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08822" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08822</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">研究视频世界模型在预测动画角色未来帧时，如何保持和恢复身体特定的运动差异（如由于软硬程度不同导致的跳跃高度差异） 诊断了模型在编码器、预测器和解码器三个阶段中丢失角色动力学差异的具体位置，发现差异主要在预测阶段被丢弃 提出了一种Profile-Rank Loss来监督身体编码器，以减少预测过程中身体特定运动的丢失</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Department of Information Technology, United Instit…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">研究视频世界模型在预测动画角色未来帧时，如何保持和恢复身体特定的运动差异（如由于软硬程度不同导致的跳跃高度差异）</p>
+  <ul class="reading-intro-points"><li>研究视频世界模型在预测动画角色未来帧时，如何保持和恢复身体特定的运动差异（如由于软硬程度不同导致的跳跃高度差异）</li><li>诊断了模型在编码器、预测器和解码器三个阶段中丢失角色动力学差异的具体位置，发现差异主要在预测阶段被丢弃</li><li>提出了一种Profile-Rank Loss来监督身体编码器，以减少预测过程中身体特定运动的丢失</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Department of Information Technology, United Institute of Technology, Coimbatore, India</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>研究视频世界模型在预测动画角色未来帧时，如何保持和恢复身体特定的运动差异（如由于软硬程度不同导致的跳跃高度差异）</li><li>诊断了模型在编码器、预测器和解码器三个阶段中丢失角色动力学差异的具体位置，发现差异主要在预测阶段被丢弃</li><li>提出了一种<strong>Profile-Rank Loss</strong>来监督身体编码器，以减少预测过程中身体特定运动的丢失</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>对比了真实和预测潜在状态下的身体特定运动，发现预测状态在<strong>ToonTwins</strong>和<strong>DeformingThings4D</strong>数据集上均恢复较少的运动差异</li><li>提出了一种<strong>Profile-Rank Loss</strong>，通过训练身体代码按从硬到软的顺序排列角色，将<strong>ToonTwins</strong>上的跳跃高度差异恢复率从27%提升至51%</li><li>测试了模型对未见过动力学轮廓的泛化能力，发现rank head能以94%的准确率正确排序中间轮廓，尽管跳跃高度差异未见显著改善</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>世界模型包含帧编码器、身体编码器、预测器和解码器，身体编码器生成32维body code，通过<strong>FiLM</strong>机制注入预测器</li><li>诊断方法：使用仅在真实潜在状态上训练的解码器分别解码真实和预测的潜在状态，并比较解码后的运动差异</li><li>创新点：引入<strong>Profile-Rank Loss</strong>，在body code上添加线性头，使用均方误差训练模型预测角色的动力学等级，该损失仅在训练阶段起作用</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用了合成卡通角色数据集<strong>ToonTwins</strong>（包含144个角色和8,640个16帧片段）</li><li>使用了3D动物动画数据集<strong>DeformingThings4D</strong>（包含32只动物和169个动画）</li><li>模型编码器维度为128，body code维度为32，预测器包含两个宽度为512的残差块</li><li>训练使用12帧窗口，3000步，采用<strong>AdamW</strong>优化器，文中未明确提及具体GPU/TPU硬件资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：基于真实潜在状态与预测潜在状态解码后的运动差异对比，并按身体计划或动物家族进行交叉验证</li><li>主要评估指标：跳跃高度差异恢复比例和轮廓交并比</li><li>关键结果：在<strong>ToonTwins</strong>上，预测潜在状态仅保留了34%的双胞胎差异，解码后恢复了27%；加入<strong>Profile-Rank Loss</strong>后恢复率提升至51%，且未降低轮廓交并比</li><li>在<strong>DeformingThings4D</strong>上，解码预测状态也仅恢复了约26%的运动变化，验证了该运动丢失问题的普遍性</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

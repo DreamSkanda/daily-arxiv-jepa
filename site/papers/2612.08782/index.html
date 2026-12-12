@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="针对规划条件下的自动驾驶世界模型，解决稀疏轨迹条件仅作为全局控制注入导致运动约束不足，以及长时序生成中场景内容漂移和形变的问题 提出 TASC 框架，在潜在视频扩散框架内引入两个核心组件：时间对齐轨迹条件和显著场景记忆演化 目标是同时提升未来视频生成质量、规划轨迹遵循精度和场景时空一致性" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08782" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08782" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08782</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">针对规划条件下的自动驾驶世界模型，解决稀疏轨迹条件仅作为全局控制注入导致运动约束不足，以及长时序生成中场景内容漂移和形变的问题 提出 TASC 框架，在潜在视频扩散框架内引入两个核心组件：时间对齐轨迹条件和显著场景记忆演化 目标是同时提升未来视频生成质量、规划轨迹遵循精度和场景时空一致性</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">哈尔滨工业大学</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">针对规划条件下的自动驾驶世界模型，解决稀疏轨迹条件仅作为全局控制注入导致运动约束不足，以及长时序生成中场景内容漂移和形变的问题</p>
+  <ul class="reading-intro-points"><li>针对规划条件下的自动驾驶世界模型，解决稀疏轨迹条件仅作为全局控制注入导致运动约束不足，以及长时序生成中场景内容漂移和形变的问题</li><li>提出 TASC 框架，在潜在视频扩散框架内引入两个核心组件：时间对齐轨迹条件和显著场景记忆演化</li><li>目标是同时提升未来视频生成质量、规划轨迹遵循精度和场景时空一致性</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>哈尔滨工业大学</strong></li><li>作者：Tao An, Shuaiyan Liu, Wensheng Jin, Tao Xie, Lijun Zhao, <strong>Ruifeng Li</strong>（通讯作者）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>针对规划条件下的自动驾驶世界模型，解决稀疏轨迹条件仅作为全局控制注入导致运动约束不足，以及长时序生成中场景内容漂移和形变的问题</li><li>提出 <strong>TASC</strong> 框架，在潜在视频扩散框架内引入两个核心组件：时间对齐轨迹条件和显著场景记忆演化</li><li>目标是同时提升未来视频生成质量、规划轨迹遵循精度和场景时空一致性</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>时间对齐轨迹条件</strong>，将稀疏未来航点转化为密集的逐帧运动 token，注入时间注意力实现细粒度运动控制</li><li>提出 <strong>显著场景记忆演化</strong>，从条件帧提取紧凑记忆槽，在轨迹信号驱动下循环演化，保持显著场景内容的时空一致性</li><li>两个模块互补协作，共同注入共享时间潜在通路，同时提升视频生成和耦合的深度预测质量</li><li>在 <strong>nuScenes</strong> 和 <strong>Waymo</strong> 数据集上验证了方法的有效性和泛化能力</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>基于 <strong>UniFuture</strong> 框架，给定观测帧和未来轨迹，在潜在扩散空间联合建模未来视频和深度预测</li><li><strong>TATC</strong>：通过线性插值将稀疏航点转为逐帧位置，构建含归一化位置、时间索引、速度和航向的运动描述符，经 MLP 映射为时间对齐轨迹上下文序列，注入时间注意力块</li><li><strong>SSME</strong>：从条件帧 VAE 潜在表征经 1x1 投影和 slot-based tokenization 提取记忆槽，使用 <strong>GRU</strong> 在轨迹信号驱动下循环更新，经 slot pooling 汇总后与轨迹上下文拼接注入时间注意力</li><li>训练目标包含三部分：潜在视频去噪损失、深度预测损失和记忆演化的 Smooth L1 损失</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>训练数据集：<strong>nuScenes</strong> 前摄像头视频片段</li><li>泛化测试数据集：<strong>Waymo Open Dataset</strong>（零样本迁移）</li><li>生成分辨率：320 x 576</li><li>使用 <strong>Vista</strong> 初始化，学习率 5 x 10^-5，1000步线性预热，最多100个 epoch</li><li>深度监督使用 <strong>Depth Anything V2</strong></li><li>标准设置为25帧预测（1帧观测+24帧未来）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估指标：FID、FVD（分布级质量），PSNR、SSIM、LPIPS（保真度），AbsRel、δ1-δ3（深度精度）</li><li>主要结果：FID 从 11.8 降至 <strong>11.2</strong>，FVD 从 99.9 降至 <strong>78.8</strong>，深度 AbsRel 从 8.936 降至 <strong>8.689</strong></li><li>在静止、直行、转弯三种运动模式下所有指标均优于基线</li><li>在12、25、50帧不同预测长度下均优于基线</li><li>零样本迁移至 <strong>Waymo</strong>：FID 从 28.1 降至 <strong>25.3</strong>，FVD 从 368.4 降至 <strong>351.4</strong></li><li>轨迹遵循度：SA-ADE 降低 <strong>15.5%</strong>，SA-FDE 降低 <strong>21.8%</strong></li><li>消融实验证实 TATC 和 SSME 各自有效，组合后效果最优</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

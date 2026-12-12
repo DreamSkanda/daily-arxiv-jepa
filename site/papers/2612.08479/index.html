@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>World-P$^3$: Plan, Place, and Prompt for Entity-Consistent World Video Generation - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出了一种无需训练的框架 World-P3 (Plan, Place, Prompt)，用于解决视频世界模型中相机回访时实体一致性难以维持的问题。 指出现有方法将4D世界状态建模为非结构化表示，导致实体无法到达目标、出现复制以及外观漂移等问题。 通过将实体演化解耦为三个正交维度（空间路由、局部姿态与身份、回访动作语义），实现对离屏实体状态的显式控制。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">World-P$^3$: Plan, Place, and Prompt for Entity-Consistent World Video Generation</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08479" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08479" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08479</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出了一种无需训练的框架 World-P3 (Plan, Place, Prompt)，用于解决视频世界模型中相机回访时实体一致性难以维持的问题。 指出现有方法将4D世界状态建模为非结构化表示，导致实体无法到达目标、出现复制以及外观漂移等问题。 通过将实体演化解耦为三个正交维度（空间路由、局部姿态与身份、回访动作语义），实现对离屏实体状态的显式控制。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">**IAIC, A*STAR, Singapore**</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出了一种无需训练的框架 World-P3 (Plan, Place, Prompt)，用于解决视频世界模型中相机回访时实体一致性难以维持的问题。</p>
+  <ul class="reading-intro-points"><li>提出了一种无需训练的框架 World-P3 (Plan, Place, Prompt)，用于解决视频世界模型中相机回访时实体一致性难以维持的问题。</li><li>指出现有方法将4D世界状态建模为非结构化表示，导致实体无法到达目标、出现复制以及外观漂移等问题。</li><li>通过将实体演化解耦为三个正交维度（空间路由、局部姿态与身份、回访动作语义），实现对离屏实体状态的显式控制。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li>**IAIC, A*STAR, Singapore**</li><li><strong>Shandong University, China</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出了一种无需训练的框架 <strong>World-P3</strong> (Plan, Place, Prompt)，用于解决视频世界模型中相机回访时实体一致性难以维持的问题。</li><li>指出现有方法将4D世界状态建模为非结构化表示，导致实体无法到达目标、出现复制以及外观漂移等问题。</li><li>通过将实体演化解耦为三个正交维度（空间路由、局部姿态与身份、回访动作语义），实现对离屏实体状态的显式控制。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li><strong>因式分解的4D世界状态表述</strong>：将实体演化解耦为全局空间路由、局部姿态/身份和回访动作语义三个正交维度，解决非结构化生成先验带来的纠缠问题。</li><li><strong>无需训练的 World-P3 框架</strong>：提出一种与模型无关的条件接口，结合显式3D路径规划、身份锁定的4D放置及形状修复、前景回访提示，且不修改网络权重。</li><li><strong>全面的实验验证</strong>：在100个场景（800次相机回访）上使用三个VLM评审进行评估，在事件准确性、地标到达率、身份一致性和重复率上均大幅优于现有方法。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>Plan (规划)</strong>：利用 <strong>SAM 3</strong> 和深度图将脚本中的地标定位到3D空间中，计算安全停止点，生成显式的3D目标路径，替代不受约束的随机游走。</li><li><strong>Place (放置)</strong>：将单一实体实例锁定在规划路径上，保留生成器合成的自然身体姿态；引入 <strong>Shape Hold</strong> 步骤修复破碎的3D形状，并锁定颜色以防止外观漂移和实体复制。</li><li><strong>Prompt (提示)</strong>：检测相机回访时刻，并注入包含预期动作描述的“补齐式”文本提示，以消除仅靠3D点无法表达的几何歧义。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用基准：<strong>LiveBench</strong> (包含100个场景，400个序列，800次相机回访)</li><li>基础模型：<strong>LiveWorld</strong> (权重冻结，作为底层渲染器)</li><li>评估模型：<strong>Qwen3-VL</strong>, <strong>InternVL3.5</strong>, <strong>Mistral-Small</strong> (作为VLM评审)</li><li>训练资源：无需训练，不修改任何模型权重，计算成本低</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：在 <strong>LiveBench</strong> 基准上，使用三个独立的视觉语言模型（VLM）作为评审。</li><li>主要评估指标：事件准确率、地标到达率、身份一致性、重复率。</li><li>关键实验结果：事件准确率较 <strong>LiveWorld</strong> 提升22.0–35.8个百分点，较 <strong>WorldDirector</strong> 提升34.6–37.1个百分点；地标到达率从16.8%–22.1%跃升至47.4%–62.0%；身份一致性从63.1%–68.2%提升至85.9%–92.7%；重复率从27.0%–28.4%降至13.6%–16.0%。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

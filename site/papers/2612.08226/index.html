@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="针对机器人结肠镜检查中的传动损失问题，即电机推动插入管时内窥镜尖端并未移动的隐藏状态（如滚轮打滑、轴弯曲、尖端接触等） 提出 SlipWM，一种传动感知的世界模型，通过光流、编码器和命令推断隐藏传动状态，并预测未来内窥镜尖端是否会发生停滞 模型部署时无需电磁（EM）跟踪器，作为虚拟传感器提前一秒预测停滞" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy</h1>
             <div class="detail-meta">2026-12-04 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08226" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08226" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08226</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">针对机器人结肠镜检查中的传动损失问题，即电机推动插入管时内窥镜尖端并未移动的隐藏状态（如滚轮打滑、轴弯曲、尖端接触等） 提出 SlipWM，一种传动感知的世界模型，通过光流、编码器和命令推断隐藏传动状态，并预测未来内窥镜尖端是否会发生停滞 模型部署时无需电磁（EM）跟踪器，作为虚拟传感器提前一秒预测停滞</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">University of Houston（Tuan-Anh Le, Anh Mai Vu, Son…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">针对机器人结肠镜检查中的传动损失问题，即电机推动插入管时内窥镜尖端并未移动的隐藏状态（如滚轮打滑、轴弯曲、尖端接触等）</p>
+  <ul class="reading-intro-points"><li>针对机器人结肠镜检查中的传动损失问题，即电机推动插入管时内窥镜尖端并未移动的隐藏状态（如滚轮打滑、轴弯曲、尖端接触等）</li><li>提出 SlipWM，一种传动感知的世界模型，通过光流、编码器和命令推断隐藏传动状态，并预测未来内窥镜尖端是否会发生停滞</li><li>模型部署时无需电磁（EM）跟踪器，作为虚拟传感器提前一秒预测停滞</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>University of Houston</strong>（Tuan-Anh Le, Anh Mai Vu, Son Thai Ly, Hien Van Nguyen）</li><li><strong>Johns Hopkins University</strong>（Vishal M. Patel）</li><li><strong>Rice University</strong>（Farshid Alambeigi）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>针对<strong>机器人结肠镜检查</strong>中的<strong>传动损失</strong>问题，即电机推动插入管时内窥镜尖端并未移动的隐藏状态（如滚轮打滑、轴弯曲、尖端接触等）</li><li>提出 <strong>SlipWM</strong>，一种传动感知的世界模型，通过光流、编码器和命令推断隐藏传动状态，并预测未来内窥镜尖端是否会发生停滞</li><li>模型部署时无需电磁（EM）跟踪器，作为虚拟传感器提前一秒预测停滞</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>将<strong>传动损失</strong>形式化为柔性机器人动作条件世界模型的隐藏状态，并在真实机器人数据上用 <strong>EM ground truth</strong> 进行量化</li><li>定义了完整的评估协议（<strong>stall AUC</strong>、<strong>onset AUC</strong>、<strong>optimism rate</strong>、跨数据集和留一数据集划分），揭示了在停滞稀少数据上训练的模型（包括微调的4B参数视频世界模型）会产生过度乐观预测</li><li>提出 <strong>SlipWM</strong> 世界模型，将未来分解为可观测的图像运动和尖端运动两阶段扩散采样，无需 EM 输入即可作为传动损失的虚拟传感器</li><li>证明该分解使模型能从<strong>无标签视频</strong>适应新采集集，显著消除乐观偏差</li><li>提出 <strong>slip augmentation</strong>（滑移增强），无需标签或模拟器即可合成反事实停滞数据</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>历史编码器</strong>：将光流统计量、电机编码器变化和操作命令通过 MLP 和两层 <strong>GRU</strong> 编码为 256 维传动潜在变量 z_t，历史长度为 3.2 秒</li><li><strong>观测优先扩散头</strong>：采用 <strong>EDM</strong> 扩散框架，第一阶段采样未来 2 秒的光流（仅需视频即可训练），第二阶段基于采样光流采样尖端轨迹</li><li><strong>滑移增强</strong>：对纯推进窗口，将未来尖端运动和图像运动按系数 η 缩放，同时保持电机信号不变，合成反事实停滞</li><li><strong>无监督域适应</strong>：利用新采集集的无 EM 视频，仅通过观测损失 L_obs 训练，使潜在变量和图像运动预测适应新集</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>数据集：<strong>OpenRC</strong>（1,894 个遥操作 episode，约 19.4 小时，30Hz，包含命令、电机编码器、内窥镜视频和 EM 跟踪尖端位姿）</li><li>模型规模：<strong>8.0M 参数</strong></li><li>训练资源：单块 <strong>NVIDIA L40S GPU</strong>，约 35 分钟完成训练（适应时约 55 分钟）</li><li>训练配置：40k 步，batch size 512，<strong>AdamW</strong> 优化器（学习率 3e-4）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：279 个留出 episode，1,765 个合格秒（19.0% 为停滞）</li><li>主要指标：<strong>Stall AUC</strong>、<strong>Onset AUC</strong>、<strong>AP_onset</strong>、<strong>Optimism rate</strong>、<strong>Brier score</strong>、<strong>FPR@R80</strong></li><li><strong>SlipWM</strong> 在测试集上达到 <strong>Stall AUC 0.933</strong>、<strong>Onset AUC 0.882</strong>，优于相同编码器的分类器（0.880）、回归世界模型（0.911）和 RSSM 潜在世界模型（0.889）</li><li>跨采集集适应：将新集的 stall AUC 从 <strong>0.82 提升至 0.92</strong>，乐观率从 86% 降至 30%</li><li>微调的 <strong>4B 参数 Cosmos3-Edge</strong> 模型在停滞稀少数据上训练后，对其他集中 76% 的停滞秒预测为前进（86% 无 EM 历史），揭示了大规模视频模型的乐观偏差问题</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

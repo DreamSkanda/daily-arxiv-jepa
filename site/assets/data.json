@@ -269,14 +269,16 @@
     "cover_path": "covers/2612.16795/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16795.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16795.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文研究 QuadGlyph-JEPA，一种基于 patch-mixer 的编码器，通过从四象限市场图像的三个象限预测第四个象限的嵌入来进行预训练 核心问题是验证自监督学习中上下文与目标的对齐是否在股票市场预测中真正增加价值，通过严格的匹配控制实验进行隔离测试 研究设计六个共享架构和训练预算的实验臂，在 100 只交易所上市的美国股票 上进行自融资组合回测，并在外部 ADR 面板上进一步验证",
+    "research_unit": "Stanford University（作者：Mohan Reddy）",
+    "hook_text": "论文研究 QuadGlyph-JEPA，一种基于 patch-mixer 的编码器，通过从四象限市场图像的三个象限预测第四个象限的嵌入来进行预训练",
     "key_points": [
-      "待生成"
+      "论文研究 QuadGlyph-JEPA，一种基于 patch-mixer 的编码器，通过从四象限市场图像的三个象限预测第四个象限的嵌入来进行预训练",
+      "核心问题是验证自监督学习中上下文与目标的对齐是否在股票市场预测中真正增加价值，通过严格的匹配控制实验进行隔离测试",
+      "研究设计六个共享架构和训练预算的实验臂，在 100 只交易所上市的美国股票 上进行自融资组合回测，并在外部 ADR 面板上进一步验证"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -296,14 +298,16 @@
     "cover_path": "covers/2612.16738/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16738.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16738.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文研究视觉世界模型在目标条件规划中，可能将无法避开障碍物的路径错误地排在能避开障碍物的路径之上，即使模型预测中包含正确的位置信息 提出了一种几何引导的规划器，通过在冻结模型预测的位置敏感子空间中对直接运动进行评分，并利用可见开口引导绕行 在多个任务和模型组合的闭环评估中显著提升了目标到达率并减少了所需的环境交互步数",
+    "research_unit": "论文正文中未明确列出作者所属的具体研究机构（作者为 Dongquan Zheng, Haowen Sh…",
+    "hook_text": "论文研究视觉世界模型在目标条件规划中，可能将无法避开障碍物的路径错误地排在能避开障碍物的路径之上，即使模型预测中包含正确的位置信息",
     "key_points": [
-      "待生成"
+      "论文研究视觉世界模型在目标条件规划中，可能将无法避开障碍物的路径错误地排在能避开障碍物的路径之上，即使模型预测中包含正确的位置信息",
+      "提出了一种几何引导的规划器，通过在冻结模型预测的位置敏感子空间中对直接运动进行评分，并利用可见开口引导绕行",
+      "在多个任务和模型组合的闭环评估中显著提升了目标到达率并减少了所需的环境交互步数"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -323,14 +327,16 @@
     "cover_path": "covers/2612.16728/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16728.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16728.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文针对联合嵌入预测架构（JEPA）在表示学习中容易偏好易预测特征而抑制其他任务相关信息的特征抑制问题，提出了一个统一的自监督框架。 对于视频数据，引入了时间判别（TD）机制，通过判断同一序列中的两帧是相邻还是远距来鼓励模型保留动态特征。 对于非时序图像数据，引入了基于误差的修正属性恢复（CARE）机制，通过预测模型自身的对齐误差难度来鼓励保留弱编码特征。",
+    "research_unit": "University of Surrey",
+    "hook_text": "论文针对联合嵌入预测架构（JEPA）在表示学习中容易偏好易预测特征而抑制其他任务相关信息的特征抑制问题，提出了一个统一的自监督框架。",
     "key_points": [
-      "待生成"
+      "论文针对联合嵌入预测架构（JEPA）在表示学习中容易偏好易预测特征而抑制其他任务相关信息的特征抑制问题，提出了一个统一的自监督框架。",
+      "对于视频数据，引入了时间判别（TD）机制，通过判断同一序列中的两帧是相邻还是远距来鼓励模型保留动态特征。",
+      "对于非时序图像数据，引入了基于误差的修正属性恢复（CARE）机制，通过预测模型自身的对齐误差难度来鼓励保留弱编码特征。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -350,14 +356,16 @@
     "cover_path": "covers/2612.16464/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16464.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16464.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出 AssetWeave，这是一个用于接触丰富机器人学习的资产到数据闭环框架，将仿真资产视为可配置的物理实验。 解决传统工作流中固定资产和传感器导致无法捕捉内部载荷路径、昂贵触觉模型未提升任务状态恢复以及数据收集忽视学习需求的问题。 通过构建参数化资产、解耦接触物理与感官读出以表征信息可恢复性，并将特权世界模型与目标学习器结合以自适应调整后续实验。",
+    "research_unit": "华中科技大学智能制造装备与技术全国重点实验室（State Key Laboratory of Inte…",
+    "hook_text": "提出 AssetWeave，这是一个用于接触丰富机器人学习的资产到数据闭环框架，将仿真资产视为可配置的物理实验。",
     "key_points": [
-      "待生成"
+      "提出 AssetWeave，这是一个用于接触丰富机器人学习的资产到数据闭环框架，将仿真资产视为可配置的物理实验。",
+      "解决传统工作流中固定资产和传感器导致无法捕捉内部载荷路径、昂贵触觉模型未提升任务状态恢复以及数据收集忽视学习需求的问题。",
+      "通过构建参数化资产、解耦接触物理与感官读出以表征信息可恢复性，并将特权世界模型与目标学习器结合以自适应调整后续实验。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -377,14 +385,16 @@
     "cover_path": "covers/2612.16452/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16452.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16452.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "跨托卡马克装置的等离子体动力学模型训练面临异构磁场线圈配置和不同响应时间尺度的挑战，从头训练需要大量实验放电数据 提出一种受 JEPA 启发的模块化显式-隐式预测架构，用于跨托卡马克等离子体动力学建模和轨迹规划 旨在通过迁移共享的致动器编码器并在少量目标设备数据上重新学习状态转换，实现高效的数据驱动跨设备动力学建模和模型预测控制",
+    "research_unit": "Zhejiang University, Hangzhou, China",
+    "hook_text": "跨托卡马克装置的等离子体动力学模型训练面临异构磁场线圈配置和不同响应时间尺度的挑战，从头训练需要大量实验放电数据",
     "key_points": [
-      "待生成"
+      "跨托卡马克装置的等离子体动力学模型训练面临异构磁场线圈配置和不同响应时间尺度的挑战，从头训练需要大量实验放电数据",
+      "提出一种受 JEPA 启发的模块化显式-隐式预测架构，用于跨托卡马克等离子体动力学建模和轨迹规划",
+      "旨在通过迁移共享的致动器编码器并在少量目标设备数据上重新学习状态转换，实现高效的数据驱动跨设备动力学建模和模型预测控制"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -404,14 +414,16 @@
     "cover_path": "covers/2612.16392/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16392.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16392.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了 TrackBack，一个轻量级的精炼模块，旨在通过闭环执行反馈提高从单目视频中恢复的人形机器人运动的物理可执行性。 解决了现有方法中视觉参考估计与闭环物理控制脱节导致的问题：即使运动学准确的视频估计在执行时也经常会偏离路径或失去平衡。 通过将闭环跟踪动态通过可微分世界模型进行反向传播，在锁定根轨迹的情况下仅对关节指令进行有界微调，从而显著改善执行轨迹的准确性。",
+    "research_unit": "南京大学 电子科学与工程学院（Tianyu Xiong, Yi Lu, Qingrui Zhao, Q…",
+    "hook_text": "论文提出了 TrackBack，一个轻量级的精炼模块，旨在通过闭环执行反馈提高从单目视频中恢复的人形机器人运动的物理可执行性。",
     "key_points": [
-      "待生成"
+      "论文提出了 TrackBack，一个轻量级的精炼模块，旨在通过闭环执行反馈提高从单目视频中恢复的人形机器人运动的物理可执行性。",
+      "解决了现有方法中视觉参考估计与闭环物理控制脱节导致的问题：即使运动学准确的视频估计在执行时也经常会偏离路径或失去平衡。",
+      "通过将闭环跟踪动态通过可微分世界模型进行反向传播，在锁定根轨迹的情况下仅对关节指令进行有界微调，从而显著改善执行轨迹的准确性。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -431,14 +443,16 @@
     "cover_path": "covers/2612.16377/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16377.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16377.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了一种名为 Vfly 的视觉世界-动作模型，用于预测无人机飞行过程中的视觉演化。 该模型通过结合历史第一人称视角（FPV）图像和已执行的控制指令来初始化潜在的预测状态，并在给定的未来控制序列下进行循环演化。 论文旨在解决如何在不需要额外视觉观察、外部物理状态或显式场景重建的情况下，从飞行历史和控制指令中直接预测稠密的未来视觉表示。",
+    "research_unit": "天津大学 电气与信息工程学院",
+    "hook_text": "论文提出了一种名为 Vfly 的视觉世界-动作模型，用于预测无人机飞行过程中的视觉演化。",
     "key_points": [
-      "待生成"
+      "论文提出了一种名为 Vfly 的视觉世界-动作模型，用于预测无人机飞行过程中的视觉演化。",
+      "该模型通过结合历史第一人称视角（FPV）图像和已执行的控制指令来初始化潜在的预测状态，并在给定的未来控制序列下进行循环演化。",
+      "论文旨在解决如何在不需要额外视觉观察、外部物理状态或显式场景重建的情况下，从飞行历史和控制指令中直接预测稠密的未来视觉表示。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -458,14 +472,16 @@
     "cover_path": "covers/2612.16244/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16244.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16244.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出了一种潜在技能模型，通过将自下而上的视频潜在动作序列编码器与自上而下的指令条件策略进行对齐，从无动作标签的视频中联合学习时间扩展的技能表示和变长分段。 基于此构建了分层世界模型 WISH（World models with Instruction-aligned latent Skills for Hierarchical generation），通过“语言指令 -> 潜在技能 -> 潜在动作 -> 视频”的层级结构实现可控视频生成。 解决了现有方法依赖真实动作标签或无法将语言指令与动作动态联合对齐的问题，弥合了语言描述与局部视觉动态之间的鸿沟。",
+    "research_unit": "北京大学（Peking University）",
+    "hook_text": "提出了一种潜在技能模型，通过将自下而上的视频潜在动作序列编码器与自上而下的指令条件策略进行对齐，从无动作标签的视频中联合学习时间扩展的技能表示和变长分段。",
     "key_points": [
-      "待生成"
+      "提出了一种潜在技能模型，通过将自下而上的视频潜在动作序列编码器与自上而下的指令条件策略进行对齐，从无动作标签的视频中联合学习时间扩展的技能表示和变长分段。",
+      "基于此构建了分层世界模型 WISH（World models with Instruction-aligned latent Skills for Hierarchical generation），通过“语言指令 -> 潜在技能 -> 潜在动作 -> 视频”的层级结构实现可控视频生成。",
+      "解决了现有方法依赖真实动作标签或无法将语言指令与动作动态联合对齐的问题，弥合了语言描述与局部视觉动态之间的鸿沟。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -512,14 +528,16 @@
     "cover_path": "covers/2612.16079/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16079.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16079.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "针对有限候选预算下的有效视觉规划问题，提出了一种名为 ExFlow 的两阶段 rollout-grounded 框架，用于固定的动作条件世界模型。 框架在阶段 1 学习紧凑的可执行计划接口，在阶段 2 训练目标条件的 Flow 提案分布，旨在解决现有方法将世界模型预测转化为控制时需要进行高维动作序列迭代优化的高成本问题。 通过并行生成候选计划、利用冻结的世界模型评估其预测后果并执行最低成本计划，实现了高效的视觉规划与控制。",
+    "research_unit": "浙江大学",
+    "hook_text": "针对有限候选预算下的有效视觉规划问题，提出了一种名为 ExFlow 的两阶段 rollout-grounded 框架，用于固定的动作条件世界模型。",
     "key_points": [
-      "待生成"
+      "针对有限候选预算下的有效视觉规划问题，提出了一种名为 ExFlow 的两阶段 rollout-grounded 框架，用于固定的动作条件世界模型。",
+      "框架在阶段 1 学习紧凑的可执行计划接口，在阶段 2 训练目标条件的 Flow 提案分布，旨在解决现有方法将世界模型预测转化为控制时需要进行高维动作序列迭代优化的高成本问题。",
+      "通过并行生成候选计划、利用冻结的世界模型评估其预测后果并执行最低成本计划，实现了高效的视觉规划与控制。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -539,14 +557,16 @@
     "cover_path": "covers/2612.16041/",
     "paper_image_path": "assets/paper-images/thumbs/2612.16041.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16041.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出了 BodyHarness 框架，通过结合预训练视觉语言模型（VLM）与高效训练的运动专家，实现通用的类人机器人全身自主控制。 解决现有类人机器人自主系统需要复杂控制层级设计和大规模模型训练，导致在新机器人本体上部署成本过高的问题。 利用可微分世界模型快速训练运动专家，并支持 VLM 在执行前预览和修正动作，从而以极低的训练成本（100 A800 GPU小时）实现高效的全身自主控制。",
+    "research_unit": "香港中文大学（深圳） (The Chinese University of Hong Kong, Sh…",
+    "hook_text": "提出了 BodyHarness 框架，通过结合预训练视觉语言模型（VLM）与高效训练的运动专家，实现通用的类人机器人全身自主控制。",
     "key_points": [
-      "待生成"
+      "提出了 BodyHarness 框架，通过结合预训练视觉语言模型（VLM）与高效训练的运动专家，实现通用的类人机器人全身自主控制。",
+      "解决现有类人机器人自主系统需要复杂控制层级设计和大规模模型训练，导致在新机器人本体上部署成本过高的问题。",
+      "利用可微分世界模型快速训练运动专家，并支持 VLM 在执行前预览和修正动作，从而以极低的训练成本（100 A800 GPU小时）实现高效的全身自主控制。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -564,16 +584,18 @@
     "arxiv_id": "2612.16033",
     "detail_path": "papers/2612.16033/",
     "cover_path": "covers/2612.16033/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16033.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.16033.webp",
+    "preview_text": "世界模型通过预测动作结果进行规划，但在新环境中，物理属性（如质量、摩擦力）无法从图像中读取，导致预测退化 现有适应方法虽能提升规划成功率，但无法可靠地利用当前环境的证据来推断隐藏物理参数 论文发现世界模型在新环境中缺乏的是条件而非定律，并提出通过模型自身的Jacobian矩阵来推断隐藏物理变量",
+    "research_unit": "华南理工大学",
+    "hook_text": "世界模型通过预测动作结果进行规划，但在新环境中，物理属性（如质量、摩擦力）无法从图像中读取，导致预测退化",
     "key_points": [
-      "待生成"
+      "世界模型通过预测动作结果进行规划，但在新环境中，物理属性（如质量、摩擦力）无法从图像中读取，导致预测退化",
+      "现有适应方法虽能提升规划成功率，但无法可靠地利用当前环境的证据来推断隐藏物理参数",
+      "论文发现世界模型在新环境中缺乏的是条件而非定律，并提出通过模型自身的Jacobian矩阵来推断隐藏物理变量"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -591,16 +613,18 @@
     "arxiv_id": "2612.15943",
     "detail_path": "papers/2612.15943/",
     "cover_path": "covers/2612.15943/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15943.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.15943.webp",
+    "preview_text": "论文针对视觉语言模型在解决长序列视觉谜题时，显式文本推理成本高昂（每步移动消耗数千个 token）且泛化能力差的问题，提出了一种名为 PLAR (Privileged Latent Reasoning) 的方法。 该方法将游戏引擎和精确求解器提供的“特权推理”计划蒸馏到智能体的连续潜在向量中，使模型能够在潜在空间中进行低成本的多步前瞻推理。 通过引入潜在瓶颈和跨步骤的潜在记忆，结合强化学习，显著提升了模型在未见过和更复杂的视觉谜题上的表现。",
+    "research_unit": "The University of British Columbia",
+    "hook_text": "论文针对视觉语言模型在解决长序列视觉谜题时，显式文本推理成本高昂（每步移动消耗数千个 token）且泛化能力差的问题，提出了一种名为 PLAR (Privileged Latent Reasoning) 的方法。",
     "key_points": [
-      "待生成"
+      "论文针对视觉语言模型在解决长序列视觉谜题时，显式文本推理成本高昂（每步移动消耗数千个 token）且泛化能力差的问题，提出了一种名为 PLAR (Privileged Latent Reasoning) 的方法。",
+      "该方法将游戏引擎和精确求解器提供的“特权推理”计划蒸馏到智能体的连续潜在向量中，使模型能够在潜在空间中进行低成本的多步前瞻推理。",
+      "通过引入潜在瓶颈和跨步骤的潜在记忆，结合强化学习，显著提升了模型在未见过和更复杂的视觉谜题上的表现。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -618,16 +642,18 @@
     "arxiv_id": "2612.15909",
     "detail_path": "papers/2612.15909/",
     "cover_path": "covers/2612.15909/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15909.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.15909.webp",
+    "preview_text": "论文提出了一种从无标签视频中学习潜在动作以训练可控视频世界模型的方法，解决了现有方法中潜在动作仅局部有效而缺乏全局一致性的问题 引入了 Latent Transform Attention (LTA)，将潜在动作表示为正交矩阵，并在注意力机制中作为视图间的相对变换使用，从而通过重建过程自然涌现组合性 避免了以往方法中过于严格的显式组合正则化，证明了准确的相机控制不需要显式的 SE(3) 参数化",
+    "research_unit": "Seoul National University",
+    "hook_text": "论文提出了一种从无标签视频中学习潜在动作以训练可控视频世界模型的方法，解决了现有方法中潜在动作仅局部有效而缺乏全局一致性的问题",
     "key_points": [
-      "待生成"
+      "论文提出了一种从无标签视频中学习潜在动作以训练可控视频世界模型的方法，解决了现有方法中潜在动作仅局部有效而缺乏全局一致性的问题",
+      "引入了 Latent Transform Attention (LTA)，将潜在动作表示为正交矩阵，并在注意力机制中作为视图间的相对变换使用，从而通过重建过程自然涌现组合性",
+      "避免了以往方法中过于严格的显式组合正则化，证明了准确的相机控制不需要显式的 SE(3) 参数化"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -645,16 +671,18 @@
     "arxiv_id": "2612.15785",
     "detail_path": "papers/2612.15785/",
     "cover_path": "covers/2612.15785/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15785.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.15785.webp",
+    "preview_text": "探讨语言模型是否与人类生活在相同的语义世界中，通过 As One 文字游戏让两个玩家在不直接交流的情况下收敛到同一个词。 研究三个大型语言模型在自身对战和跨模型对战中，与人类基线相比的收敛速度和路径直接性。 验证语言模型能否凭借连续嵌入空间的优势，比人类更快、更直接地达到词汇同步。",
+    "research_unit": "多伦多大学计算机科学系 (Department of Computer Science, Univer…",
+    "hook_text": "探讨语言模型是否与人类生活在相同的语义世界中，通过 As One 文字游戏让两个玩家在不直接交流的情况下收敛到同一个词。",
     "key_points": [
-      "待生成"
+      "探讨语言模型是否与人类生活在相同的语义世界中，通过 As One 文字游戏让两个玩家在不直接交流的情况下收敛到同一个词。",
+      "研究三个大型语言模型在自身对战和跨模型对战中，与人类基线相比的收敛速度和路径直接性。",
+      "验证语言模型能否凭借连续嵌入空间的优势，比人类更快、更直接地达到词汇同步。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#316b57",
       "to": "#8bb174",
@@ -672,16 +700,18 @@
     "arxiv_id": "2612.15740",
     "detail_path": "papers/2612.15740/",
     "cover_path": "covers/2612.15740/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15740.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.15740.webp",
+    "preview_text": "论文提出了 SuBitKV，一种无需训练的 KV 缓存压缩框架，专门针对自回归视频生成中的内存挑战。 核心目标是解决当 KV 缓存可用内存预算低于每个原始 KV 元素 1 比特时，传统量化方法无法继续表示完整历史状态的问题。 通过构建低内存的持久化基并动态分配剩余比特，在大幅压缩内存的同时保持视频生成的时间连续性和视觉质量。",
+    "research_unit": "University of Houston",
+    "hook_text": "论文提出了 SuBitKV，一种无需训练的 KV 缓存压缩框架，专门针对自回归视频生成中的内存挑战。",
     "key_points": [
-      "待生成"
+      "论文提出了 SuBitKV，一种无需训练的 KV 缓存压缩框架，专门针对自回归视频生成中的内存挑战。",
+      "核心目标是解决当 KV 缓存可用内存预算低于每个原始 KV 元素 1 比特时，传统量化方法无法继续表示完整历史状态的问题。",
+      "通过构建低内存的持久化基并动态分配剩余比特，在大幅压缩内存的同时保持视频生成的时间连续性和视觉质量。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -1826,8 +1856,8 @@
     "arxiv_id": "2612.12003",
     "detail_path": "papers/2612.12003/",
     "cover_path": "covers/2612.12003/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.12003.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.12003.webp",
     "preview_text": "论文针对成像空间转录组学数据，提出了一种新的表示方法——组织嵌入场，将局部和全局组织上下文编码为每个转录本上的单位向量，从而避免了现有模型将转录本预先池化为固定单元（如细胞或斑点）所带来的尺度限制和分子信息丢失问题。 为实现十亿级转录本规模的组织嵌入场计算，论文提出了Laminar编码器，这是一种从局部到全局的编码器，其交互成本随转录本数量线性增长。 论文在包含222亿转录本的632个公共iST切片上预训练Laminar，并在7个跨细胞、多细胞和组织核心尺度的迁移任务上评估冻结的编码器，证明其优于现有其他方法。",
     "research_unit": "由于提供的 HTML 原文未包含作者信息与机构列表，具体研究单位无法从文本中直接获取",
     "hook_text": "论文针对成像空间转录组学数据，提出了一种新的表示方法——组织嵌入场，将局部和全局组织上下文编码为每个转录本上的单位向量，从而避免了现有模型将转录本预先池化为固定单元（如细胞或斑点）所带来的尺度限制和分子信息丢失问题。",
@@ -1855,8 +1885,8 @@
     "arxiv_id": "2612.11970",
     "detail_path": "papers/2612.11970/",
     "cover_path": "covers/2612.11970/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.11970.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.11970.webp",
     "preview_text": "提出 SWAP（Shared World, Alternate Patch） 框架，用于评估和校准接触世界模型的反事实预测更新 解决接触世界模型在预测未尝试动作时对局部接触证据赋予过高权重的问题 通过一次观察到的接触和两次同一目标动作的重放，在固定整体力学下共享或重绘局部摩擦场，隔离局部证据并保持动作边际分布不变",
     "research_unit": "JPMorgan Chase & Co. 的 Forward Deployed Experts 团队（…",
     "hook_text": "提出 SWAP（Shared World, Alternate Patch） 框架，用于评估和校准接触世界模型的反事实预测更新",
@@ -1884,8 +1914,8 @@
     "arxiv_id": "2612.11927",
     "detail_path": "papers/2612.11927/",
     "cover_path": "covers/2612.11927/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.11927.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.11927.webp",
     "preview_text": "论文引入了 CoWorld，一个统一的涵盖日常人类交互和多玩家游戏的多智能体世界建模框架，包含数据集和模型。 旨在解决现有视频世界模型在扩展到现实多智能体环境时面临的数据稀缺与领域碎片化、控制与语义异构性、跨视图适配开销三大挑战。 提出了 CoWorld Data 和 CoWorld Model，通过统一的标注协议和模型结构，实现了跨视图一致性、视觉质量和运动保真度的提升，并具备零样本泛化能力。",
     "research_unit": "上海交通大学 计算机科学与工程系",
     "hook_text": "论文引入了 CoWorld，一个统一的涵盖日常人类交互和多玩家游戏的多智能体世界建模框架，包含数据集和模型。",
@@ -1913,8 +1943,8 @@
     "arxiv_id": "2612.11873",
     "detail_path": "papers/2612.11873/",
     "cover_path": "covers/2612.11873/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.11873.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.11873.webp",
     "preview_text": "本文是一篇综述，系统梳理了期望最大化（EM）方法在深度强化学习策略优化中的应用，涵盖连续控制与机器人、离线RL、大语言模型对齐、可验证奖励推理、世界模型学习、扩散与流匹配生成策略等多个领域 论文将策略优化视为潜变量模型中的最大似然估计问题，将最优性作为观测证据，通过推断\"在给定未来回报最大化的条件下哪些动作最可能被执行\"来更新策略 论文提出了统一的materialize-then-project（先物化后投影）框架来组织和理解各类EM方法的共性与差异",
     "research_unit": "The University of Manchester（曼彻斯特大学）",
     "hook_text": "本文是一篇综述，系统梳理了期望最大化（EM）方法在深度强化学习策略优化中的应用，涵盖连续控制与机器人、离线RL、大语言模型对齐、可验证奖励推理、世界模型学习、扩散与流匹配生成策略等多个领域",
@@ -1942,8 +1972,8 @@
     "arxiv_id": "2612.11864",
     "detail_path": "papers/2612.11864/",
     "cover_path": "covers/2612.11864/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.11864.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.11864.webp",
     "preview_text": "本文提出了一种将 SE(3) 全身轨迹优化（Whole-Body Trajectory Optimization）与在线可微世界模型模仿学习相结合的框架，用于轮式四足机器人的敏捷运动控制 解决了轮式四足机器人缺乏生物学动作捕捉参考、传统轨迹优化需针对不同技能重新调参，以及模仿学习难以覆盖连续指令范围且内存或运行时开销高的问题",
     "research_unit": "南京理工大学机械工程学院",
     "hook_text": "本文提出了一种将 SE(3) 全身轨迹优化（Whole-Body Trajectory Optimization）与在线可微世界模型模仿学习相结合的框架，用于轮式四足机器人的敏捷运动控制",
@@ -1971,8 +2001,8 @@
     "arxiv_id": "2612.11851",
     "detail_path": "papers/2612.11851/",
     "cover_path": "covers/2612.11851/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.11851.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.11851.webp",
     "preview_text": "机器人世界模型在为失败的动作模拟成功结果时，会产生成功幻觉，掩盖风险并导致对策略的过度乐观评估 论文引入了 WorldTruth 基准，用于系统评估世界模型是否忠实地模拟机器人动作的失败及其后果 针对物体操作、双臂操作等桌面任务，提出了涵盖 14 种失败模式的分类法，并构建了大规模评测模板",
     "research_unit": "WorldMind Team",
     "hook_text": "机器人世界模型在为失败的动作模拟成功结果时，会产生成功幻觉，掩盖风险并导致对策略的过度乐观评估",
@@ -2580,8 +2610,8 @@
     "arxiv_id": "2612.10366",
     "detail_path": "papers/2612.10366/",
     "cover_path": "covers/2612.10366/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.10366.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.10366.webp",
     "preview_text": "论文提出 SemWM，一个基于语义动作先验的数据高效流式世界模型，在冻结的 MiniMax-H3 骨干上仅用约 10K 标注片段即可实现四步流式生成 交互式流式世界模型通常需要大规模动作标注数据并从零训练专用控制分支，本文旨在低数据和低参数预算下解决该问题 通过语言引导的动作条件化和分阶段流式适配，将预训练视频模型有效转化为可实时交互的流式世界模型",
     "research_unit": "清华大学 (Tsinghua University)",
     "hook_text": "论文提出 SemWM，一个基于语义动作先验的数据高效流式世界模型，在冻结的 MiniMax-H3 骨干上仅用约 10K 标注片段即可实现四步流式生成",
@@ -2609,8 +2639,8 @@
     "arxiv_id": "2612.10340",
     "detail_path": "papers/2612.10340/",
     "cover_path": "covers/2612.10340/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.10340.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.10340.webp",
     "preview_text": "论文提出 Bridge-WAM 框架，结合预测性视觉世界建模与基于区间的单步动作生成，旨在解决视觉-语言-动作（VLA）模型在减少动作生成步骤时如何保持高任务成功率的问题 训练期间引入辅助图像专家预测多视界未来的视觉潜变量，与动作专家共享当前观测上下文，通过结构化注意力掩码确保未来视觉令牌不干扰动作路径 部署阶段移除图像专家，仅使用上下文前缀和动作专家进行单步动作生成，大幅降低推理延迟",
     "research_unit": "山东大学软件学院",
     "hook_text": "论文提出 Bridge-WAM 框架，结合预测性视觉世界建模与基于区间的单步动作生成，旨在解决视觉-语言-动作（VLA）模型在减少动作生成步骤时如何保持高任务成功率的问题",
@@ -2638,8 +2668,8 @@
     "arxiv_id": "2612.10326",
     "detail_path": "papers/2612.10326/",
     "cover_path": "covers/2612.10326/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.10326.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.10326.webp",
     "preview_text": "提出了时空代码世界模型，使用单一有界任务规范来统一控制机器人动作、条件化视频生成并审计最终生成的视频。 解决了现有代码世界模型在共享相同物理轨迹终点的情况下，因渲染漂移而破坏动作-因果关联的问题（如错误的指示灯亮起时机或加热线圈冷却延迟）。 研究目标是将时间逻辑和可编辑的任务规则贯穿于从指令解析、物理规划到视频渲染与验证的整个流水线中。",
     "research_unit": "Nankai University",
     "hook_text": "提出了时空代码世界模型，使用单一有界任务规范来统一控制机器人动作、条件化视频生成并审计最终生成的视频。",
@@ -2667,8 +2697,8 @@
     "arxiv_id": "2612.10325",
     "detail_path": "papers/2612.10325/",
     "cover_path": "covers/2612.10325/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.10325.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.10325.webp",
     "preview_text": "针对块因果自回归（AR）视频扩散模型中的空间信用分配问题，标准teacher forcing的flow matching（FM）仅监督噪声未来目标块，干净历史token只能通过跨块注意力间接接收运动反馈 论文发现缓存的干净历史键和值能够控制生成轨迹，且未来位移信息在中间历史层中提前出现 提出Source Motion Forcing（SMF）方法，通过轻量级仅训练时使用的辅助头部直接从中间干净历史对象token回归2D位移，以零推理开销加速轨迹学习",
     "research_unit": "清华大学",
     "hook_text": "针对块因果自回归（AR）视频扩散模型中的空间信用分配问题，标准teacher forcing的flow matching（FM）仅监督噪声未来目标块，干净历史token只能通过跨块注意力间接接收运动反馈",
@@ -2696,8 +2726,8 @@
     "arxiv_id": "2612.10187",
     "detail_path": "papers/2612.10187/",
     "cover_path": "covers/2612.10187/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.10187.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.10187.webp",
     "preview_text": "论文提出一种联合评估协议，用于测试大型多模态模型（LMMs）是否真正理解物理世界，同时评估规划、预测和新行动迁移三种相互关联的能力 当前基准测试通常孤立评估这些能力，掩盖了它们在同一模型和任务中的关联性，导致任务成功可能被误认为等同于真正的物理理解 研究发现 LMMs 虽能在交互式行动-反馈协议下解决物理目标，但其成功行动往往伴随不准确的后果预测，揭示了行动与认知之间的不均衡对应关系",
     "research_unit": "University of California, Berkeley",
     "hook_text": "论文提出一种联合评估协议，用于测试大型多模态模型（LMMs）是否真正理解物理世界，同时评估规划、预测和新行动迁移三种相互关联的能力",
@@ -2725,8 +2755,8 @@
     "arxiv_id": "2612.10183",
     "detail_path": "papers/2612.10183/",
     "cover_path": "covers/2612.10183/",
-    "paper_image_path": "",
-    "paper_image_full_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.10183.webp",
+    "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.10183.webp",
     "preview_text": "针对世界模型在物理状态演化中常产生物理不合理结果的问题，提出 PhyEvo-Bench 基准，基于 State Persistence (SP) 和 Interaction Evolution (IE) 两大准则进行评估 现有基准无法有效识别预测模型和生成模型中的两种失败模式，且自动评估器的 AUROC 接近随机猜测水平 提出 History-Guided State Rectification (HSR) 免训练方法，利用可靠早期状态修正后续不合理状态",
     "research_unit": "作者 Liming Wan、Lisheng Wen、Lei Zhang 隶属于 重庆大学",
     "hook_text": "针对世界模型在物理状态演化中常产生物理不合理结果的问题，提出 PhyEvo-Bench 基准，基于 State Persistence (SP) 和 Interaction Evolution (IE) 两大准则进行评估",
@@ -3075,14 +3105,16 @@
     "cover_path": "covers/2612.09450/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "实时视频到视频世界模型依赖蒸馏后的自回归生成器，但蒸馏过程会抑制稀有交互轨迹，导致长时交互难以维持。 论文提出 RTR (Recover, Then Reinforce) 两阶段后训练框架，旨在恢复并增强蒸馏模型的长时交互能力。 解决了蒸馏模型无法可靠执行长时交互，且直接监督微调或强化学习效果差或计算昂贵的问题。",
+    "research_unit": "Decart.ai",
+    "hook_text": "实时视频到视频世界模型依赖蒸馏后的自回归生成器，但蒸馏过程会抑制稀有交互轨迹，导致长时交互难以维持。",
     "key_points": [
-      "待生成"
+      "实时视频到视频世界模型依赖蒸馏后的自回归生成器，但蒸馏过程会抑制稀有交互轨迹，导致长时交互难以维持。",
+      "论文提出 RTR (Recover, Then Reinforce) 两阶段后训练框架，旨在恢复并增强蒸馏模型的长时交互能力。",
+      "解决了蒸馏模型无法可靠执行长时交互，且直接监督微调或强化学习效果差或计算昂贵的问题。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -3102,14 +3134,16 @@
     "cover_path": "covers/2612.09444/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了 SoundMimic，一种能够同时跟踪人类手部运动和接触声音的反馈策略，用于复现 ASMR 风格的敲击、叩击和刮擦等操作技能。 机器人手仅跟随人类手部运动无法获得正确的接触，而录制的声音携带了缺失的接触信息（如时间、部位和力度）。 研究旨在解决开环计划无法在毫秒和毫米级别保持接触精度的问题，通过将声音作为参考信号来指导策略产生正确的接触。",
+    "research_unit": "Robotics and Mechanisms Laboratory (RoMeLa), Depart…",
+    "hook_text": "论文提出了 SoundMimic，一种能够同时跟踪人类手部运动和接触声音的反馈策略，用于复现 ASMR 风格的敲击、叩击和刮擦等操作技能。",
     "key_points": [
-      "待生成"
+      "论文提出了 SoundMimic，一种能够同时跟踪人类手部运动和接触声音的反馈策略，用于复现 ASMR 风格的敲击、叩击和刮擦等操作技能。",
+      "机器人手仅跟随人类手部运动无法获得正确的接触，而录制的声音携带了缺失的接触信息（如时间、部位和力度）。",
+      "研究旨在解决开环计划无法在毫秒和毫米级别保持接触精度的问题，通过将声音作为参考信号来指导策略产生正确的接触。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -3129,14 +3163,16 @@
     "cover_path": "covers/2612.09437/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决将人类手部动作和声音（如ASMR中的敲击、刮擦等）重定向到灵巧机器人手的问题，实现以产生特定声音为目标的操作技能 针对仅靠动作重定向会导致接触部位错误、时机不对或无法接触的问题，提出同时使用人类手部动作和其产生的声音作为双重参考 通过从人类演示中学习的声学世界模型预测机器人接触声音，并通过基于梯度的规划加物理模拟器精炼来优化运动轨迹",
+    "research_unit": "Robotics and Mechanisms Laboratory (RoMeLa)，机械与航空航天…",
+    "hook_text": "论文旨在解决将人类手部动作和声音（如ASMR中的敲击、刮擦等）重定向到灵巧机器人手的问题，实现以产生特定声音为目标的操作技能",
     "key_points": [
-      "待生成"
+      "论文旨在解决将人类手部动作和声音（如ASMR中的敲击、刮擦等）重定向到灵巧机器人手的问题，实现以产生特定声音为目标的操作技能",
+      "针对仅靠动作重定向会导致接触部位错误、时机不对或无法接触的问题，提出同时使用人类手部动作和其产生的声音作为双重参考",
+      "通过从人类演示中学习的声学世界模型预测机器人接触声音，并通过基于梯度的规划加物理模拟器精炼来优化运动轨迹"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -3156,14 +3192,16 @@
     "cover_path": "covers/2612.09329/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了 LURIA，一种认知感知且解剖引导的联合嵌入预测架构（JEPA），用于从结构MRI中学习神经退行性疾病的表征。 该模型在预训练阶段引入认知评估作为特权信息，指导模型学习与特定认知域相关的脑区特征，但在推理阶段仅需MRI图像即可进行预测。 解决了现有脑部MRI基础模型仅学习通用结构表征，而未明确将解剖学变化与认知功能下降相关联的问题，从而实现更早期的检测和更准确的阿尔茨海默病（AD）分期。",
+    "research_unit": "Microsoft Research India",
+    "hook_text": "论文提出了 LURIA，一种认知感知且解剖引导的联合嵌入预测架构（JEPA），用于从结构MRI中学习神经退行性疾病的表征。",
     "key_points": [
-      "待生成"
+      "论文提出了 LURIA，一种认知感知且解剖引导的联合嵌入预测架构（JEPA），用于从结构MRI中学习神经退行性疾病的表征。",
+      "该模型在预训练阶段引入认知评估作为特权信息，指导模型学习与特定认知域相关的脑区特征，但在推理阶段仅需MRI图像即可进行预测。",
+      "解决了现有脑部MRI基础模型仅学习通用结构表征，而未明确将解剖学变化与认知功能下降相关联的问题，从而实现更早期的检测和更准确的阿尔茨海默病（AD）分期。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -3183,14 +3221,16 @@
     "cover_path": "covers/2612.09260/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文发现游戏世界模型中存在后果差距问题：模型能正确绘制动作画面（如出拳），但对其他角色的影响（如血量减少）与游戏真实结果相差最多达5倍 现有评估方法（包括前沿VLM评判器和帧级指标）无法检测这一差距，因为它们只判断后果\"是否发生\"而不测量其\"大小\" 论文提出了一种以游戏本身为标尺的测量方法和一种名为Upshot的后训练修复方法",
+    "research_unit": "香港中文大学物理系（Xi He）",
+    "hook_text": "论文发现游戏世界模型中存在后果差距问题：模型能正确绘制动作画面（如出拳），但对其他角色的影响（如血量减少）与游戏真实结果相差最多达5倍",
     "key_points": [
-      "待生成"
+      "论文发现游戏世界模型中存在后果差距问题：模型能正确绘制动作画面（如出拳），但对其他角色的影响（如血量减少）与游戏真实结果相差最多达5倍",
+      "现有评估方法（包括前沿VLM评判器和帧级指标）无法检测这一差距，因为它们只判断后果\"是否发生\"而不测量其\"大小\"",
+      "论文提出了一种以游戏本身为标尺的测量方法和一种名为Upshot的后训练修复方法"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -3210,14 +3250,16 @@
     "cover_path": "covers/2612.09192/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "研究视频语言模型（VLMs）在物体被遮挡期间是否能记住其外观（颜色）和位置。 在渲染场景中，移动相机经过所有物体均被隐藏的视角，此时让两个物体交换颜色或位置。 通过将隐藏视频与可见对照视频对比，分离模型的位置偏好与实际内容信号，揭示VLMs在物体遮挡下的记忆局限性。",
+    "research_unit": "Politecnico di Milano",
+    "hook_text": "研究视频语言模型（VLMs）在物体被遮挡期间是否能记住其外观（颜色）和位置。",
     "key_points": [
-      "待生成"
+      "研究视频语言模型（VLMs）在物体被遮挡期间是否能记住其外观（颜色）和位置。",
+      "在渲染场景中，移动相机经过所有物体均被隐藏的视角，此时让两个物体交换颜色或位置。",
+      "通过将隐藏视频与可见对照视频对比，分离模型的位置偏好与实际内容信号，揭示VLMs在物体遮挡下的记忆局限性。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -3237,14 +3279,16 @@
     "cover_path": "covers/2612.09138/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出 THING 方法，将主动触觉转换为冻结视觉机器人策略的 视觉token空间，使策略在视觉受限（vision-denied）场景下仍能完成任务 解决的问题：当相机无法观察到目标物体时，基于视觉的预训练策略成功率严重下降，但物体仍在触觉可及范围内 核心假设是冻结策略的视觉token空间可以作为缺失感知模态（触觉）的接口，无需重新训练策略",
+    "research_unit": "Robotics Institute, Carnegie Mellon University",
+    "hook_text": "提出 THING 方法，将主动触觉转换为冻结视觉机器人策略的 视觉token空间，使策略在视觉受限（vision-denied）场景下仍能完成任务",
     "key_points": [
-      "待生成"
+      "提出 THING 方法，将主动触觉转换为冻结视觉机器人策略的 视觉token空间，使策略在视觉受限（vision-denied）场景下仍能完成任务",
+      "解决的问题：当相机无法观察到目标物体时，基于视觉的预训练策略成功率严重下降，但物体仍在触觉可及范围内",
+      "核心假设是冻结策略的视觉token空间可以作为缺失感知模态（触觉）的接口，无需重新训练策略"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -3264,14 +3308,16 @@
     "cover_path": "covers/2612.09071/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决多机器人协作搬运任务中，由于机器人间运动耦合和执行控制器影响导致的协调策略改进困难问题 针对团队级别的梯度一致性可能掩盖单个机器人的梯度冲突，导致冲突学习信号无法解决的问题，提出了世界模型残差引导 (WMRG) 方法 WMRG 利用团队响应的短期预测来学习对现有控制命令的修正，并基于方向一致性和预测不确定性进行加权",
+    "research_unit": "复旦大学 (Fudan University)",
+    "hook_text": "论文旨在解决多机器人协作搬运任务中，由于机器人间运动耦合和执行控制器影响导致的协调策略改进困难问题",
     "key_points": [
-      "待生成"
+      "论文旨在解决多机器人协作搬运任务中，由于机器人间运动耦合和执行控制器影响导致的协调策略改进困难问题",
+      "针对团队级别的梯度一致性可能掩盖单个机器人的梯度冲突，导致冲突学习信号无法解决的问题，提出了世界模型残差引导 (WMRG) 方法",
+      "WMRG 利用团队响应的短期预测来学习对现有控制命令的修正，并基于方向一致性和预测不确定性进行加权"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -3318,14 +3364,16 @@
     "cover_path": "covers/2612.08946/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出了一种名为 Δ-Plan 的控制器，旨在利用冻结的世界模型实现快速反馈控制。 解决了传统世界模型在线规划在新观测到达后才启动计算昂贵优化，从而导致响应延迟的问题。 通过在当前动作执行期间预先准备反馈响应，实现了毫秒级的反馈延迟，无需额外的策略训练。",
+    "research_unit": "清华大学 自动化系",
+    "hook_text": "提出了一种名为 Δ-Plan 的控制器，旨在利用冻结的世界模型实现快速反馈控制。",
     "key_points": [
-      "待生成"
+      "提出了一种名为 Δ-Plan 的控制器，旨在利用冻结的世界模型实现快速反馈控制。",
+      "解决了传统世界模型在线规划在新观测到达后才启动计算昂贵优化，从而导致响应延迟的问题。",
+      "通过在当前动作执行期间预先准备反馈响应，实现了毫秒级的反馈延迟，无需额外的策略训练。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -3372,14 +3420,16 @@
     "cover_path": "covers/2612.08855/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 IBBL-WM（Information Bottleneck Encoded Bidirectional Latent World Model），一个统一的潜在世界模型框架，将价值引导的表示压缩与双向潜在正则化耦合用于预测控制 解决现有世界模型中单向预测导致的长时域误差累积问题，以及编码冗余任务无关信息导致噪声鲁棒性下降的问题 旨在实现更准确、更鲁棒的复杂连续控制任务决策",
+    "research_unit": "湖北大学人工智能学院（Xuemin Hu, Yinkui Liu, Lejun Xia, Wei Xi…",
+    "hook_text": "论文提出 IBBL-WM（Information Bottleneck Encoded Bidirectional Latent World Model），一个统一的潜在世界模型框架，将价值引导的表示压缩与双向潜在正则化耦合用于预测控制",
     "key_points": [
-      "待生成"
+      "论文提出 IBBL-WM（Information Bottleneck Encoded Bidirectional Latent World Model），一个统一的潜在世界模型框架，将价值引导的表示压缩与双向潜在正则化耦合用于预测控制",
+      "解决现有世界模型中单向预测导致的长时域误差累积问题，以及编码冗余任务无关信息导致噪声鲁棒性下降的问题",
+      "旨在实现更准确、更鲁棒的复杂连续控制任务决策"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#316b57",
       "to": "#8bb174",
@@ -3399,14 +3449,16 @@
     "cover_path": "covers/2612.08822/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "研究视频世界模型在预测动画角色未来帧时，如何保持和恢复身体特定的运动差异（如由于软硬程度不同导致的跳跃高度差异） 诊断了模型在编码器、预测器和解码器三个阶段中丢失角色动力学差异的具体位置，发现差异主要在预测阶段被丢弃 提出了一种Profile-Rank Loss来监督身体编码器，以减少预测过程中身体特定运动的丢失",
+    "research_unit": "Department of Information Technology, United Instit…",
+    "hook_text": "研究视频世界模型在预测动画角色未来帧时，如何保持和恢复身体特定的运动差异（如由于软硬程度不同导致的跳跃高度差异）",
     "key_points": [
-      "待生成"
+      "研究视频世界模型在预测动画角色未来帧时，如何保持和恢复身体特定的运动差异（如由于软硬程度不同导致的跳跃高度差异）",
+      "诊断了模型在编码器、预测器和解码器三个阶段中丢失角色动力学差异的具体位置，发现差异主要在预测阶段被丢弃",
+      "提出了一种Profile-Rank Loss来监督身体编码器，以减少预测过程中身体特定运动的丢失"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#316b57",
       "to": "#8bb174",
@@ -3426,14 +3478,16 @@
     "cover_path": "covers/2612.08809/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 PanoPact，一个两阶段管线，通过从输入视频生成全景图作为场景记忆，使视频世界模型在未观测空间中保持跨轨迹一致性 解决的核心问题是：现有视频世界模型在输入视频未观测的区域中，每条新轨迹会独立生成不同内容，导致同一房间在不同轨迹下呈现不同样貌 方法首先将输入视频转换为 360° 全景图（补全未观测区域），然后以这些全景图为条件生成新轨迹视频，从而确保所有轨迹看到相同的场景",
+    "research_unit": "TUM（慕尼黑工业大学）",
+    "hook_text": "论文提出 PanoPact，一个两阶段管线，通过从输入视频生成全景图作为场景记忆，使视频世界模型在未观测空间中保持跨轨迹一致性",
     "key_points": [
-      "待生成"
+      "论文提出 PanoPact，一个两阶段管线，通过从输入视频生成全景图作为场景记忆，使视频世界模型在未观测空间中保持跨轨迹一致性",
+      "解决的核心问题是：现有视频世界模型在输入视频未观测的区域中，每条新轨迹会独立生成不同内容，导致同一房间在不同轨迹下呈现不同样貌",
+      "方法首先将输入视频转换为 360° 全景图（补全未观测区域），然后以这些全景图为条件生成新轨迹视频，从而确保所有轨迹看到相同的场景"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 7,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -3453,14 +3507,16 @@
     "cover_path": "covers/2612.08790/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出了 PhotoKoopman-ODE，一种双尺度 3D Gaussian 世界模型，仅利用历史视频帧预测动态3D场景的未来运动和新视角外观 旨在解决因果未来预测中，逐粒子神经 ODE 放大观测噪声且计算成本高，而线性外推器会平滑局部细节或在镜面反射下发散的问题 通过将场景级别的平滑全局运动与局部非刚性变形分离，实现了长期稳定性、精细局部运动与实时在线推理的有效平衡",
+    "research_unit": "University of Science and Technology of China",
+    "hook_text": "提出了 PhotoKoopman-ODE，一种双尺度 3D Gaussian 世界模型，仅利用历史视频帧预测动态3D场景的未来运动和新视角外观",
     "key_points": [
-      "待生成"
+      "提出了 PhotoKoopman-ODE，一种双尺度 3D Gaussian 世界模型，仅利用历史视频帧预测动态3D场景的未来运动和新视角外观",
+      "旨在解决因果未来预测中，逐粒子神经 ODE 放大观测噪声且计算成本高，而线性外推器会平滑局部细节或在镜面反射下发散的问题",
+      "通过将场景级别的平滑全局运动与局部非刚性变形分离，实现了长期稳定性、精细局部运动与实时在线推理的有效平衡"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -3480,14 +3536,16 @@
     "cover_path": "covers/2612.08782/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "针对规划条件下的自动驾驶世界模型，解决稀疏轨迹条件仅作为全局控制注入导致运动约束不足，以及长时序生成中场景内容漂移和形变的问题 提出 TASC 框架，在潜在视频扩散框架内引入两个核心组件：时间对齐轨迹条件和显著场景记忆演化 目标是同时提升未来视频生成质量、规划轨迹遵循精度和场景时空一致性",
+    "research_unit": "哈尔滨工业大学",
+    "hook_text": "针对规划条件下的自动驾驶世界模型，解决稀疏轨迹条件仅作为全局控制注入导致运动约束不足，以及长时序生成中场景内容漂移和形变的问题",
     "key_points": [
-      "待生成"
+      "针对规划条件下的自动驾驶世界模型，解决稀疏轨迹条件仅作为全局控制注入导致运动约束不足，以及长时序生成中场景内容漂移和形变的问题",
+      "提出 TASC 框架，在潜在视频扩散框架内引入两个核心组件：时间对齐轨迹条件和显著场景记忆演化",
+      "目标是同时提升未来视频生成质量、规划轨迹遵循精度和场景时空一致性"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -3507,14 +3565,16 @@
     "cover_path": "covers/2612.08678/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决从单目RGB视频重建可编辑、物理一致的4D多物体交互场景（Real2Sim）的核心瓶颈问题 提出 Harness4D 框架，一个双循环智能体框架，能够将单目视频直接转换为可编辑的4D Blender场景，无需人工干预和多视图真值 现有方法存在水密网格缺失、碰撞穿透、深度尺度幻觉和轮廓褪色等问题，Harness4D通过结合4D视觉模型与编程智能体的认知互补性来解决这些挑战",
+    "research_unit": "Shanghai Jiao Tong University（上海交通大学）",
+    "hook_text": "论文旨在解决从单目RGB视频重建可编辑、物理一致的4D多物体交互场景（Real2Sim）的核心瓶颈问题",
     "key_points": [
-      "待生成"
+      "论文旨在解决从单目RGB视频重建可编辑、物理一致的4D多物体交互场景（Real2Sim）的核心瓶颈问题",
+      "提出 Harness4D 框架，一个双循环智能体框架，能够将单目视频直接转换为可编辑的4D Blender场景，无需人工干预和多视图真值",
+      "现有方法存在水密网格缺失、碰撞穿透、深度尺度幻觉和轮廓褪色等问题，Harness4D通过结合4D视觉模型与编程智能体的认知互补性来解决这些挑战"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -3534,14 +3594,16 @@
     "cover_path": "covers/2612.08637/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出了 TeamEgoWAM，一个多智能体以自我为中心的世界-动作模型，能够联合预测可变数量交互人群的未来 3D 动作和相应的以自我为中心视觉表征 解决了现有模型仅局限于单智能体设置，以及多智能体视频世界模型仅生成视频而不预测动作的问题，首次实现了同时预测群体动作和每个成员的未来视觉观测 集成了基于 Wan 的视频解码器，可将预测的世界状态展开为高保真度的以自我为中心视频",
+    "research_unit": "Peking University",
+    "hook_text": "提出了 TeamEgoWAM，一个多智能体以自我为中心的世界-动作模型，能够联合预测可变数量交互人群的未来 3D 动作和相应的以自我为中心视觉表征",
     "key_points": [
-      "待生成"
+      "提出了 TeamEgoWAM，一个多智能体以自我为中心的世界-动作模型，能够联合预测可变数量交互人群的未来 3D 动作和相应的以自我为中心视觉表征",
+      "解决了现有模型仅局限于单智能体设置，以及多智能体视频世界模型仅生成视频而不预测动作的问题，首次实现了同时预测群体动作和每个成员的未来视觉观测",
+      "集成了基于 Wan 的视频解码器，可将预测的世界状态展开为高保真度的以自我为中心视频"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -3561,14 +3623,16 @@
     "cover_path": "covers/2612.08628/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "现有的世界-动作模型依赖大型动作专家和密集的世界-动作交互，导致计算冗余。 论文通过特征干预实验发现，仅保留约25%最敏感的世界特征即可维持接近完整访问的闭环性能。 提出 RAPID-WAM，利用轻量级接口在动作解码前从多个世界模型深度读取并压缩表征，大幅减少计算量并提升控制性能。",
+    "research_unit": "The Hong Kong University of Science and Technology",
+    "hook_text": "现有的世界-动作模型依赖大型动作专家和密集的世界-动作交互，导致计算冗余。",
     "key_points": [
-      "待生成"
+      "现有的世界-动作模型依赖大型动作专家和密集的世界-动作交互，导致计算冗余。",
+      "论文通过特征干预实验发现，仅保留约25%最敏感的世界特征即可维持接近完整访问的闭环性能。",
+      "提出 RAPID-WAM，利用轻量级接口在动作解码前从多个世界模型深度读取并压缩表征，大幅减少计算量并提升控制性能。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -3588,14 +3652,16 @@
     "cover_path": "covers/2612.08607/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决冻结的世界模型在部署后遭遇物理故障（如电机响应变强）导致预测偏差和规划失败的问题 提出了一种无需在机器人上进行在线微调的适配方法，通过在部署前利用粗糙模拟器预构建“假设包” 部署时仅需推断少数几个“拨盘”值来缩放这些包并加到冻结权重上，从而将数百万参数的适配简化为少数变量的推断",
+    "research_unit": "The University of Melbourne, Australia",
+    "hook_text": "论文旨在解决冻结的世界模型在部署后遭遇物理故障（如电机响应变强）导致预测偏差和规划失败的问题",
     "key_points": [
-      "待生成"
+      "论文旨在解决冻结的世界模型在部署后遭遇物理故障（如电机响应变强）导致预测偏差和规划失败的问题",
+      "提出了一种无需在机器人上进行在线微调的适配方法，通过在部署前利用粗糙模拟器预构建“假设包”",
+      "部署时仅需推断少数几个“拨盘”值来缩放这些包并加到冻结权重上，从而将数百万参数的适配简化为少数变量的推断"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -3615,14 +3681,16 @@
     "cover_path": "covers/2612.08574/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文针对无人机（UAV）世界模型，提出将未来空域预测公式化为 4D语义占用生成 问题 现有方法多将世界预测视为2D视频生成，忽略了UAV在3D空间中自由运动的固有特性（尤其是垂直高度变化） 引入 UAVX 平台，收集大规模动态3D空域数据，支持6-DoF控制，用于学习和评估UAV的未来空域预测",
+    "research_unit": "西安交通大学 (Xi’an Jiaotong University)",
+    "hook_text": "论文针对无人机（UAV）世界模型，提出将未来空域预测公式化为 4D语义占用生成 问题",
     "key_points": [
-      "待生成"
+      "论文针对无人机（UAV）世界模型，提出将未来空域预测公式化为 4D语义占用生成 问题",
+      "现有方法多将世界预测视为2D视频生成，忽略了UAV在3D空间中自由运动的固有特性（尤其是垂直高度变化）",
+      "引入 UAVX 平台，收集大规模动态3D空域数据，支持6-DoF控制，用于学习和评估UAV的未来空域预测"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -3642,14 +3710,16 @@
     "cover_path": "covers/2612.08573/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "现代视频世界模型虽然能生成视觉上逼真的视频，但在准确预测物体运动和物理交互方面仍存在困难。 论文提出 PhySpark，一种新颖的后训练框架，利用简单、理想化的刚体仿真（类似于物理学家的思想实验）来提升视频世界模型的物理理解能力。 该框架通过共享的扩散变换器联合预测视频和 3D 运动，利用对 3D 输出的物理约束来改善生成视频的物理准确性，并且推理时不需要显式物理参数或专用 3D 分支。",
+    "research_unit": "Johns Hopkins University",
+    "hook_text": "现代视频世界模型虽然能生成视觉上逼真的视频，但在准确预测物体运动和物理交互方面仍存在困难。",
     "key_points": [
-      "待生成"
+      "现代视频世界模型虽然能生成视觉上逼真的视频，但在准确预测物体运动和物理交互方面仍存在困难。",
+      "论文提出 PhySpark，一种新颖的后训练框架，利用简单、理想化的刚体仿真（类似于物理学家的思想实验）来提升视频世界模型的物理理解能力。",
+      "该框架通过共享的扩散变换器联合预测视频和 3D 运动，利用对 3D 输出的物理约束来改善生成视频的物理准确性，并且推理时不需要显式物理参数或专用 3D 分支。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -3669,14 +3739,16 @@
     "cover_path": "covers/2612.08572/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出 LuBan，一个世界模型 BPTT 框架，通过在学习的残差世界模型中进行短想象展开，优化由 PPO 初始化的多步态策略。 解决了四足机器人在超出稀疏平地演示范围（如不同速度、高度和地形）时保持自然步态的难题。 引入连续梯度条件(CGC)来解决对抗性 BPTT 中存在的一阶梯度消失、冲突和不连续问题。",
+    "research_unit": "北京建筑大学 (Beijing University of Civil Engineering and…",
+    "hook_text": "提出 LuBan，一个世界模型 BPTT 框架，通过在学习的残差世界模型中进行短想象展开，优化由 PPO 初始化的多步态策略。",
     "key_points": [
-      "待生成"
+      "提出 LuBan，一个世界模型 BPTT 框架，通过在学习的残差世界模型中进行短想象展开，优化由 PPO 初始化的多步态策略。",
+      "解决了四足机器人在超出稀疏平地演示范围（如不同速度、高度和地形）时保持自然步态的难题。",
+      "引入连续梯度条件(CGC)来解决对抗性 BPTT 中存在的一阶梯度消失、冲突和不连续问题。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -3696,14 +3768,16 @@
     "cover_path": "covers/2612.08570/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了名为 Athena 的生成式世界模型架构，用于在部分可观测环境下规划地面资产防御 旨在解决防御者在传感器测量存在噪声且无法确定所有威胁是否已被发现时，如何最优分配有限拦截器资源的问题 该模型由 observer（观察者）和 propagator（传播者）两个核心网络组成，允许防御者在“想象”中反事实推理并评估不同决策的可能后果",
+    "research_unit": "Kevin T. Crofton Department of Aerospace and Ocean…",
+    "hook_text": "论文提出了名为 Athena 的生成式世界模型架构，用于在部分可观测环境下规划地面资产防御",
     "key_points": [
-      "待生成"
+      "论文提出了名为 Athena 的生成式世界模型架构，用于在部分可观测环境下规划地面资产防御",
+      "旨在解决防御者在传感器测量存在噪声且无法确定所有威胁是否已被发现时，如何最优分配有限拦截器资源的问题",
+      "该模型由 observer（观察者）和 propagator（传播者）两个核心网络组成，允许防御者在“想象”中反事实推理并评估不同决策的可能后果"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#316b57",
       "to": "#8bb174",
@@ -3723,14 +3797,16 @@
     "cover_path": "covers/2612.08479/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出了一种无需训练的框架 World-P3 (Plan, Place, Prompt)，用于解决视频世界模型中相机回访时实体一致性难以维持的问题。 指出现有方法将4D世界状态建模为非结构化表示，导致实体无法到达目标、出现复制以及外观漂移等问题。 通过将实体演化解耦为三个正交维度（空间路由、局部姿态与身份、回访动作语义），实现对离屏实体状态的显式控制。",
+    "research_unit": "**IAIC, A*STAR, Singapore**",
+    "hook_text": "提出了一种无需训练的框架 World-P3 (Plan, Place, Prompt)，用于解决视频世界模型中相机回访时实体一致性难以维持的问题。",
     "key_points": [
-      "待生成"
+      "提出了一种无需训练的框架 World-P3 (Plan, Place, Prompt)，用于解决视频世界模型中相机回访时实体一致性难以维持的问题。",
+      "指出现有方法将4D世界状态建模为非结构化表示，导致实体无法到达目标、出现复制以及外观漂移等问题。",
+      "通过将实体演化解耦为三个正交维度（空间路由、局部姿态与身份、回访动作语义），实现对离屏实体状态的显式控制。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -3777,14 +3853,16 @@
     "cover_path": "covers/2612.08419/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文探讨将自动形式化视为一种知识工程，而不仅仅是语义解析任务，强调在将自然语言转换为机器可推理的形式化表示时，必须显式化文本中隐含的假设。 指出在受限环境中，大语言模型（LLM）生成形式化代码的语法可靠性已大幅提升，但忠实度——即形式化是否捕捉了原始意图——仍是主要的未解难题。 提出两个研究议程方案：NOVA（一种在遇到意外观测时自动修正形式化世界模型的在线智能体）和COMMONS（一种由人类和智能体共同构建和管理形式化理论库的方法论）。",
+    "research_unit": "Royal Holloway, University of London（计算、安全与数学系）",
+    "hook_text": "论文探讨将自动形式化视为一种知识工程，而不仅仅是语义解析任务，强调在将自然语言转换为机器可推理的形式化表示时，必须显式化文本中隐含的假设。",
     "key_points": [
-      "待生成"
+      "论文探讨将自动形式化视为一种知识工程，而不仅仅是语义解析任务，强调在将自然语言转换为机器可推理的形式化表示时，必须显式化文本中隐含的假设。",
+      "指出在受限环境中，大语言模型（LLM）生成形式化代码的语法可靠性已大幅提升，但忠实度——即形式化是否捕捉了原始意图——仍是主要的未解难题。",
+      "提出两个研究议程方案：NOVA（一种在遇到意外观测时自动修正形式化世界模型的在线智能体）和COMMONS（一种由人类和智能体共同构建和管理形式化理论库的方法论）。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -3804,14 +3882,16 @@
     "cover_path": "covers/2612.08407/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "物理世界模型需要从稀疏、噪声观测中适应未知的特定动力学参数（如波速、扩散率等），以预测新状态的演化。 监督神经逆映射依赖真实标签且在未见初始条件（ICs）下性能退化，而经典弱形式估计器在仅有两帧噪声数据时经常出现病态或无解。 论文提出了 WeLD（Weak-form Label-free Distillation），结合无标签全轨迹弱形式蒸馏与尺度安全的谐波加权技术，从两个噪声帧中提取可迁移的标量 PDE 参数，直接在物理场空间进行预测。",
+    "research_unit": "McGill University",
+    "hook_text": "物理世界模型需要从稀疏、噪声观测中适应未知的特定动力学参数（如波速、扩散率等），以预测新状态的演化。",
     "key_points": [
-      "待生成"
+      "物理世界模型需要从稀疏、噪声观测中适应未知的特定动力学参数（如波速、扩散率等），以预测新状态的演化。",
+      "监督神经逆映射依赖真实标签且在未见初始条件（ICs）下性能退化，而经典弱形式估计器在仅有两帧噪声数据时经常出现病态或无解。",
+      "论文提出了 WeLD（Weak-form Label-free Distillation），结合无标签全轨迹弱形式蒸馏与尺度安全的谐波加权技术，从两个噪声帧中提取可迁移的标量 PDE 参数，直接在物理场空间进行预测。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -3831,14 +3911,16 @@
     "cover_path": "covers/2612.08301/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文研究机器人在部署时动力学发生变化时，如何利用预测误差更快地达到当前目标的问题 提出了一种小型外部 动作门控记忆（action-gated memory） 模块，每次尝试开始时为空白，每5个动作后根据预测误差更新记忆，在下一次规划时由候选动作控制存储修正对预测的影响强度 目标是在动作预算有限的情况下，通过记忆增强的潜在世界模型让机器人更高效地达到目标",
+    "research_unit": "New York University（纽约大学），作者为 Dongkyu Cho 和 Rumi Ch…",
+    "hook_text": "论文研究机器人在部署时动力学发生变化时，如何利用预测误差更快地达到当前目标的问题",
     "key_points": [
-      "待生成"
+      "论文研究机器人在部署时动力学发生变化时，如何利用预测误差更快地达到当前目标的问题",
+      "提出了一种小型外部 动作门控记忆（action-gated memory） 模块，每次尝试开始时为空白，每5个动作后根据预测误差更新记忆，在下一次规划时由候选动作控制存储修正对预测的影响强度",
+      "目标是在动作预算有限的情况下，通过记忆增强的潜在世界模型让机器人更高效地达到目标"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -3858,14 +3940,16 @@
     "cover_path": "covers/2612.08226/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "针对机器人结肠镜检查中的传动损失问题，即电机推动插入管时内窥镜尖端并未移动的隐藏状态（如滚轮打滑、轴弯曲、尖端接触等） 提出 SlipWM，一种传动感知的世界模型，通过光流、编码器和命令推断隐藏传动状态，并预测未来内窥镜尖端是否会发生停滞 模型部署时无需电磁（EM）跟踪器，作为虚拟传感器提前一秒预测停滞",
+    "research_unit": "University of Houston（Tuan-Anh Le, Anh Mai Vu, Son…",
+    "hook_text": "针对机器人结肠镜检查中的传动损失问题，即电机推动插入管时内窥镜尖端并未移动的隐藏状态（如滚轮打滑、轴弯曲、尖端接触等）",
     "key_points": [
-      "待生成"
+      "针对机器人结肠镜检查中的传动损失问题，即电机推动插入管时内窥镜尖端并未移动的隐藏状态（如滚轮打滑、轴弯曲、尖端接触等）",
+      "提出 SlipWM，一种传动感知的世界模型，通过光流、编码器和命令推断隐藏传动状态，并预测未来内窥镜尖端是否会发生停滞",
+      "模型部署时无需电磁（EM）跟踪器，作为虚拟传感器提前一秒预测停滞"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -3885,14 +3969,16 @@
     "cover_path": "covers/2612.10944/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出 JAM（Joint-Embedding Predictive Action Model），一种用于多视角、语言引导机器人控制的联合嵌入预测动作模型 将每个多视角观测编码为单一场景状态令牌，通过共享因果预测器同时承担世界模型和控制策略的角色 解决现有世界动作模型（WAMs）在固定视觉表示空间预测目标、依赖昂贵采样规划而非直接语言引导控制的问题",
+    "research_unit": "上海交通大学人工智能学院（School of Artificial Intelligence, Sha…",
+    "hook_text": "提出 JAM（Joint-Embedding Predictive Action Model），一种用于多视角、语言引导机器人控制的联合嵌入预测动作模型",
     "key_points": [
-      "待生成"
+      "提出 JAM（Joint-Embedding Predictive Action Model），一种用于多视角、语言引导机器人控制的联合嵌入预测动作模型",
+      "将每个多视角观测编码为单一场景状态令牌，通过共享因果预测器同时承担世界模型和控制策略的角色",
+      "解决现有世界动作模型（WAMs）在固定视觉表示空间预测目标、依赖昂贵采样规划而非直接语言引导控制的问题"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -3970,14 +4056,16 @@
     "cover_path": "covers/2612.07941/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07941.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07941.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 Denoising Predictive Coding (DPC)，将视频生成模型转化为 Joint-Embedding Predictive Architecture (JEPA)，通过去噪误差本身实现表征的端到端学习。 解决了现有随机世界模型在像素或固定的重构导向 VAE 特征上进行预测，导致无法适应环境动态变化的问题。 在真实世界驾驶和导航任务中表现优异，DPC-WAM 在 4,500 小时机器人数据上从零训练，以极少的参数达到与近期 VLA 和 WAM 可媲美的性能。",
+    "research_unit": "KAIST",
+    "hook_text": "论文提出 Denoising Predictive Coding (DPC)，将视频生成模型转化为 Joint-Embedding Predictive Architecture (JEPA)，通过去噪误差本身实现表征的端到端学习。",
     "key_points": [
-      "待生成"
+      "论文提出 Denoising Predictive Coding (DPC)，将视频生成模型转化为 Joint-Embedding Predictive Architecture (JEPA)，通过去噪误差本身实现表征的端到端学习。",
+      "解决了现有随机世界模型在像素或固定的重构导向 VAE 特征上进行预测，导致无法适应环境动态变化的问题。",
+      "在真实世界驾驶和导航任务中表现优异，DPC-WAM 在 4,500 小时机器人数据上从零训练，以极少的参数达到与近期 VLA 和 WAM 可媲美的性能。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -3997,14 +4085,16 @@
     "cover_path": "covers/2612.07894/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07894.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07894.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出了一种名为 CEPA (Cross-modal Embedding Prediction and Alignment) 的框架，用于在缺失模态场景下进行鲁棒的多模态学习。 该框架通过在潜在空间中插补缺失模态的嵌入表示（而非重构原始输入），避免了高维数据的重构成本和语义漂移。 旨在解决多模态模型在面临因采集成本、隐私限制或传感器故障导致的模态缺失时，性能严重下降的问题。",
+    "research_unit": "Kim Jaechul Graduate School of AI, KAIST",
+    "hook_text": "提出了一种名为 CEPA (Cross-modal Embedding Prediction and Alignment) 的框架，用于在缺失模态场景下进行鲁棒的多模态学习。",
     "key_points": [
-      "待生成"
+      "提出了一种名为 CEPA (Cross-modal Embedding Prediction and Alignment) 的框架，用于在缺失模态场景下进行鲁棒的多模态学习。",
+      "该框架通过在潜在空间中插补缺失模态的嵌入表示（而非重构原始输入），避免了高维数据的重构成本和语义漂移。",
+      "旨在解决多模态模型在面临因采集成本、隐私限制或传感器故障导致的模态缺失时，性能严重下降的问题。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -4024,14 +4114,16 @@
     "cover_path": "covers/2612.07837/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07837.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07837.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "研究如何将显式状态信息与视频数据结合，用于改进视频世界模型的效率、可解释性和可控性 针对现有视频世界模型依赖学习型潜在空间、不可解释且难以评估的问题，提出状态中心世界模型（SCWM）和双流世界模型（DSWM）两种范式 在Rocket Science数据集上进行系统对比研究，并在ViZDoom游戏上验证主要发现",
+    "research_unit": "Kyutai（巴黎）",
+    "hook_text": "研究如何将显式状态信息与视频数据结合，用于改进视频世界模型的效率、可解释性和可控性",
     "key_points": [
-      "待生成"
+      "研究如何将显式状态信息与视频数据结合，用于改进视频世界模型的效率、可解释性和可控性",
+      "针对现有视频世界模型依赖学习型潜在空间、不可解释且难以评估的问题，提出状态中心世界模型（SCWM）和双流世界模型（DSWM）两种范式",
+      "在Rocket Science数据集上进行系统对比研究，并在ViZDoom游戏上验证主要发现"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -4051,14 +4143,16 @@
     "cover_path": "covers/2612.07818/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07818.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07818.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决细菌跨环境和跨物种基因表达预测的难题，核心挑战在于原核生物调控将局部启动子序列与多顺反子操作子组织耦合在一起 现有扰动基准测试常常高估进展，奖励那些记忆物种不变基线偏移或利用条件提示中隐藏转录因子名称的模型 论文引入零泄漏多物种基准测试，比较参数匹配的监督式OperonGAT和自监督Op-JEPA两种模型架构",
+    "research_unit": "印度理工学院焦特布尔分校（Indian Institute of Technology Jodhpur…",
+    "hook_text": "论文旨在解决细菌跨环境和跨物种基因表达预测的难题，核心挑战在于原核生物调控将局部启动子序列与多顺反子操作子组织耦合在一起",
     "key_points": [
-      "待生成"
+      "论文旨在解决细菌跨环境和跨物种基因表达预测的难题，核心挑战在于原核生物调控将局部启动子序列与多顺反子操作子组织耦合在一起",
+      "现有扰动基准测试常常高估进展，奖励那些记忆物种不变基线偏移或利用条件提示中隐藏转录因子名称的模型",
+      "论文引入零泄漏多物种基准测试，比较参数匹配的监督式OperonGAT和自监督Op-JEPA两种模型架构"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -4078,14 +4172,16 @@
     "cover_path": "covers/2612.07779/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07779.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07779.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "研究基于JEPA（联合嵌入预测架构）世界模型的规划在视觉干扰下失效的问题，发现仅依靠视觉不变性无法保证有效的动作相关规划。 指出存在两种不同的规划失败模式：可预测的干扰物会挤占潜在空间中的控制状态信息；即使控制状态可解码，视觉一致的表示仍可能对候选计划分配错误的潜在成本。 提出Control-Aware Latent Invariance (CALI)方法，结合跨视图预测等价性与动作基础目标，以解决上述规划失败问题。",
+    "research_unit": "约克大学，加拿大多伦多",
+    "hook_text": "研究基于JEPA（联合嵌入预测架构）世界模型的规划在视觉干扰下失效的问题，发现仅依靠视觉不变性无法保证有效的动作相关规划。",
     "key_points": [
-      "待生成"
+      "研究基于JEPA（联合嵌入预测架构）世界模型的规划在视觉干扰下失效的问题，发现仅依靠视觉不变性无法保证有效的动作相关规划。",
+      "指出存在两种不同的规划失败模式：可预测的干扰物会挤占潜在空间中的控制状态信息；即使控制状态可解码，视觉一致的表示仍可能对候选计划分配错误的潜在成本。",
+      "提出Control-Aware Latent Invariance (CALI)方法，结合跨视图预测等价性与动作基础目标，以解决上述规划失败问题。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -4105,14 +4201,16 @@
     "cover_path": "covers/2612.07628/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07628.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07628.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决视频世界模型在数小时游戏过程中无法保持和利用长期历史记忆的问题 研究对象为 Pokémon Emerald 游戏，其中数分钟至数小时前的选择会决定当前的屏幕内容或故事事件走向 提出了一种三阶段训练方案，使模型能够学习并回忆长期游戏逻辑，并在闭环生成中保持一致性",
+    "research_unit": "Seoul National University",
+    "hook_text": "论文旨在解决视频世界模型在数小时游戏过程中无法保持和利用长期历史记忆的问题",
     "key_points": [
-      "待生成"
+      "论文旨在解决视频世界模型在数小时游戏过程中无法保持和利用长期历史记忆的问题",
+      "研究对象为 Pokémon Emerald 游戏，其中数分钟至数小时前的选择会决定当前的屏幕内容或故事事件走向",
+      "提出了一种三阶段训练方案，使模型能够学习并回忆长期游戏逻辑，并在闭环生成中保持一致性"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -4132,14 +4230,16 @@
     "cover_path": "covers/2612.07627/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07627.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07627.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了 MaskWM，一种以对象为中心的世界模型，通过冻结的分割模型生成的掩码为每个跟踪对象构建独立状态 每个对象状态结合了由掩码矩计算的显式 5D 几何信息（中心、尺寸、方向、伸长率）和由冻结视觉编码器提取的外观特征 旨在解决视觉世界建模中如何表示物体以准确预测其运动和物理交互的问题，避免传统基于槽的模型中几何属性隐式表示带来的不确定性",
+    "research_unit": "POSTECH",
+    "hook_text": "论文提出了 MaskWM，一种以对象为中心的世界模型，通过冻结的分割模型生成的掩码为每个跟踪对象构建独立状态",
     "key_points": [
-      "待生成"
+      "论文提出了 MaskWM，一种以对象为中心的世界模型，通过冻结的分割模型生成的掩码为每个跟踪对象构建独立状态",
+      "每个对象状态结合了由掩码矩计算的显式 5D 几何信息（中心、尺寸、方向、伸长率）和由冻结视觉编码器提取的外观特征",
+      "旨在解决视觉世界建模中如何表示物体以准确预测其运动和物理交互的问题，避免传统基于槽的模型中几何属性隐式表示带来的不确定性"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -4159,14 +4259,16 @@
     "cover_path": "covers/2612.07580/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07580.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07580.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "针对JEPA世界模型（如LeWM），提出五步诊断流程，用于在规划失败时定位是编码器还是预测器的表征出了问题 当世界发生外观或动力学变化时，任务成功率只能说明失败，但不能指出哪个表征停止服务规划器 通过三种受控偏移（外观变化、动力学变化、两者兼有）验证流程有效性",
+    "research_unit": "Universidad de San Andrés (UDESA)",
+    "hook_text": "针对JEPA世界模型（如LeWM），提出五步诊断流程，用于在规划失败时定位是编码器还是预测器的表征出了问题",
     "key_points": [
-      "待生成"
+      "针对JEPA世界模型（如LeWM），提出五步诊断流程，用于在规划失败时定位是编码器还是预测器的表征出了问题",
+      "当世界发生外观或动力学变化时，任务成功率只能说明失败，但不能指出哪个表征停止服务规划器",
+      "通过三种受控偏移（外观变化、动力学变化、两者兼有）验证流程有效性"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#316b57",
       "to": "#8bb174",
@@ -4186,14 +4288,16 @@
     "cover_path": "covers/2612.07358/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07358.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07358.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "本文提出 ExAbs（Execution-aware Abstraction Learning）框架，用于层次化世界模型，通过控制器的执行反馈来同时塑造高层规划请求的内容和请求执行的方式 解决现有层次化世界模型中两个核心差距：一是高层预测的转换可能对控制器不可执行；二是全状态相似性度量忽略了航点请求的具体变化 核心思想是通过闭环执行反馈将时间抽象和效果表示与实际执行控制器相匹配，无需外部子目标标签或符号谓词",
+    "research_unit": "广东人工智能与数字经济实验室（深圳） (Guangdong Laboratory of Artific…",
+    "hook_text": "本文提出 ExAbs（Execution-aware Abstraction Learning）框架，用于层次化世界模型，通过控制器的执行反馈来同时塑造高层规划请求的内容和请求执行的方式",
     "key_points": [
-      "待生成"
+      "本文提出 ExAbs（Execution-aware Abstraction Learning）框架，用于层次化世界模型，通过控制器的执行反馈来同时塑造高层规划请求的内容和请求执行的方式",
+      "解决现有层次化世界模型中两个核心差距：一是高层预测的转换可能对控制器不可执行；二是全状态相似性度量忽略了航点请求的具体变化",
+      "核心思想是通过闭环执行反馈将时间抽象和效果表示与实际执行控制器相匹配，无需外部子目标标签或符号谓词"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 8,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -4213,14 +4317,16 @@
     "cover_path": "covers/2612.07343/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07343.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07343.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 FieldProbe 方法，将视频中不可见的力场（如重力、电场、风等）转换为世界模型可读的证据，使模型能够预测不同耦合对象的运动 核心思路是通过\"探针视频\"中的少量探针对象运动，构建加速度图，再利用已知物理定律将不同探针物种的图组合为查询对象所需的场图 解决的问题：视频生成器和世界模型只能看到运动对象而无法看到驱动运动的隐藏力场，缺乏物理一致性约束",
+    "research_unit": "Ruiqi Wang 来自 加州大学圣地亚哥分校 物理系（University of Californ…",
+    "hook_text": "论文提出 FieldProbe 方法，将视频中不可见的力场（如重力、电场、风等）转换为世界模型可读的证据，使模型能够预测不同耦合对象的运动",
     "key_points": [
-      "待生成"
+      "论文提出 FieldProbe 方法，将视频中不可见的力场（如重力、电场、风等）转换为世界模型可读的证据，使模型能够预测不同耦合对象的运动",
+      "核心思路是通过\"探针视频\"中的少量探针对象运动，构建加速度图，再利用已知物理定律将不同探针物种的图组合为查询对象所需的场图",
+      "解决的问题：视频生成器和世界模型只能看到运动对象而无法看到驱动运动的隐藏力场，缺乏物理一致性约束"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -4240,14 +4346,16 @@
     "cover_path": "covers/2612.07233/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07233.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07233.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了一种基于可微隐式耦合的组合式世界模型方法，旨在解决独立训练的动力学模型在物理交互时的双向耦合问题。 核心框架由独立训练的机器人模型、负载模型以及六维空间力旋量接口组成，无需联合重训即可实现组合预测。 通过 MuJoCo 仿真评估，验证了该方法在零样本组合负载下的稳定性和物理敏感性捕捉能力。",
+    "research_unit": "北京理工大学珠海学院",
+    "hook_text": "论文提出了一种基于可微隐式耦合的组合式世界模型方法，旨在解决独立训练的动力学模型在物理交互时的双向耦合问题。",
     "key_points": [
-      "待生成"
+      "论文提出了一种基于可微隐式耦合的组合式世界模型方法，旨在解决独立训练的动力学模型在物理交互时的双向耦合问题。",
+      "核心框架由独立训练的机器人模型、负载模型以及六维空间力旋量接口组成，无需联合重训即可实现组合预测。",
+      "通过 MuJoCo 仿真评估，验证了该方法在零样本组合负载下的稳定性和物理敏感性捕捉能力。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -4267,14 +4375,16 @@
     "cover_path": "covers/2612.07016/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07016.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07016.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了 EleNav，一个用于动态电梯场景的 sim-to-real（仿真到现实）社交导航框架，旨在解决机器人在与人类共享电梯时的礼貌导航问题。 机器人必须在狭窄的门道和短暂的时间窗口内，与进出和横穿的行人解决路权冲突，这涉及高度受限的空间、隐式社会规范以及部分可观测下的高动态交互。 该框架完全在仿真中学习社交礼仪，并零样本迁移到真实机器人，通过代码世界模型生成训练数据，并在部署时预测行人运动以纠正不安全动作。",
+    "research_unit": "Shanghai Jiao Tong University（上海交通大学）",
+    "hook_text": "论文提出了 EleNav，一个用于动态电梯场景的 sim-to-real（仿真到现实）社交导航框架，旨在解决机器人在与人类共享电梯时的礼貌导航问题。",
     "key_points": [
-      "待生成"
+      "论文提出了 EleNav，一个用于动态电梯场景的 sim-to-real（仿真到现实）社交导航框架，旨在解决机器人在与人类共享电梯时的礼貌导航问题。",
+      "机器人必须在狭窄的门道和短暂的时间窗口内，与进出和横穿的行人解决路权冲突，这涉及高度受限的空间、隐式社会规范以及部分可观测下的高动态交互。",
+      "该框架完全在仿真中学习社交礼仪，并零样本迁移到真实机器人，通过代码世界模型生成训练数据，并在部署时预测行人运动以纠正不安全动作。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#316b57",
       "to": "#8bb174",
@@ -4294,14 +4404,16 @@
     "cover_path": "covers/2612.07009/",
     "paper_image_path": "assets/paper-images/thumbs/2612.07009.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.07009.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 Onto，一种基于几何支架的持久视频世界模型，核心思想是\"先存在再看见\"（being before seeing）：在生成任何视频帧之前，先确立显式的 3D 几何支架，再用因果少步渲染器生成外观 解决现有因果视频世界模型在相机轨迹漂移、空间记忆错误定位、重访场景外观不一致等问题，尤其是在长时序探索中因 3D 估计与记忆条件化之间的复合误差导致的崩溃 该方法支持从多种来源（单张照片、文本提示、真实扫描、游戏引擎）获取几何支架，并支持编辑、物理模拟、多人交互等应用",
+    "research_unit": "University of Hong Kong（香港大学）",
+    "hook_text": "论文提出 Onto，一种基于几何支架的持久视频世界模型，核心思想是\"先存在再看见\"（being before seeing）：在生成任何视频帧之前，先确立显式的 3D 几何支架，再用因果少步渲染器生成外观",
     "key_points": [
-      "待生成"
+      "论文提出 Onto，一种基于几何支架的持久视频世界模型，核心思想是\"先存在再看见\"（being before seeing）：在生成任何视频帧之前，先确立显式的 3D 几何支架，再用因果少步渲染器生成外观",
+      "解决现有因果视频世界模型在相机轨迹漂移、空间记忆错误定位、重访场景外观不一致等问题，尤其是在长时序探索中因 3D 估计与记忆条件化之间的复合误差导致的崩溃",
+      "该方法支持从多种来源（单张照片、文本提示、真实扫描、游戏引擎）获取几何支架，并支持编辑、物理模拟、多人交互等应用"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -4321,14 +4433,16 @@
     "cover_path": "covers/2612.06903/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06903.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06903.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 PAIRS 框架，解决动作条件世界模型在测试时环境动力学发生变化后的自适应问题 核心问题：现有方法仅基于已执行动作的事实性转移进行在线校准，无法准确归因环境动力学对当前状态的影响 论文通过潜在结果框架执行反事实监督，从同一决策状态出发执行多个候选动作分支，比较其任务结果来指导动作选择的适配",
+    "research_unit": "复旦大学",
+    "hook_text": "论文提出 PAIRS 框架，解决动作条件世界模型在测试时环境动力学发生变化后的自适应问题",
     "key_points": [
-      "待生成"
+      "论文提出 PAIRS 框架，解决动作条件世界模型在测试时环境动力学发生变化后的自适应问题",
+      "核心问题：现有方法仅基于已执行动作的事实性转移进行在线校准，无法准确归因环境动力学对当前状态的影响",
+      "论文通过潜在结果框架执行反事实监督，从同一决策状态出发执行多个候选动作分支，比较其任务结果来指导动作选择的适配"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -4348,14 +4462,16 @@
     "cover_path": "covers/2612.06840/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06840.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06840.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 PAST-WM（Persistent Action-conditioned State Transitions for World Modeling），一个基于 JEPA 的框架，从视频中学习持久状态世界模型，解决观察空间世界模型的部分可观测性、复杂目标难以指定和长时序不确定性三大局限 核心思想是学习紧凑、持久的世界状态，使其能够捕获动作后果，即使这些后果在视觉上不再可观测（如面团发酵、电脑组装是否正确等） 在程序规划和在线错误检测两个基本任务上评估模型，并引入新的基准 PROSE-Bench",
+    "research_unit": "The University of Texas at Austin（作者：Danny Tran, Kr…",
+    "hook_text": "论文提出 PAST-WM（Persistent Action-conditioned State Transitions for World Modeling），一个基于 JEPA 的框架，从视频中学习持久状态世界模型，解决观察空间世界模型的部分可观测性、复杂目标难以指定和长时序不确定性三大局限",
     "key_points": [
-      "待生成"
+      "论文提出 PAST-WM（Persistent Action-conditioned State Transitions for World Modeling），一个基于 JEPA 的框架，从视频中学习持久状态世界模型，解决观察空间世界模型的部分可观测性、复杂目标难以指定和长时序不确定性三大局限",
+      "核心思想是学习紧凑、持久的世界状态，使其能够捕获动作后果，即使这些后果在视觉上不再可观测（如面团发酵、电脑组装是否正确等）",
+      "在程序规划和在线错误检测两个基本任务上评估模型，并引入新的基准 PROSE-Bench"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 7,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -4375,14 +4491,16 @@
     "cover_path": "covers/2612.06836/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06836.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06836.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 Φ-WAM，一个潜在世界动作模型，将控制相关的未来预测与证据校准的动作生成相结合，用于视觉-语言机器人操控 解决两个核心问题：现有世界动作模型预测的未来包含控制无关信息；预测的未来在遮挡、接触模糊和分布偏移下可能偏离实际结果，误导动作生成 通过两阶段学习方案提取控制相关的潜在转移规范，并通过一致性监督的残差门选择性整合预测证据",
+    "research_unit": "中国海洋大学",
+    "hook_text": "论文提出 Φ-WAM，一个潜在世界动作模型，将控制相关的未来预测与证据校准的动作生成相结合，用于视觉-语言机器人操控",
     "key_points": [
-      "待生成"
+      "论文提出 Φ-WAM，一个潜在世界动作模型，将控制相关的未来预测与证据校准的动作生成相结合，用于视觉-语言机器人操控",
+      "解决两个核心问题：现有世界动作模型预测的未来包含控制无关信息；预测的未来在遮挡、接触模糊和分布偏移下可能偏离实际结果，误导动作生成",
+      "通过两阶段学习方案提取控制相关的潜在转移规范，并通过一致性监督的残差门选择性整合预测证据"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#177e89",
       "to": "#5ec2a8",
@@ -4402,14 +4520,16 @@
     "cover_path": "covers/2612.06828/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06828.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06828.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决多模态大语言模型（MLLMs）在理解 360 度全景场景时面临的几何畸变和上下文无关元素干扰两大挑战。 提出了 Minding360∘ 框架，将全景 3D 空间建模与目标导向的隐式预测相结合，以增强模型的全景空间感知能力。 通过双编码器架构和双流隐式预测范式，有效克服了 ERP 投影带来的空间失真，并减少了大量无关上下文的干扰。",
+    "research_unit": "清华大学深圳国际研究生院（Tsinghua University, Shenzhen Internat…",
+    "hook_text": "论文旨在解决多模态大语言模型（MLLMs）在理解 360 度全景场景时面临的几何畸变和上下文无关元素干扰两大挑战。",
     "key_points": [
-      "待生成"
+      "论文旨在解决多模态大语言模型（MLLMs）在理解 360 度全景场景时面临的几何畸变和上下文无关元素干扰两大挑战。",
+      "提出了 Minding360∘ 框架，将全景 3D 空间建模与目标导向的隐式预测相结合，以增强模型的全景空间感知能力。",
+      "通过双编码器架构和双流隐式预测范式，有效克服了 ERP 投影带来的空间失真，并减少了大量无关上下文的干扰。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -4429,14 +4549,16 @@
     "cover_path": "covers/2612.06735/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06735.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06735.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了 World Model Predictive Safety Filtering (WMPSF)，使用动作条件世界模型的“想象”作为模型预测安全过滤器的运行时模拟器。 旨在解决传统模型预测安全过滤器依赖手工动力学模型，以及现有基于值的潜在空间安全过滤器将预测压缩为不透明标量、缺乏可解释性的问题。 WMPSF 通过在世界模型中显式展开未来轨迹并评估安全裕度，在无需解析模型的情况下实现了轨迹级的安全推理和可解释的干预。",
+    "research_unit": "Princeton University（Department of Electrical and C…",
+    "hook_text": "论文提出了 World Model Predictive Safety Filtering (WMPSF)，使用动作条件世界模型的“想象”作为模型预测安全过滤器的运行时模拟器。",
     "key_points": [
-      "待生成"
+      "论文提出了 World Model Predictive Safety Filtering (WMPSF)，使用动作条件世界模型的“想象”作为模型预测安全过滤器的运行时模拟器。",
+      "旨在解决传统模型预测安全过滤器依赖手工动力学模型，以及现有基于值的潜在空间安全过滤器将预测压缩为不透明标量、缺乏可解释性的问题。",
+      "WMPSF 通过在世界模型中显式展开未来轨迹并评估安全裕度，在无需解析模型的情况下实现了轨迹级的安全推理和可解释的干预。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -4456,14 +4578,16 @@
     "cover_path": "covers/2612.06637/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "引入 Frozen Eyes 框架，将冻结的预训练视觉特征压缩为单个 192 维紧凑状态，以支持快速的潜空间规划。 旨在解决基于冻结视觉编码器的世界模型在动作搜索时传播密集 patch 特征所带来的巨大计算瓶颈问题。 证明有效的视觉规划不一定需要传播密集的空间 patches，能够在保持高成功率的同时大幅降低延迟和训练成本。",
+    "research_unit": "University of California, Berkeley",
+    "hook_text": "引入 Frozen Eyes 框架，将冻结的预训练视觉特征压缩为单个 192 维紧凑状态，以支持快速的潜空间规划。",
     "key_points": [
-      "待生成"
+      "引入 Frozen Eyes 框架，将冻结的预训练视觉特征压缩为单个 192 维紧凑状态，以支持快速的潜空间规划。",
+      "旨在解决基于冻结视觉编码器的世界模型在动作搜索时传播密集 patch 特征所带来的巨大计算瓶颈问题。",
+      "证明有效的视觉规划不一定需要传播密集的空间 patches，能够在保持高成功率的同时大幅降低延迟和训练成本。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -4483,14 +4607,16 @@
     "cover_path": "covers/2612.06631/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 Ithaca，一种视频世界模型，将自身生成的内容作为持久 3D记忆 的一部分，使得相机回访时能复现而非重新发明场景 解决现有视频世界模型无法恢复自身生成内容的问题——当相机返回先前生成的区域时，模型会重新生成不同的场景内容 维护一个不断增长的 3D表示，包含观察到和生成的所有内容，点的属性包括RGB外观和来自几何基础模型的特征",
+    "research_unit": "University of Arizona, USA",
+    "hook_text": "论文提出 Ithaca，一种视频世界模型，将自身生成的内容作为持久 3D记忆 的一部分，使得相机回访时能复现而非重新发明场景",
     "key_points": [
-      "待生成"
+      "论文提出 Ithaca，一种视频世界模型，将自身生成的内容作为持久 3D记忆 的一部分，使得相机回访时能复现而非重新发明场景",
+      "解决现有视频世界模型无法恢复自身生成内容的问题——当相机返回先前生成的区域时，模型会重新生成不同的场景内容",
+      "维护一个不断增长的 3D表示，包含观察到和生成的所有内容，点的属性包括RGB外观和来自几何基础模型的特征"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -4537,14 +4663,16 @@
     "cover_path": "covers/2612.06567/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 SirenScene 基准，用于评估视频世界模型在紧急车辆场景中是否能生成与现实交通交互一致的行为响应 核心问题是：当提示词中改变紧急车辆的信号状态（灯光/警笛）时，生成视频中的周围车辆是否会相应地做出让行、变道或减速等正确反应 研究发现，尽管模型能较好地保持紧急车辆外观，但在信号激活后并未产生统计学上显著的让行行为改善",
+    "research_unit": "Rochester Institute of Technology（Yang Chen, Yichen…",
+    "hook_text": "论文提出 SirenScene 基准，用于评估视频世界模型在紧急车辆场景中是否能生成与现实交通交互一致的行为响应",
     "key_points": [
-      "待生成"
+      "论文提出 SirenScene 基准，用于评估视频世界模型在紧急车辆场景中是否能生成与现实交通交互一致的行为响应",
+      "核心问题是：当提示词中改变紧急车辆的信号状态（灯光/警笛）时，生成视频中的周围车辆是否会相应地做出让行、变道或减速等正确反应",
+      "研究发现，尽管模型能较好地保持紧急车辆外观，但在信号激活后并未产生统计学上显著的让行行为改善"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -4564,14 +4692,16 @@
     "cover_path": "covers/2612.06501/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出 SpatialCell-JEPA，借鉴 JEPA（联合嵌入预测架构）的预测目标，训练一个预测器从细胞的空间邻居嵌入估计目标细胞的冻结基础模型嵌入，旨在利用空间上下文改善 H&E 图像中的细胞类型分类 核心问题是：病理学基础模型的细胞嵌入是否已经编码了邻域上下文信息？ 实验发现，邻域估计与细胞自身嵌入的分类性能相当，无法显著提升细胞类型分类，说明上下文信息已存在于嵌入中",
+    "research_unit": "Vanderbilt University Medical Center（Section of Sur…",
+    "hook_text": "论文提出 SpatialCell-JEPA，借鉴 JEPA（联合嵌入预测架构）的预测目标，训练一个预测器从细胞的空间邻居嵌入估计目标细胞的冻结基础模型嵌入，旨在利用空间上下文改善 H&E 图像中的细胞类型分类",
     "key_points": [
-      "待生成"
+      "论文提出 SpatialCell-JEPA，借鉴 JEPA（联合嵌入预测架构）的预测目标，训练一个预测器从细胞的空间邻居嵌入估计目标细胞的冻结基础模型嵌入，旨在利用空间上下文改善 H&E 图像中的细胞类型分类",
+      "核心问题是：病理学基础模型的细胞嵌入是否已经编码了邻域上下文信息？",
+      "实验发现，邻域估计与细胞自身嵌入的分类性能相当，无法显著提升细胞类型分类，说明上下文信息已存在于嵌入中"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 8,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -4591,14 +4721,16 @@
     "cover_path": "covers/2612.06486/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "针对代码世界模型 中摄像机回访时外观不一致的问题：结构在代码中持久存在，但外观仅存在于渲染器生成的几秒帧窗口内，导致重返旧地时外观发生漂移。 提出 MemCWM，利用代码世界模型中已有的几何信息（proxy 深度），将当前像素提升至 3D 并投影到过去生成的关键帧上，以恢复和保持之前的外观。 该记忆机制通过渲染器已有的参考通道注入，无需额外的 attention tokens 或可训练模块，并且在几分钟的视频流中保持可用。",
+    "research_unit": "Mohamed bin Zayed University of Artificial Intellig…",
+    "hook_text": "针对代码世界模型 中摄像机回访时外观不一致的问题：结构在代码中持久存在，但外观仅存在于渲染器生成的几秒帧窗口内，导致重返旧地时外观发生漂移。",
     "key_points": [
-      "待生成"
+      "针对代码世界模型 中摄像机回访时外观不一致的问题：结构在代码中持久存在，但外观仅存在于渲染器生成的几秒帧窗口内，导致重返旧地时外观发生漂移。",
+      "提出 MemCWM，利用代码世界模型中已有的几何信息（proxy 深度），将当前像素提升至 3D 并投影到过去生成的关键帧上，以恢复和保持之前的外观。",
+      "该记忆机制通过渲染器已有的参考通道注入，无需额外的 attention tokens 或可训练模块，并且在几分钟的视频流中保持可用。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#3f6ee8",
       "to": "#6fa7ff",
@@ -4618,14 +4750,16 @@
     "cover_path": "covers/2612.06431/",
     "paper_image_path": "",
     "paper_image_full_path": "",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出 Ψ_0.1，一种混合式人形机器人基础模型，结合了VLA模型和世界模型的优势，实现长达五分钟的自主全身长时程操作。 解决现有VLA模型在域外任务中盲目跟随训练轨迹、泛化性差，以及世界模型推理时间长阻碍实时执行的问题。 通过预测未来图像作为显式视觉目标引导策略执行，提升语言指令遵循能力、泛化性和任务组合能力。",
+    "research_unit": "USC Physical Superintelligence Lab",
+    "hook_text": "提出 Ψ_0.1，一种混合式人形机器人基础模型，结合了VLA模型和世界模型的优势，实现长达五分钟的自主全身长时程操作。",
     "key_points": [
-      "待生成"
+      "提出 Ψ_0.1，一种混合式人形机器人基础模型，结合了VLA模型和世界模型的优势，实现长达五分钟的自主全身长时程操作。",
+      "解决现有VLA模型在域外任务中盲目跟随训练轨迹、泛化性差，以及世界模型推理时间长阻碍实时执行的问题。",
+      "通过预测未来图像作为显式视觉目标引导策略执行，提升语言指令遵循能力、泛化性和任务组合能力。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#316b57",
       "to": "#8bb174",
@@ -4703,14 +4837,16 @@
     "cover_path": "covers/2612.06199/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06199.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06199.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决从人类手-物交互演示中学习机器人灵巧操作的挑战，当前基于物理的跟踪方法主要依赖强化学习，计算成本随数据量增长。 针对精确物理模拟器梯度在物体接触时消失或爆炸的问题，提出了 Toccata，一种通过世界模型梯度学习的通用灵巧手-物跟踪策略。 核心目标是利用平滑接触的物理模拟梯度替代高成本的模型无关强化学习，从而大幅提升训练效率并保持高跟踪成功率。",
+    "research_unit": "University of Maryland, USA",
+    "hook_text": "论文旨在解决从人类手-物交互演示中学习机器人灵巧操作的挑战，当前基于物理的跟踪方法主要依赖强化学习，计算成本随数据量增长。",
     "key_points": [
-      "待生成"
+      "论文旨在解决从人类手-物交互演示中学习机器人灵巧操作的挑战，当前基于物理的跟踪方法主要依赖强化学习，计算成本随数据量增长。",
+      "针对精确物理模拟器梯度在物体接触时消失或爆炸的问题，提出了 Toccata，一种通过世界模型梯度学习的通用灵巧手-物跟踪策略。",
+      "核心目标是利用平滑接触的物理模拟梯度替代高成本的模型无关强化学习，从而大幅提升训练效率并保持高跟踪成功率。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -4730,14 +4866,16 @@
     "cover_path": "covers/2612.06159/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06159.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06159.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "提出RoboMo，一个面向人形机器人的条件驱动全身运动生成与控制框架，支持文本和音乐输入 解决现有系统依赖预定义轨迹或遥操作的问题，实现从高层任务指令到稳定全身运动控制的自主生成 通过可微分世界模型引入物理执行反馈，弥合运动学合理性与其在真实机器人上可执行性之间的差距",
+    "research_unit": "同济大学前沿智能自主系统科学中心",
+    "hook_text": "提出RoboMo，一个面向人形机器人的条件驱动全身运动生成与控制框架，支持文本和音乐输入",
     "key_points": [
-      "待生成"
+      "提出RoboMo，一个面向人形机器人的条件驱动全身运动生成与控制框架，支持文本和音乐输入",
+      "解决现有系统依赖预定义轨迹或遥操作的问题，实现从高层任务指令到稳定全身运动控制的自主生成",
+      "通过可微分世界模型引入物理执行反馈，弥合运动学合理性与其在真实机器人上可执行性之间的差距"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#ef6c3f",
       "to": "#f6b13d",
@@ -4757,14 +4895,16 @@
     "cover_path": "covers/2612.06157/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06157.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06157.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "针对 MLLMs 在临床应用中仍可能释放禁忌疗法、遗漏强制临床职责的问题，提出将形式化医疗验证与 MLLMs 相结合作为交互式安全世界模型 专注于肿瘤学领域，引入 MedLean，一个基于 Lean 4 的两阶段医疗安全验证框架 通过离线编译和在线验证闭环，确保医疗护理计划的安全性和完整性，并为可验证反馈的强化学习（RLVF）提供确定性奖励",
+    "research_unit": "清华大学",
+    "hook_text": "针对 MLLMs 在临床应用中仍可能释放禁忌疗法、遗漏强制临床职责的问题，提出将形式化医疗验证与 MLLMs 相结合作为交互式安全世界模型",
     "key_points": [
-      "待生成"
+      "针对 MLLMs 在临床应用中仍可能释放禁忌疗法、遗漏强制临床职责的问题，提出将形式化医疗验证与 MLLMs 相结合作为交互式安全世界模型",
+      "专注于肿瘤学领域，引入 MedLean，一个基于 Lean 4 的两阶段医疗安全验证框架",
+      "通过离线编译和在线验证闭环，确保医疗护理计划的安全性和完整性，并为可验证反馈的强化学习（RLVF）提供确定性奖励"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -4811,14 +4951,16 @@
     "cover_path": "covers/2612.06101/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06101.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06101.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文研究了预训练潜在动作模型在跨环境时其动作表示的一致性问题，即这些潜在动作是否可以作为可复用的动作原语。 提出三个嵌套问题来系统评估：动作信息在潜在表示中如何被编码、是否能在已知环境中被解码为动作、以及相同的解码器能否迁移到未见过的环境中。 研究发现动作信息在已知环境中可以被解码，但在未见过的环境中无法有效迁移，尤其是非线性探针的迁移能力极差。",
+    "research_unit": "University of Amsterdam",
+    "hook_text": "论文研究了预训练潜在动作模型在跨环境时其动作表示的一致性问题，即这些潜在动作是否可以作为可复用的动作原语。",
     "key_points": [
-      "待生成"
+      "论文研究了预训练潜在动作模型在跨环境时其动作表示的一致性问题，即这些潜在动作是否可以作为可复用的动作原语。",
+      "提出三个嵌套问题来系统评估：动作信息在潜在表示中如何被编码、是否能在已知环境中被解码为动作、以及相同的解码器能否迁移到未见过的环境中。",
+      "研究发现动作信息在已知环境中可以被解码，但在未见过的环境中无法有效迁移，尤其是非线性探针的迁移能力极差。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 4,
+    "section_count": 6,
     "cover_theme": {
       "from": "#316b57",
       "to": "#8bb174",
@@ -4838,14 +4980,16 @@
     "cover_path": "covers/2612.06076/",
     "paper_image_path": "assets/paper-images/thumbs/2612.06076.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.06076.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "生成式机器人策略和规划器通常拟合于演示数据，采样路径局限于演示者使用过的路线、速度和抓取方式，无法探索到更优的有效路径 论文提出 Splicing（拼接） 方法，一种无需训练的算子，将多条采样路径在交汇处切割并重新拼接为模型从未采样过的新路径 该方法可统一应用于视觉-语言-动作模型（VLA）、世界模型规划器和扩散规划器等多种框架",
+    "research_unit": "特拉维夫大学 Blavatnik 计算机科学与人工智能学院",
+    "hook_text": "生成式机器人策略和规划器通常拟合于演示数据，采样路径局限于演示者使用过的路线、速度和抓取方式，无法探索到更优的有效路径",
     "key_points": [
-      "待生成"
+      "生成式机器人策略和规划器通常拟合于演示数据，采样路径局限于演示者使用过的路线、速度和抓取方式，无法探索到更优的有效路径",
+      "论文提出 Splicing（拼接） 方法，一种无需训练的算子，将多条采样路径在交汇处切割并重新拼接为模型从未采样过的新路径",
+      "该方法可统一应用于视觉-语言-动作模型（VLA）、世界模型规划器和扩散规划器等多种框架"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -4865,14 +5009,16 @@
     "cover_path": "covers/2612.05986/",
     "paper_image_path": "assets/paper-images/thumbs/2612.05986.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.05986.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文提出了 ABot-World-0.5，旨在构建具有可靠物理智能的交互式世界模型，确保每个动作的物理结果都能连贯地影响后续事件（即因果关系链 Chain of Causation, CoC）。 通过同时扩展物理交互数据规模和模型容量，研究如何将重力、碰撞、表面交互等近于失败的动态表现转化为一致的物理行为。 解决现有交互式世界模型在长期记忆、多智能体交互以及物理因果一致性上的不可靠问题。",
+    "research_unit": "ABot-World Team（研究团队包括 AMAP 等机构的研究人员）",
+    "hook_text": "论文提出了 ABot-World-0.5，旨在构建具有可靠物理智能的交互式世界模型，确保每个动作的物理结果都能连贯地影响后续事件（即因果关系链 Chain of Causation, CoC）。",
     "key_points": [
-      "待生成"
+      "论文提出了 ABot-World-0.5，旨在构建具有可靠物理智能的交互式世界模型，确保每个动作的物理结果都能连贯地影响后续事件（即因果关系链 Chain of Causation, CoC）。",
+      "通过同时扩展物理交互数据规模和模型容量，研究如何将重力、碰撞、表面交互等近于失败的动态表现转化为一致的物理行为。",
+      "解决现有交互式世界模型在长期记忆、多智能体交互以及物理因果一致性上的不可靠问题。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 6,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",
@@ -4892,14 +5038,16 @@
     "cover_path": "covers/2612.05956/",
     "paper_image_path": "assets/paper-images/thumbs/2612.05956.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.05956.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文旨在解决机器人视觉策略在相机视角发生变化（Novel Views）时容易失败的问题。 核心观点是：相机移动只改变图像，不改变动作对场景产生的物理结果。 提出 ViCoL 方法，通过动作产生的结果来监督和评估策略自身的动作，而非仅仅模仿特定视角下的演示动作。",
+    "research_unit": "Mohamed bin Zayed University of Artificial Intellig…",
+    "hook_text": "论文旨在解决机器人视觉策略在相机视角发生变化（Novel Views）时容易失败的问题。",
     "key_points": [
-      "待生成"
+      "论文旨在解决机器人视觉策略在相机视角发生变化（Novel Views）时容易失败的问题。",
+      "核心观点是：相机移动只改变图像，不改变动作对场景产生的物理结果。",
+      "提出 ViCoL 方法，通过动作产生的结果来监督和评估策略自身的动作，而非仅仅模仿特定视角下的演示动作。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#6f4cc9",
       "to": "#c57be8",
@@ -4919,14 +5067,16 @@
     "cover_path": "covers/2612.05803/",
     "paper_image_path": "assets/paper-images/thumbs/2612.05803.webp",
     "paper_image_full_path": "https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.05803.webp",
-    "preview_text": "待生成",
-    "research_unit": "",
-    "hook_text": "待生成",
+    "preview_text": "论文研究了预训练世界模型如何作为少样本机器人学习的基础，通过冻结模型权重并仅训练轻量级行为克隆头来实现快速适应。 探讨了从世界模型中提取有用表征的最佳方式，重点分析了提取位置（网络层）、去噪阶段（早期或晚期）以及机器人状态条件化对控制性能的影响。 解决了在仅有少量示教（5/10/25个）的情况下，如何有效利用大规模预训练世界模型表征进行高效机器人控制的问题。",
+    "research_unit": "香港大学",
+    "hook_text": "论文研究了预训练世界模型如何作为少样本机器人学习的基础，通过冻结模型权重并仅训练轻量级行为克隆头来实现快速适应。",
     "key_points": [
-      "待生成"
+      "论文研究了预训练世界模型如何作为少样本机器人学习的基础，通过冻结模型权重并仅训练轻量级行为克隆头来实现快速适应。",
+      "探讨了从世界模型中提取有用表征的最佳方式，重点分析了提取位置（网络层）、去噪阶段（早期或晚期）以及机器人状态条件化对控制性能的影响。",
+      "解决了在仅有少量示教（5/10/25个）的情况下，如何有效利用大规模预训练世界模型表征进行高效机器人控制的问题。"
     ],
-    "reading_minutes": 1,
-    "section_count": 1,
+    "reading_minutes": 5,
+    "section_count": 6,
     "cover_theme": {
       "from": "#d84f61",
       "to": "#f29c6b",

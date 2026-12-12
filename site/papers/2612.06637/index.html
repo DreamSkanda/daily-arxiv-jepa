@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Efficient Latent Planning with Pretrained Encoders - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="引入 Frozen Eyes 框架，将冻结的预训练视觉特征压缩为单个 192 维紧凑状态，以支持快速的潜空间规划。 旨在解决基于冻结视觉编码器的世界模型在动作搜索时传播密集 patch 特征所带来的巨大计算瓶颈问题。 证明有效的视觉规划不一定需要传播密集的空间 patches，能够在保持高成功率的同时大幅降低延迟和训练成本。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Efficient Latent Planning with Pretrained Encoders</h1>
             <div class="detail-meta">2026-12-03 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.06637" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.06637" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.06637</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">引入 Frozen Eyes 框架，将冻结的预训练视觉特征压缩为单个 192 维紧凑状态，以支持快速的潜空间规划。 旨在解决基于冻结视觉编码器的世界模型在动作搜索时传播密集 patch 特征所带来的巨大计算瓶颈问题。 证明有效的视觉规划不一定需要传播密集的空间 patches，能够在保持高成功率的同时大幅降低延迟和训练成本。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">University of California, Berkeley</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">引入 Frozen Eyes 框架，将冻结的预训练视觉特征压缩为单个 192 维紧凑状态，以支持快速的潜空间规划。</p>
+  <ul class="reading-intro-points"><li>引入 Frozen Eyes 框架，将冻结的预训练视觉特征压缩为单个 192 维紧凑状态，以支持快速的潜空间规划。</li><li>旨在解决基于冻结视觉编码器的世界模型在动作搜索时传播密集 patch 特征所带来的巨大计算瓶颈问题。</li><li>证明有效的视觉规划不一定需要传播密集的空间 patches，能够在保持高成功率的同时大幅降低延迟和训练成本。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>University of California, Berkeley</strong></li><li><strong>NVIDIA</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>引入 <strong>Frozen Eyes</strong> 框架，将冻结的预训练视觉特征压缩为单个 192 维紧凑状态，以支持快速的潜空间规划。</li><li>旨在解决基于冻结视觉编码器的世界模型在动作搜索时传播密集 patch 特征所带来的巨大计算瓶颈问题。</li><li>证明有效的视觉规划不一定需要传播密集的空间 patches，能够在保持高成功率的同时大幅降低延迟和训练成本。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>证明冻结的预训练编码器可以通过单一的 192 维状态支持有效规划，实现亚秒级动作搜索，无需密集的 patch 特征。</li><li>分离并分析了空间读出、线性与非线性适配器以及 rollout 监督的作用，展示了它们如何平衡动力学预测精度与目标距离对齐。</li><li>全面基准测试了规划成功率、延迟、下游训练成本和颜色鲁棒性，明确了紧凑型冻结状态规划的实用优势和当前局限性。</li><li>提出了一种基于验证误差的简单适配器选择启发式规则，无需环境交互即可自动选择最优适配器架构。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>使用冻结的预训练视觉编码器和固定读出（如全局池化或 2x2 空间网格）提取并标准化图像特征。</li><li>通过可学习的适配器（线性仿射或带有残差 MLP 的非线性分支）将冻结特征映射为 192 维紧凑状态。</li><li>采用基于 LeWM 的动作条件因果 Transformer 预测器，结合单步预测、自回归 rollout 监督和 <strong>SIGReg</strong> 反崩塌正则化进行联合训练。</li><li>测试时仅对当前帧和目标图像编码一次，随后完全在紧凑潜空间中使用交叉熵方法（CEM）迭代搜索最优动作序列。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用数据集：<strong>Push-T</strong>, <strong>Two-Room</strong>, <strong>Cube</strong> (来自 <strong>OGBench</strong>), <strong>Reacher</strong> (来自 <strong>DeepMind Control</strong>)</li><li>评估了 7 种视觉编码器，主要包括 <strong>DINOv2 ViT-S</strong>, <strong>DINOv2 ViT-L</strong>, <strong>V-JEPA 2</strong>, <strong>SigLIP 2</strong> 等。</li><li>训练资源：在单张 <strong>NVIDIA RTX A6000</strong> GPU 上进行（FP32 精度）。</li><li>下游训练时间：典型配置仅需约 1.8 小时（包含离线特征提取和适配器-预测器联合训练）。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：四个标准控制与操作任务，对比基线包括 <strong>LeWM</strong>, <strong>PLDM</strong>, <strong>DINO-WM</strong>, <strong>JEPA-WM</strong> 等。</li><li>主要评估指标：规划成功率（%）、规划延迟（秒/次）、下游训练总时间（小时）。</li><li>在 <strong>Push-T</strong> 上，使用 <strong>DINOv2 ViT-S</strong> 达到 <strong>90.0%</strong> 成功率，比 DINO-WM 高 16.5 个百分点；规划延迟仅 <strong>0.63s</strong>，比 DINO-WM 快约 <strong>200倍</strong>；下游训练仅需 <strong>1.8小时</strong>（对比 DINO-WM 的 30+ 小时）。</li><li>在 <strong>Two-Room</strong> 远距离目标导航任务中，基于 <strong>V-JEPA 2</strong> 的紧凑状态达到 <strong>67.7%</strong> 成功率，比 LeWM 高出近 50 个百分点。</li><li>在 <strong>Cube</strong> 任务中，通过引入立方体感知的诊断成本函数，显著提升了规划成功率，缩小了与基线的差距。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

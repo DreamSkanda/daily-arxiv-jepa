@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>MemCWM: Memory for Revisits in Code World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="针对代码世界模型 中摄像机回访时外观不一致的问题：结构在代码中持久存在，但外观仅存在于渲染器生成的几秒帧窗口内，导致重返旧地时外观发生漂移。 提出 MemCWM，利用代码世界模型中已有的几何信息（proxy 深度），将当前像素提升至 3D 并投影到过去生成的关键帧上，以恢复和保持之前的外观。 该记忆机制通过渲染器已有的参考通道注入，无需额外的 attention tokens 或可训练模块，并且在几分钟的视频流中保持可用。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">MemCWM: Memory for Revisits in Code World Models</h1>
             <div class="detail-meta">2026-12-03 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.06486" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.06486" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.06486</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">针对代码世界模型 中摄像机回访时外观不一致的问题：结构在代码中持久存在，但外观仅存在于渲染器生成的几秒帧窗口内，导致重返旧地时外观发生漂移。 提出 MemCWM，利用代码世界模型中已有的几何信息（proxy 深度），将当前像素提升至 3D 并投影到过去生成的关键帧上，以恢复和保持之前的外观。 该记忆机制通过渲染器已有的参考通道注入，无需额外的 attention tokens 或可训练模块，并且在几分钟的视频流中保持可用。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Mohamed bin Zayed University of Artificial Intellig…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">针对代码世界模型 中摄像机回访时外观不一致的问题：结构在代码中持久存在，但外观仅存在于渲染器生成的几秒帧窗口内，导致重返旧地时外观发生漂移。</p>
+  <ul class="reading-intro-points"><li>针对代码世界模型 中摄像机回访时外观不一致的问题：结构在代码中持久存在，但外观仅存在于渲染器生成的几秒帧窗口内，导致重返旧地时外观发生漂移。</li><li>提出 MemCWM，利用代码世界模型中已有的几何信息（proxy 深度），将当前像素提升至 3D 并投影到过去生成的关键帧上，以恢复和保持之前的外观。</li><li>该记忆机制通过渲染器已有的参考通道注入，无需额外的 attention tokens 或可训练模块，并且在几分钟的视频流中保持可用。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Mohamed bin Zayed University of Artificial Intelligence</strong> (MBZUAI)</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>针对<strong>代码世界模型</strong> 中摄像机回访时外观不一致的问题：结构在代码中持久存在，但外观仅存在于渲染器生成的几秒帧窗口内，导致重返旧地时外观发生漂移。</li><li>提出 <strong>MemCWM</strong>，利用代码世界模型中已有的几何信息（proxy 深度），将当前像素提升至 3D 并投影到过去生成的关键帧上，以恢复和保持之前的外观。</li><li>该记忆机制通过渲染器已有的参考通道注入，无需额外的 attention tokens 或可训练模块，并且在几分钟的视频流中保持可用。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出<strong>基于代理锚定的外观记忆</strong>（Proxy-anchored appearance memory），无需估计场景几何或优化单独的 3D 表示，即可在几分钟的时间跨度内恢复之前生成的外观。</li><li>构建了<strong>因果四步渲染器</strong>（Causal four-step renderer），在自身记忆条件下的 rollout 上进行训练，将记忆合成到其已读取的参考通道中，无需添加额外的 attention tokens 或可训练模块。</li><li>提出了<strong>带有真实回访评估的基准</strong>（<strong>CARLA-Revisit</strong>），对两次访问的 ground truth 和模型自身首次访问进行评分，包含每个表面实际离开视野的时间。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>Proxy-anchored appearance memory</strong>：利用当前帧的 proxy 深度将每个像素提升至 3D，投影至存储的关键帧中，并保留关键帧中同一表面的颜色。</li><li><strong>Retrieval</strong>：通过对体素地图进行投票来检索需要读取的内容，使两分钟视频段的读取时间保持在约一秒。</li><li><strong>Revisit gate</strong>：仅在离开近期视野或当前从远处观察的表面上显示记忆，将首次访问留给渲染器本身处理。</li><li><strong>Memory in the reference</strong>：将检索到的颜色合成到 proxy 上，并传递给渲染器现有的参考通道。</li><li>基于 <strong>LTX-2.3</strong> 构建因果四步渲染器。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>评估数据集：<strong>CARLA-Revisit</strong>（带有两次访问 ground truth 的全新数据集）</li><li>训练数据：配对的 <strong>CARLA</strong> 渲染数据</li><li>基础模型：<strong>LTX-2.3</strong></li><li>模型规模：<strong>MemCWM</strong> 为 <strong>22B</strong> 参数，对比基线 <strong>Streaming CWM</strong> 为 <strong>33B</strong> 参数，<strong>Memorizon</strong> 为 <strong>5B</strong> 参数</li><li>计算资源：HTML 原文未明确提及具体使用的 GPU/TPU 资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：基于 <strong>CARLA-Revisit</strong> 的留存片段，包含往返行走和绕街区行走。</li><li>主要指标：LPIPS（将回访与模型自身首次访问及 ground truth 对比）、时间跨度、额外计算成本。</li><li>关键结果：在留存测试片段上，<strong>MemCWM</strong> 将渲染器对自身首次访问的 LPIPS 从 <strong>.542</strong> 降低到 <strong>.474</strong>（Streaming CWM 为 .579），额外计算成本仅为 <strong>8%</strong>。</li><li>在绕街区行走中，能恢复渲染器两分钟前绘制的近景视图，且效果优于将渲染器历史窗口加倍的方法。</li><li>即使使用粗糙几何，记忆效果依然显著，且在 <strong>Unreal Engine</strong> 场景中获得了同等收益。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

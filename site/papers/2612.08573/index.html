@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>PhySpark: Physics-Aligned Post-Training for Video World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="现代视频世界模型虽然能生成视觉上逼真的视频，但在准确预测物体运动和物理交互方面仍存在困难。 论文提出 PhySpark，一种新颖的后训练框架，利用简单、理想化的刚体仿真（类似于物理学家的思想实验）来提升视频世界模型的物理理解能力。 该框架通过共享的扩散变换器联合预测视频和 3D 运动，利用对 3D 输出的物理约束来改善生成视频的物理准确性，并且推理时不需要显式物理参数或专用 3D 分支。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">PhySpark: Physics-Aligned Post-Training for Video World Models</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08573" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08573" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08573</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">现代视频世界模型虽然能生成视觉上逼真的视频，但在准确预测物体运动和物理交互方面仍存在困难。 论文提出 PhySpark，一种新颖的后训练框架，利用简单、理想化的刚体仿真（类似于物理学家的思想实验）来提升视频世界模型的物理理解能力。 该框架通过共享的扩散变换器联合预测视频和 3D 运动，利用对 3D 输出的物理约束来改善生成视频的物理准确性，并且推理时不需要显式物理参数或专用 3D 分支。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Johns Hopkins University</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">现代视频世界模型虽然能生成视觉上逼真的视频，但在准确预测物体运动和物理交互方面仍存在困难。</p>
+  <ul class="reading-intro-points"><li>现代视频世界模型虽然能生成视觉上逼真的视频，但在准确预测物体运动和物理交互方面仍存在困难。</li><li>论文提出 PhySpark，一种新颖的后训练框架，利用简单、理想化的刚体仿真（类似于物理学家的思想实验）来提升视频世界模型的物理理解能力。</li><li>该框架通过共享的扩散变换器联合预测视频和 3D 运动，利用对 3D 输出的物理约束来改善生成视频的物理准确性，并且推理时不需要显式物理参数或专用 3D 分支。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Johns Hopkins University</strong></li><li><strong>NVIDIA</strong></li><li><strong>The University of Texas at Austin</strong></li><li><strong>Harvard University</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>现代视频世界模型虽然能生成视觉上逼真的视频，但在准确预测物体运动和物理交互方面仍存在困难。</li><li>论文提出 <strong>PhySpark</strong>，一种新颖的后训练框架，利用简单、理想化的刚体仿真（类似于物理学家的思想实验）来提升视频世界模型的物理理解能力。</li><li>该框架通过共享的扩散变换器联合预测视频和 3D 运动，利用对 3D 输出的物理约束来改善生成视频的物理准确性，并且推理时不需要显式物理参数或专用 3D 分支。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>PhySpark</strong> 后训练框架，通过共享主干网络联合预测视频和 3D 运动，将基于模拟器的物理监督转移到视频世界模型中，且在推理时视频生成无需物理参数或 3D 输入。</li><li>引入了一个包含多种物理场景的模拟数据集，提供配对的视频和 3D 物理状态。</li><li>证明 PhySpark 学习到的物理动力学能够泛化到超出训练参数范围的场景，在 <strong>Physics-IQ Solid Mechanics</strong> 基准上提升了三个视频主干模型的物理准确性，并在 <strong>RoboTwin 2.0</strong> 上实现了更高的端到端任务成功率。</li><li>提出 <strong>parameter-conditioned PhySpark</strong>，利用可用的物理参数指导视频预测，进一步提高生成视频的物理准确性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>使用共享的扩散变换器 联合去噪视频潜变量和 3D 几何视频潜变量，两个分支共享 DiT 权重。</li><li>提出方向性注意力机制：3D 查询可以访问视频特征，但视频查询只关注视频特征，从而在推理时可以丢弃 3D 分支，保持原始视频架构。</li><li>使用 4D VAE 编码 3D 几何视频，并提出物理单位归一化 以保持不同尺度物理量之间的物理关系。</li><li>引入运动学损失 和动力学损失，通过解码的 3D 状态直接监督轨迹、刚体形状、机械能和动量守恒。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>PhySpark Dataset</strong>（包含 11.29 小时的模拟物理事件视频，多视角采集，配对 3D 物理状态）、<strong>Physics-IQ Solid Mechanics</strong>、<strong>RoboTwin 2.0</strong>。</li><li>模型规模和参数量：基于多种视频主干模型，包括 <strong>Cosmos 3 Nano (16B)</strong> 和 <strong>Cosmos 3 Super (64B)</strong> 等。</li><li>训练资源：未明确提及具体使用的 GPU/TPU 数量，但工作在 NVIDIA 实习期间完成。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境和基准：在留出的模拟情节、<strong>Physics-IQ Solid Mechanics</strong> 基准和 7 个 <strong>RoboTwin 2.0</strong> 任务上进行评估。</li><li>主要评估指标：3D 运动学指标（轨迹误差、方向、旋转误差、刚性）、3D 物理观测量（碰撞恢复系数、重力、摩擦减速等）、视频物理观测量以及机器人任务成功率。</li><li>关键实验结果：在三个视频主干上，PhySpark 在 <strong>Physics-IQ Solid Mechanics</strong> 上相比纯视频微调取得了高达 10.8% 的相对提升。PhySpark 调优的 <strong>Cosmos 3 Nano (16B)</strong> 匹配了 <strong>Cosmos 3 Super (64B)</strong> 的性能，结合参数条件和尺度选择，相对增益进一步提高到 27.1%。在 <strong>RoboTwin 2.0</strong> 上，策略平均成功率从 81.6% 提升至 89.9%。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

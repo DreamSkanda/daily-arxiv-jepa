@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="现有的世界-动作模型依赖大型动作专家和密集的世界-动作交互，导致计算冗余。 论文通过特征干预实验发现，仅保留约25%最敏感的世界特征即可维持接近完整访问的闭环性能。 提出 RAPID-WAM，利用轻量级接口在动作解码前从多个世界模型深度读取并压缩表征，大幅减少计算量并提升控制性能。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08628" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08628" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08628</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">现有的世界-动作模型依赖大型动作专家和密集的世界-动作交互，导致计算冗余。 论文通过特征干预实验发现，仅保留约25%最敏感的世界特征即可维持接近完整访问的闭环性能。 提出 RAPID-WAM，利用轻量级接口在动作解码前从多个世界模型深度读取并压缩表征，大幅减少计算量并提升控制性能。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">The Hong Kong University of Science and Technology</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">现有的世界-动作模型依赖大型动作专家和密集的世界-动作交互，导致计算冗余。</p>
+  <ul class="reading-intro-points"><li>现有的世界-动作模型依赖大型动作专家和密集的世界-动作交互，导致计算冗余。</li><li>论文通过特征干预实验发现，仅保留约25%最敏感的世界特征即可维持接近完整访问的闭环性能。</li><li>提出 RAPID-WAM，利用轻量级接口在动作解码前从多个世界模型深度读取并压缩表征，大幅减少计算量并提升控制性能。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>The Hong Kong University of Science and Technology</strong></li><li><strong>Harbin Institute of Technology</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>现有的世界-动作模型依赖大型动作专家和密集的世界-动作交互，导致计算冗余。</li><li>论文通过特征干预实验发现，仅保留约25%最敏感的世界特征即可维持接近完整访问的闭环性能。</li><li>提出 <strong>RAPID-WAM</strong>，利用轻量级接口在动作解码前从多个世界模型深度读取并压缩表征，大幅减少计算量并提升控制性能。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>通过跨三种代表性WAM公式的受控干预实验，揭示了动作预测对世界表征的高度不均匀依赖性。</li><li>提出 <strong>RAPID-WAM</strong>，设计轻量级世界-动作接口，使用任务条件查询将多深度世界表征压缩为紧凑的控制条件。</li><li>在三种WAM公式（action-only, IDM, joint）下均取得一致的控制增益，并在真实世界任务中得到验证。</li><li>大幅减少动作侧计算，在统一性能分析下实现了 <strong>11,760倍</strong> 的表征缩减和 <strong>4.53倍</strong> 的端到端推理加速。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>在世界骨干网络和动作解码器之间放置一个轻量级的学习接口，使用任务条件查询通过交叉注意力读取多个世界模型深度的表征。</li><li>将空间表征压缩为深度特定条件和全局条件，动作解码器仅通过这些紧凑条件接收世界信息。</li><li>动作解码器采用基于 <strong>HDP3</strong> 的 <strong>ActionDiM</strong> 架构，利用流匹配进行动作块生成，避免了密集的空间注意力计算。</li><li>联合优化世界骨干网络、接口和动作解码器，使世界表征及其读取过程自适应于控制任务。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集包括：<strong>LIBERO</strong>, <strong>LIBERO-Plus</strong>, <strong>RoboCasa-24 Human-50</strong>, <strong>RoboTwin 2.0</strong> 以及真实世界双臂机器人操作数据集。</li><li>基础世界模型为预训练的 <strong>Wan2.2-TI2V-5B</strong> 模型。</li><li>模型训练21,700步，有效批处理大小为128。</li><li>真实世界实验使用配备两个 <strong>AgileX Piper</strong> 机械臂的双臂机器人平台，每个任务收集150个专家演示。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准涵盖仿真和真实世界的多个机器人操作基准，主要评估指标为成功率（%）。</li><li>在 <strong>LIBERO</strong> 上达到 <strong>98.8%</strong> 平均成功率，优于Fast-WAM的97.6%。</li><li>在零样本泛化基准 <strong>LIBERO-Plus</strong> 上，成功率从49.7%提升至 <strong>70.7%</strong>。</li><li>在 <strong>RoboCasa-24</strong> 上，action-only设置下总体成功率达到 <strong>55.75%</strong>，相较基线提升13.5个百分点。</li><li>在真实世界双臂任务中，平均成功率达到 <strong>47.50%</strong>，较基线提升8.75个百分点。</li><li>在默认设置下，动作解码器的条件表征尺寸缩减 <strong>11,760倍</strong>，端到端策略推理速度提升 <strong>4.53倍</strong>。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

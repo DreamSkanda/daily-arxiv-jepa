@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文旨在解决冻结的世界模型在部署后遭遇物理故障（如电机响应变强）导致预测偏差和规划失败的问题 提出了一种无需在机器人上进行在线微调的适配方法，通过在部署前利用粗糙模拟器预构建“假设包” 部署时仅需推断少数几个“拨盘”值来缩放这些包并加到冻结权重上，从而将数百万参数的适配简化为少数变量的推断" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08607" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08607" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08607</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文旨在解决冻结的世界模型在部署后遭遇物理故障（如电机响应变强）导致预测偏差和规划失败的问题 提出了一种无需在机器人上进行在线微调的适配方法，通过在部署前利用粗糙模拟器预构建“假设包” 部署时仅需推断少数几个“拨盘”值来缩放这些包并加到冻结权重上，从而将数百万参数的适配简化为少数变量的推断</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">The University of Melbourne, Australia</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文旨在解决冻结的世界模型在部署后遭遇物理故障（如电机响应变强）导致预测偏差和规划失败的问题</p>
+  <ul class="reading-intro-points"><li>论文旨在解决冻结的世界模型在部署后遭遇物理故障（如电机响应变强）导致预测偏差和规划失败的问题</li><li>提出了一种无需在机器人上进行在线微调的适配方法，通过在部署前利用粗糙模拟器预构建“假设包”</li><li>部署时仅需推断少数几个“拨盘”值来缩放这些包并加到冻结权重上，从而将数百万参数的适配简化为少数变量的推断</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>The University of Melbourne</strong>, Australia</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文旨在解决冻结的世界模型在部署后遭遇物理故障（如电机响应变强）导致预测偏差和规划失败的问题</li><li>提出了一种无需在机器人上进行在线微调的适配方法，通过在部署前利用粗糙模拟器预构建“假设包”</li><li>部署时仅需推断少数几个“拨盘”值来缩放这些包并加到冻结权重上，从而将数百万参数的适配简化为少数变量的推断</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>What-If Weights</strong> 方法，通过对已冻结的世界模型进行事后适配，无需微调，仅通过推断 2-5 个拨盘即可应对物理故障</li><li>在两个公开基准测试中验证了方法的有效性，显著优于在线微调和其他基线方法</li><li>方法具备动态跟踪故障变化的能力，且能以 100% 的准确率报告未在预置库中的未知故障</li><li>提供了关于所需拨盘数量的理论分析与实际测量依据，证明少数方向即可涵盖规划评分坐标中的大部分能量</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>部署前准备</strong>：针对预期故障在粗糙模拟器中回放记录的剧集，微调冻结模型的副本，将微调后权重与原权重的差值保存为“what-if package”</li><li><strong>部署时适配</strong>：模型权重调整为冻结权重加上各个包乘以对应的拨盘值</li><li><strong>拨盘拟合</strong>：每次交互后，通过最大后验估计从预测与观测结果的差异中重新估计拨盘值，仅在与规划相关的少数读出坐标中进行</li><li>包含“变化测试”机制以应对故障改变，以及“出库标记”机制以检测并报告未知的故障类型</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>Counterfactual World Models</strong> 基准，包含 HandReach、FetchReach、Ball-in-Cup 环境；以及第二个公开基准 <strong>Maze</strong></li><li>模型规模：基础模型具有 <strong>14,198,528</strong> 个权重，特征维度 <strong>d=768</strong></li><li>训练资源：未明确提及具体硬件，但指出构建每个包的微调过程仅需几分钟</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：在 HandReach、Ball-in-Cup、FetchReach 和 Maze 等环境中测试，涵盖比例故障、常数故障和组合故障</li><li>主要评估指标：规划成功率（%），通过均方根缩放距离是否低于阈值判断</li><li>关键结果：在第一个基准的五种设置下，使用 3 个拨盘将成功率从基线的 0.0-2.8% 提升至 <strong>57.7-78.7%</strong>，优于在线微调</li><li>在第二个基准上，使用 2 个拨盘在所有五种故障上比已发表的在线适配方法高出最多 <strong>22.4</strong> 个百分点</li><li>故障变化时，成功率达 <strong>70.3%</strong>（在线微调仅 6.0%）；未知故障的标记率达 <strong>100%</strong></li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

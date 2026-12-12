@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Upshot: Measuring and Repairing Action Consequences in Game World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文发现游戏世界模型中存在后果差距问题：模型能正确绘制动作画面（如出拳），但对其他角色的影响（如血量减少）与游戏真实结果相差最多达5倍 现有评估方法（包括前沿VLM评判器和帧级指标）无法检测这一差距，因为它们只判断后果&quot;是否发生&quot;而不测量其&quot;大小&quot; 论文提出了一种以游戏本身为标尺的测量方法和一种名为Upshot的后训练修复方法" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Upshot: Measuring and Repairing Action Consequences in Game World Models</h1>
             <div class="detail-meta">2026-12-06 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09260" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09260" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09260</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文发现游戏世界模型中存在后果差距问题：模型能正确绘制动作画面（如出拳），但对其他角色的影响（如血量减少）与游戏真实结果相差最多达5倍 现有评估方法（包括前沿VLM评判器和帧级指标）无法检测这一差距，因为它们只判断后果&quot;是否发生&quot;而不测量其&quot;大小&quot; 论文提出了一种以游戏本身为标尺的测量方法和一种名为Upshot的后训练修复方法</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">香港中文大学物理系（Xi He）</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文发现游戏世界模型中存在后果差距问题：模型能正确绘制动作画面（如出拳），但对其他角色的影响（如血量减少）与游戏真实结果相差最多达5倍</p>
+  <ul class="reading-intro-points"><li>论文发现游戏世界模型中存在后果差距问题：模型能正确绘制动作画面（如出拳），但对其他角色的影响（如血量减少）与游戏真实结果相差最多达5倍</li><li>现有评估方法（包括前沿VLM评判器和帧级指标）无法检测这一差距，因为它们只判断后果&quot;是否发生&quot;而不测量其&quot;大小&quot;</li><li>论文提出了一种以游戏本身为标尺的测量方法和一种名为Upshot的后训练修复方法</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>香港中文大学物理系</strong>（Xi He）</li><li><strong>德克萨斯大学达拉斯分校计算机科学系</strong>（Feiyu Du, Yapeng Tian）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文发现游戏世界模型中存在<strong>后果差距</strong>问题：模型能正确绘制动作画面（如出拳），但对其他角色的影响（如血量减少）与游戏真实结果相差最多达5倍</li><li>现有评估方法（包括前沿VLM评判器和帧级指标）无法检测这一差距，因为它们只判断后果"是否发生"而不测量其"大小"</li><li>论文提出了一种以游戏本身为标尺的测量方法和一种名为<strong>Upshot</strong>的后训练修复方法</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>发现并量化了<strong>后果差距</strong>：在所有测试游戏中，已发布的世界模型将动作后果错误渲染高达5倍（如SF2中模型仅造成游戏伤害的1/5）</li><li>提出以<strong>游戏为标尺</strong>的测量方法：通过反事实视频（strike vs. control）和经过游戏内存验证的读出器，将后果变化以游戏自身记录为单位进行量化</li><li>提出<strong>Upshot</strong>后训练方法：直接从游戏状态监督后果，不增加采样成本，适用于潜在视频扩散模型和自回归像素空间扩散模型两种模型家族</li><li>揭示了现有评估器的两类失败：感知错误（Qwen3.6-27B误读游戏视频）和问题缺陷（Claude Fable 5.1虽感知正确但无法量化后果大小）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>测量方法</strong>：从同一条件图像和共享噪声出发，生成strike和control两组视频；用经过游戏RAM验证的读出器提取对手状态（血量/球位置）；将strike减control的变化以游戏自身后果为单位表达（响应值R）</li><li><strong>Upshot后训练</strong>：strike rollout训练至游戏记录的后果值，control rollout训练至零后果，锚定损失（anchor loss）保持后果区域外的图像接近已发布模型</li><li>SF2中使用<strong>可微血量读出器</strong>的奖励梯度通过最后一个去噪步骤回传；Pong和SF3中在已发布模型的rollout中<strong>重绘后果</strong>并用去噪损失微调</li><li>训练参数为<strong>rank-64 LoRA适配器</strong>（Street Fighter模型）或全部去噪器参数（Pong模型）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>游戏环境：<strong>Street Fighter II</strong>（Sega Genesis卡带，stable-retro模拟器）、<strong>Street Fighter III</strong>（MAME模拟器）、<strong>Pong</strong></li><li>世界模型：<strong>ReactiveGWM v1</strong>（SF2和SF3，基于<strong>Wan2.2-TI2V-5B</strong>微调的潜在视频扩散模型）、<strong>DIAMOND</strong>（Pong，自回归像素空间扩散模型）</li><li>VLM评估器：<strong>Qwen3.6-27B</strong>、<strong>Claude Fable 5.1</strong></li><li>每流噪声采样数：SF2为40个、Pong为20对/起始状态、SF3为4个</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：以模拟器（游戏自身）的响应值为参考，比较各方法的响应值R及相对偏差\|R - R_game\|/R_game</li><li>主要指标：响应值R、hold视频掉血率、纹理能量G、Pong球位移差距、事件复现数</li><li><strong>SF2</strong>：Upshot将响应从0.19提升至<strong>0.75</strong>（游戏参考0.89），hold视频零掉血；SFT仅达0.57</li><li><strong>Pong</strong>：Upshot将响应从1.48修正至<strong>1.00</strong>（游戏参考1.00），球位移差距从2.53像素降至0.011像素</li><li><strong>SF3</strong>：Upshot将响应从0.48提升至<strong>1.11</strong>（游戏参考1.00），hold视频零掉血</li><li>三游戏平均偏差：<strong>Upshot 9%</strong>，SFT 18%，Action CFG 27%（s=2），已发布模型60%</li><li>Upshot在所有三游戏中ΔNFE=0（无额外采样成本），且whiff视频（攻击落空）零误伤</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

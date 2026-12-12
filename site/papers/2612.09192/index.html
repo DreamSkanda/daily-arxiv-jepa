@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Out of Sight, Out of Place: Colour Survives Occlusion in Video-Language Models, Location Does Not - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="研究视频语言模型（VLMs）在物体被遮挡期间是否能记住其外观（颜色）和位置。 在渲染场景中，移动相机经过所有物体均被隐藏的视角，此时让两个物体交换颜色或位置。 通过将隐藏视频与可见对照视频对比，分离模型的位置偏好与实际内容信号，揭示VLMs在物体遮挡下的记忆局限性。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Out of Sight, Out of Place: Colour Survives Occlusion in Video-Language Models, Location Does Not</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09192" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09192" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09192</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">研究视频语言模型（VLMs）在物体被遮挡期间是否能记住其外观（颜色）和位置。 在渲染场景中，移动相机经过所有物体均被隐藏的视角，此时让两个物体交换颜色或位置。 通过将隐藏视频与可见对照视频对比，分离模型的位置偏好与实际内容信号，揭示VLMs在物体遮挡下的记忆局限性。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Politecnico di Milano</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">研究视频语言模型（VLMs）在物体被遮挡期间是否能记住其外观（颜色）和位置。</p>
+  <ul class="reading-intro-points"><li>研究视频语言模型（VLMs）在物体被遮挡期间是否能记住其外观（颜色）和位置。</li><li>在渲染场景中，移动相机经过所有物体均被隐藏的视角，此时让两个物体交换颜色或位置。</li><li>通过将隐藏视频与可见对照视频对比，分离模型的位置偏好与实际内容信号，揭示VLMs在物体遮挡下的记忆局限性。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Politecnico di Milano</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>研究视频语言模型（VLMs）在物体被遮挡期间是否能记住其外观（颜色）和位置。</li><li>在渲染场景中，移动相机经过所有物体均被隐藏的视角，此时让两个物体交换颜色或位置。</li><li>通过将隐藏视频与可见对照视频对比，分离模型的位置偏好与实际内容信号，揭示VLMs在物体遮挡下的记忆局限性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出一个具有逐帧可见性保证且无信息泄漏的遮挡场景基准测试及生成器，并为每个隐藏视频提供了匹配的可见对照。</li><li>设计了一种双视频选择评估协议，能够有效将VLMs的回答位置偏差与真实内容信号分离。</li><li>对两个VLM系列、不同规模的七个模型以及自监督视频模型和人类进行了全面评估，揭示了VLMs将物体绑定到颜色而非场景中稳定位置的特性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>Blender</strong> 渲染包含1-5个物体和遮挡块的3D场景，设计轨道和平移两种相机路径，在物体被完全遮挡的帧之间触发颜色或位置交换。</li><li>采用双视频选择协议，要求模型在两种顺序下判断哪个视频发生了改变，通过计算对数概率差将回答得分分解为位置偏差和内容信号。</li><li>对冻结的自监督视频模型 <strong>V-JEPA 2</strong>，采用违背预期读数，通过测量未来帧预测的“惊讶度”来检测变化。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用自建的渲染视频数据集，共 <strong>960</strong> 个视频，每个视频 64 帧，分辨率 <strong>512×512</strong>。</li><li>评估了 <strong>Qwen3-VL</strong> (2B, 8B, 30B-A3B, 32B)、<strong>InternVL3.5</strong> (2B, 8B, 38B) 以及 <strong>V-JEPA 2 ViT-L</strong> (0.3B)。</li><li>所有模型均在 <strong>vLLM</strong> 框架中运行推理，使用 bf16 权重和激活值，输出层保持 fp32 精度。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准为模型在双顺序下的回答正确率和得分信号指向率，并与人类表现进行对比。</li><li>关键结果表明，<strong>颜色信息在遮挡后能够存活</strong>：<strong>Qwen3-VL-32B</strong> 在隐藏颜色交换中达到 <strong>94.2%</strong> 的正确率，接近人类的 <strong>97.0%</strong>。</li><li><strong>位置信息在遮挡后无法被检测</strong>：所有VLM对隐藏位置交换的正确率接近随机猜测水平（<strong>25%</strong>），而人类准确率高达 <strong>98.0%</strong>。</li><li>尽管VLMs的得分中包含微弱的位置信号，但随模型规模增大并未缩小的位置偏差掩盖了这一信号，导致最终回答错误。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

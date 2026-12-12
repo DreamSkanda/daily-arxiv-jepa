@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>THING: Driving Frozen Vision-Based Robot Policies by Active Touch - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出 THING 方法，将主动触觉转换为冻结视觉机器人策略的 视觉token空间，使策略在视觉受限（vision-denied）场景下仍能完成任务 解决的问题：当相机无法观察到目标物体时，基于视觉的预训练策略成功率严重下降，但物体仍在触觉可及范围内 核心假设是冻结策略的视觉token空间可以作为缺失感知模态（触觉）的接口，无需重新训练策略" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">THING: Driving Frozen Vision-Based Robot Policies by Active Touch</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.09138" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.09138" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.09138</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出 THING 方法，将主动触觉转换为冻结视觉机器人策略的 视觉token空间，使策略在视觉受限（vision-denied）场景下仍能完成任务 解决的问题：当相机无法观察到目标物体时，基于视觉的预训练策略成功率严重下降，但物体仍在触觉可及范围内 核心假设是冻结策略的视觉token空间可以作为缺失感知模态（触觉）的接口，无需重新训练策略</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Robotics Institute, Carnegie Mellon University</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出 THING 方法，将主动触觉转换为冻结视觉机器人策略的 视觉token空间，使策略在视觉受限（vision-denied）场景下仍能完成任务</p>
+  <ul class="reading-intro-points"><li>提出 THING 方法，将主动触觉转换为冻结视觉机器人策略的 视觉token空间，使策略在视觉受限（vision-denied）场景下仍能完成任务</li><li>解决的问题：当相机无法观察到目标物体时，基于视觉的预训练策略成功率严重下降，但物体仍在触觉可及范围内</li><li>核心假设是冻结策略的视觉token空间可以作为缺失感知模态（触觉）的接口，无需重新训练策略</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Robotics Institute, Carnegie Mellon University</strong></li><li><strong>Amazon Robotics</strong></li><li><strong>Department of Electrical and Computer Engineering, Carnegie Mellon University</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出 <strong>THING</strong> 方法，将主动触觉转换为冻结视觉机器人策略的 <strong>视觉token空间</strong>，使策略在视觉受限（vision-denied）场景下仍能完成任务</li><li>解决的问题：当相机无法观察到目标物体时，基于视觉的预训练策略成功率严重下降，但物体仍在触觉可及范围内</li><li>核心假设是冻结策略的视觉token空间可以作为缺失感知模态（触觉）的接口，无需重新训练策略</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出触觉到冻结策略的接口：<strong>Touch-to-Token Renderer</strong>，将触觉估计的物体信息表达为冻结策略的视觉token</li><li>提出隐藏物体的主动触觉感知：<strong>Tactile World Model</strong>，通过信念（belief）选择信息增益最大的接触，提供渲染器所需的形状和姿态</li><li>提供策略复用的实验证据：在 <strong>21个冻结策略</strong> 和 <strong>13个基线方法</strong> 上验证，THING恢复了 <strong>47%到70%</strong> 的全视觉成功率</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>触觉编码器（Tactile Encoder）</strong>：编码每次接触返回的触觉图像、末端执行器位姿和力矩</li><li><strong>触觉世界模型（Tactile World Model）</strong>：将接触观测融合为每个物体的潜在形状和平面姿态信念，通过期望信息增益选择下一个接触，在接触预算内停止</li><li><strong>Touch-to-Token Renderer</strong>：将最近训练形状的编码器token合成到视觉受限场景的token上，应用学习残差进行细化，并归一化到编码器的特征统计</li><li>训练仅使用网格、接触数据、渲染场景和训练物体的类别名称，<strong>不需要任务演示或策略更新</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>LIBERO</strong>、<strong>RoboCasa</strong>、<strong>Meta-World</strong> 三个仿真基准</li><li>训练数据：训练物体的网格、接触数据、渲染场景和类别名称</li><li>涉及 <strong>21个冻结策略</strong>，涵盖VLA模型、world-action模型、模仿学习策略、强化学习策略和带规划器的潜在世界模型</li><li><strong>13个基线方法</strong>用于对比</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：仿真实验，包含视觉受限和全视觉两种条件</li><li>主要指标：任务平均成功率（S）、视觉受限成功率（S°）、全视觉成功率（S*）及恢复比例（S/S*）</li><li>视觉受限条件下所有策略降至 <strong>3%以下</strong>，THING恢复 <strong>47%到70%</strong> 的全视觉成功率</li><li>在4个检索场景中（提供近似物体位置），THING在训练物体上检索 <strong>35/40</strong> 次，在未见实例上检索 <strong>25/40</strong> 次，最强基线分别为 <strong>21和8</strong></li><li>不提供位置信息时，THING仍达到 <strong>34/40和27/40</strong></li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

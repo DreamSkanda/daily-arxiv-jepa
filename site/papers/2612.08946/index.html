@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>$Δ$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出了一种名为 Δ-Plan 的控制器，旨在利用冻结的世界模型实现快速反馈控制。 解决了传统世界模型在线规划在新观测到达后才启动计算昂贵优化，从而导致响应延迟的问题。 通过在当前动作执行期间预先准备反馈响应，实现了毫秒级的反馈延迟，无需额外的策略训练。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">$Δ$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking</h1>
             <div class="detail-meta">2026-12-05 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.08946" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.08946" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.08946</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出了一种名为 Δ-Plan 的控制器，旨在利用冻结的世界模型实现快速反馈控制。 解决了传统世界模型在线规划在新观测到达后才启动计算昂贵优化，从而导致响应延迟的问题。 通过在当前动作执行期间预先准备反馈响应，实现了毫秒级的反馈延迟，无需额外的策略训练。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">清华大学 自动化系</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出了一种名为 Δ-Plan 的控制器，旨在利用冻结的世界模型实现快速反馈控制。</p>
+  <ul class="reading-intro-points"><li>提出了一种名为 Δ-Plan 的控制器，旨在利用冻结的世界模型实现快速反馈控制。</li><li>解决了传统世界模型在线规划在新观测到达后才启动计算昂贵优化，从而导致响应延迟的问题。</li><li>通过在当前动作执行期间预先准备反馈响应，实现了毫秒级的反馈延迟，无需额外的策略训练。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>清华大学</strong> 自动化系</li><li><strong>约翰斯·霍普金斯大学</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出了一种名为 <strong>Δ-Plan</strong> 的控制器，旨在利用冻结的世界模型实现快速反馈控制。</li><li>解决了传统世界模型在线规划在新观测到达后才启动计算昂贵优化，从而导致响应延迟的问题。</li><li>通过在当前动作执行期间预先准备反馈响应，实现了毫秒级的反馈延迟，无需额外的策略训练。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li><strong>准备-反馈分离</strong>：将世界模型优化和响应构造移至动作执行区间，使得新观测到达时能够进行低延迟反馈。</li><li><strong>批量导数构造</strong>：开发了一种批量有限差分方法，通过精确的一阶梯度近似动作 Hessian 矩阵和混合导数，避免了计算昂贵的二阶自动微分。</li><li><strong>闭环评估</strong>：在九个基于视觉的仿真任务上评估了 <strong>Δ-Plan</strong>，在保持竞争力的任务性能的同时，实现了 1.01–5.33 毫秒的反馈延迟，比基于采样的规划器快达 <strong>135倍</strong>。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>核心技术是 <strong>差分解跟踪</strong>，利用局部导数跟踪最优动作序列对初始状态的敏感性，同时考虑预测误差和残差优化误差。</li><li>在准备阶段，通过平移先前动作序列进行热启动，使用 Newton 型步长进行优化；同时通过批量一阶梯度的有限差分构造二阶信息，并预先完成 $LDL^\top$ 矩阵分解。</li><li>在反馈阶段，接收到新观测后，计算预测误差，并利用缓存的数量应用差分校正，无需再次进行世界模型微分或重复展开。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>评估任务：九个基于视觉的仿真任务（包括 PushT、Reacher、Cube、U-Maze、Medium Maze、Wall 等）。</li><li>世界模型：<strong>LeWM</strong>、<strong>Temporal Straightening</strong> 和 <strong>RGB TD-MPC2</strong>。</li><li>模型规模与训练资源：使用冻结的预训练模型，主要计算在推理阶段完成，未提及大规模训练资源消耗。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：基于视觉的闭环仿真环境，对比基线为基于采样的在线规划器（如 CEM 和 MPPI）。</li><li>主要指标：成功率 和反馈延迟时间。</li><li>关键结果：在具有潜在距离和学习目标的任务中取得有竞争力的成功率；反馈延迟仅为 1.01–5.33 毫秒，比基于采样的规划器快达 <strong>135倍</strong>，准备时间单独报告。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>
