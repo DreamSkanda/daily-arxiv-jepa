@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>ReKAP: Residual Koopman Adaptation of Pretrained World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出一种基于残差 Koopman 适应的轻量级在线校正方法，用于修复预训练世界模型在机器人面临策略变化、地形变化或未知负载时的预测误差 核心问题是探索两个关键研究方向：轻量级在线校正何时足以适应冻结的世界模型，以及预测精度的提升何时能转化为下游机器人性能的改善 方法无需更新世界模型权重，仅通过小型校正器从测量误差中在线学习并反馈校正状态" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">ReKAP: Residual Koopman Adaptation of Pretrained World Models</h1>
             <div class="detail-meta">2026-12-01 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.00711" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.00711" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.00711</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出一种基于残差 Koopman 适应的轻量级在线校正方法，用于修复预训练世界模型在机器人面临策略变化、地形变化或未知负载时的预测误差 核心问题是探索两个关键研究方向：轻量级在线校正何时足以适应冻结的世界模型，以及预测精度的提升何时能转化为下游机器人性能的改善 方法无需更新世界模型权重，仅通过小型校正器从测量误差中在线学习并反馈校正状态</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Clemson University 电气与计算机工程系</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出一种基于残差 Koopman 适应的轻量级在线校正方法，用于修复预训练世界模型在机器人面临策略变化、地形变化或未知负载时的预测误差</p>
+  <ul class="reading-intro-points"><li>论文提出一种基于残差 Koopman 适应的轻量级在线校正方法，用于修复预训练世界模型在机器人面临策略变化、地形变化或未知负载时的预测误差</li><li>核心问题是探索两个关键研究方向：轻量级在线校正何时足以适应冻结的世界模型，以及预测精度的提升何时能转化为下游机器人性能的改善</li><li>方法无需更新世界模型权重，仅通过小型校正器从测量误差中在线学习并反馈校正状态</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Clemson University</strong> 电气与计算机工程系</li><li><strong>Clemson University</strong> 机械工程系</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出一种基于残差 Koopman 适应的轻量级在线校正方法，用于修复预训练世界模型在机器人面临策略变化、地形变化或未知负载时的预测误差</li><li>核心问题是探索两个关键研究方向：轻量级在线校正何时足以适应冻结的世界模型，以及预测精度的提升何时能转化为下游机器人性能的改善</li><li>方法无需更新世界模型权重，仅通过小型校正器从测量误差中在线学习并反馈校正状态</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出一种通用的因果误差反馈校正器接口，适用于循环世界模型，采用固定字典和在线线性更新，已在 <strong>RWM</strong> 和 <strong>DreamerV3</strong> 上验证</li><li>构建了跨两个四足机器人、多种策略和动力学偏移条件下的"可校正性"实证图谱，明确了校正有效与失效的具体条件</li><li>在机械臂规划和 <strong>PPO</strong> 策略适应等下游任务中进行了严格测试，将预测精度提升与控制性能改善明确区分</li><li>揭示了非线性字典（多项式、<strong>RBF</strong>、<strong>Koopman自编码器</strong>）并未稳定优于仿射校正，而获取模型隐藏特征可显著提升预测效果</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>核心是紧凑的误差反馈预测器，通过岭回归初始化，并利用递归最小二乘法（<strong>RLS</strong>）进行在线因果更新</li><li>预测器从上一步误差、当前状态和动作预测下一步预测误差，校正后的状态反馈回世界模型的循环历史中</li><li>比较了多种特征字典：<strong>Affine（仿射）</strong>、<strong>Polynomial（多项式）</strong>、<strong>RBF（径向基函数）</strong> 和 <strong>Koopman autoencoder</strong></li><li>在想象 rollout 期间设有范数保护机制限制校正幅度，确保数值稳定性</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>Isaac Lab</strong> 仿真平台模拟 <strong>ANYmal D</strong> 和 <strong>Unitree Go1</strong> 四足机器人</li><li>使用 <strong>Franka FR3</strong> 机械臂进行未知负载规划实验</li><li>预训练世界模型包括 <strong>RWM</strong>（含两个256单元<strong>GRU</strong>层）、<strong>DreamerV3</strong> 和3层<strong>MLP</strong>模型</li><li>评估涵盖2,560个回合和14,485个规划决策，使用64个并行仿真环境</li><li>论文未明确列出具体训练硬件资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>主要指标为基准状态误差减少比例（$G_H$）、不安全接受率和策略回报</li><li>在 held-out 策略下，仿射 <strong>RLS</strong> 校正将 <strong>ANYmal</strong> 和 <strong>Go1</strong> 的50步累积平方基准状态误差分别降低 <strong>62%</strong> 和 <strong>49%</strong></li><li>在摩擦系数偏移条件下效果因机器人和预测步长而异，地形变化在长步长下可能使校正有害</li><li>获取模型隐藏状态在12个测试条件中有11个提升了预测精度</li><li>在 <strong>Franka FR3</strong> 规划中，校正在柔性控制或较慢重规划条件下显著降低碰撞率（如86-89%降至1/90）</li><li><strong>PPO</strong> 适应中，多项式校正在冻结模型和24步想象下提升 <strong>ANYmal</strong> 回报达 +9.5 和 +17.3，但模型重训练或64步想象会消除此优势</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

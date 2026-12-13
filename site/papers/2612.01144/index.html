@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>FastCWM: Streaming Code World Models That Learn from Their Own Renders - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出了 FastCWM，一种流式代码世界模型，允许用户在几秒钟内引导物理模拟，而无需重新渲染前缀历史。 该模型能够从其自身渲染的视觉反馈中学习，通过块同步机制将可执行的3D代码状态更新与因果视频合成对齐。 解决了现有代码世界模型在流中编辑时需要数分钟重计算且无法利用渲染结果进行闭环策略学习的瓶颈问题。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">FastCWM: Streaming Code World Models That Learn from Their Own Renders</h1>
             <div class="detail-meta">2026-12-01 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.01144" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.01144" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.01144</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出了 FastCWM，一种流式代码世界模型，允许用户在几秒钟内引导物理模拟，而无需重新渲染前缀历史。 该模型能够从其自身渲染的视觉反馈中学习，通过块同步机制将可执行的3D代码状态更新与因果视频合成对齐。 解决了现有代码世界模型在流中编辑时需要数分钟重计算且无法利用渲染结果进行闭环策略学习的瓶颈问题。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">卡内基梅隆大学 (CMU)</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出了 FastCWM，一种流式代码世界模型，允许用户在几秒钟内引导物理模拟，而无需重新渲染前缀历史。</p>
+  <ul class="reading-intro-points"><li>论文提出了 FastCWM，一种流式代码世界模型，允许用户在几秒钟内引导物理模拟，而无需重新渲染前缀历史。</li><li>该模型能够从其自身渲染的视觉反馈中学习，通过块同步机制将可执行的3D代码状态更新与因果视频合成对齐。</li><li>解决了现有代码世界模型在流中编辑时需要数分钟重计算且无法利用渲染结果进行闭环策略学习的瓶颈问题。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>卡内基梅隆大学 (CMU)</strong></li><li><strong>香港中文大学 (CUHK)</strong></li><li><strong>纽约市立学院 (CCNY)</strong></li><li><strong>PayPal</strong></li><li><strong>松鼠Ai (Squirrel Ai)</strong></li><li><strong>加州大学默塞德分校 (UC Merced)</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>FastCWM</strong>，一种流式代码世界模型，允许用户在几秒钟内引导物理模拟，而无需重新渲染前缀历史。</li><li>该模型能够从其自身渲染的视觉反馈中学习，通过块同步机制将可执行的3D代码状态更新与因果视频合成对齐。</li><li>解决了现有代码世界模型在流中编辑时需要数分钟重计算且无法利用渲染结果进行闭环策略学习的瓶颈问题。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li><strong>同步代码世界建模</strong>：将增量可执行的3D更新与4步共享KV缓存渲染相耦合，实现流中编辑时保留前缀状态和视频历史。</li><li><strong>渲染循环策略学习</strong>：通过块级对齐的物理和视觉验证，将后缀重采样定位到失败的补丁，并将修复策略蒸馏为单次推理。</li><li><strong>基准测试与受控评估</strong>：建立了 <strong>FastCWM-Bench</strong>，包含留出数据集、反事实编辑分支、模拟器真实值运动学以及单变量消融实验。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>FastCWM-Code</strong>：基于冻结的 <strong>Qwen3-Coder-30B-A3B</strong> 稀疏MoE主干，结合注意力LoRA和共享密集残差适配器，发射紧凑的状态转换增量补丁以更新3D代理。</li><li><strong>FastCWM-Render</strong>：基于冻结的 <strong>MiniMax-H3 Ref2VA DiT</strong>，采用因果扩散强迫作为35步教师模型，并通过自强迫DMD和频谱损失蒸馏为4步学生模型。</li><li><strong>系统加速</strong>：使用4路张量并行(TP4)与FA3注意力、预计算AdaLN查找表以及5块滚动KV缓存窗口实现推理加速。</li><li><strong>渲染循环改进</strong>：在离线训练中利用双验证器（执行性、物理性、视觉对齐）定位错误补丁，从缓存状态分叉后缀进行重采样，最终蒸馏为单次前向传播策略。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>FastCWM-Bench</strong>（包含五个刚体和关节领域及留出集）、<strong>WBench</strong>、<strong>WM-Bench</strong></li><li>模型规模：代码模型基于 <strong>Qwen3-Coder-30B-A3B</strong>，渲染模型基于 <strong>MiniMax-H3 Ref2VA</strong>（50层，56头）</li><li>训练资源：使用 <strong>5张 H100 GPU</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：与像素级视频世界模型和离线/回合制代码世界模型在多个公开基准及 <strong>FastCWM-Bench</strong> 上进行端到端对比</li><li>主要指标：一致性、物理准确率、指令跟随、执行成功率、反事实成功率、任务成功率、编辑延迟、TTFC和DOVER视觉质量分数</li><li>关键结果：<strong>FastCWM</strong> 达到 <strong>83.1%</strong> 的任务成功率，运行速度为0.38倍实时播放步调（每0.71秒数据块耗时1.85秒），交互式编辑延迟降至 <strong>3.73秒</strong>（热启动4.3秒），在各项指标上均显著优于现有基准方法。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

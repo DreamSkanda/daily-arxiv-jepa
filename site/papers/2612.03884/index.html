@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Learning over Imagined Observations for N-Agent Ad Hoc Teamwork - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出了 LION（Learning on Imagined Observations for N-agent Ad hoc teamwork），将基于模型的强化学习引入 N-Agent Ad Hoc Teamwork（NAHT）领域 通过学习多智能体世界模型，在想象轨迹上优化受控智能体的策略，从而大幅提升样本效率 旨在解决现有 NAHT 方法采用无模型学习导致与未知队友合作时样本效率极低的问题" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Learning over Imagined Observations for N-Agent Ad Hoc Teamwork</h1>
             <div class="detail-meta">2026-12-02 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.03884" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.03884" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.03884</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出了 LION（Learning on Imagined Observations for N-agent Ad hoc teamwork），将基于模型的强化学习引入 N-Agent Ad Hoc Teamwork（NAHT）领域 通过学习多智能体世界模型，在想象轨迹上优化受控智能体的策略，从而大幅提升样本效率 旨在解决现有 NAHT 方法采用无模型学习导致与未知队友合作时样本效率极低的问题</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">论文作者为 Felipe Procaci Kestelman, Mateus Levi Fernand…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出了 LION（Learning on Imagined Observations for N-agent Ad hoc teamwork），将基于模型的强化学习引入 N-Agent Ad Hoc Teamwork（NAHT）领域</p>
+  <ul class="reading-intro-points"><li>论文提出了 LION（Learning on Imagined Observations for N-agent Ad hoc teamwork），将基于模型的强化学习引入 N-Agent Ad Hoc Teamwork（NAHT）领域</li><li>通过学习多智能体世界模型，在想象轨迹上优化受控智能体的策略，从而大幅提升样本效率</li><li>旨在解决现有 NAHT 方法采用无模型学习导致与未知队友合作时样本效率极低的问题</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li>论文作者为 Felipe Procaci Kestelman, Mateus Levi Fernandes, Alberto Sardinha（HTML原文未明确标注具体所属研究机构）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>LION</strong>（Learning on Imagined Observations for N-agent Ad hoc teamwork），将基于模型的强化学习引入 N-Agent Ad Hoc Teamwork（NAHT）领域</li><li>通过学习多智能体世界模型，在想象轨迹上优化受控智能体的策略，从而大幅提升样本效率</li><li>旨在解决现有 NAHT 方法采用无模型学习导致与未知队友合作时样本效率极低的问题</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>首次将基于模型的强化学习应用于 NAHT，提出 <strong>LION</strong> 方法</li><li>在 <strong>SMAC</strong> 基准上，<strong>LION</strong> 仅需 40 万步即可达到无模型基线 <strong>POAM</strong> 需约 1300 万步才能达到的回报，环境交互步骤减少 52 至 123 倍</li><li><strong>LION</strong> 训练的策略在面对未见过的队友时回报无明显下降，具备良好的泛化能力</li><li>线性探针分析证明，世界模型的潜在状态能在无队友标签训练的情况下隐式解码队友类型</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>基于 <strong>MARIE</strong> 世界模型进行改进，仅使用受控智能体的经验进行训练，将不可控队友的行为隐式纳入动态预测</li><li>采用集中训练、分散执行（CTDE）架构，<strong>Perceiver</strong> 模块仅在受控子团队内部进行信息聚合</li><li>每获取 100 个真实环境转换，便生成 45000 个想象的转换用于策略更新，极大提高了真实数据的利用率</li><li>执行阶段仅使用冻结的分词器和演员网络，不依赖任何额外信息</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集/基准：<strong>StarCraft Multi-Agent Challenge (SMAC)</strong> 中的 <strong>3s_vs_5z</strong> 地图</li><li>队友池包含由 <strong>IPPO</strong>, <strong>MAPPO</strong>, <strong>QMIX</strong>, <strong>VDN</strong>, <strong>IQL</strong> 算法训练的智能体团队</li><li>模型规模：分词器包含 16 个 token 和 512x128 码本；世界模型为 10 层 Transformer，宽度 256；Perceiver 为 2 层 8 头</li><li>训练资源：使用单块 <strong>RTX 3090 GPU</strong>，完成 40 万步训练耗时约 12 小时</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：<strong>SMAC</strong> <strong>3s_vs_5z</strong> 地图，使用 5 个随机种子进行评估</li><li>主要评估指标：测试回报、达到性能阈值的环境步数比（SER）、未见队友下的测试回报、队友类型探针准确率</li><li>关键结果：<strong>LION</strong> 在 40 万步时达到约 18.3 的平均回报，<strong>POAM</strong> 达到同等回报需约 1300 万步</li><li>面对不同种子训练的未见队友时，<strong>LION</strong> 的回报保持不变（18.31 对 18.30）</li><li>探针准确率在 10 至 15 步内上升至随机几率（0.2）的约 3 倍，证明世界模型有效捕获了队友行为信息</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

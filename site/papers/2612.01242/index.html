@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Imagine, Don&#x27;t Narrate: The Generative Bottleneck in World Models of Interaction Dynamics - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文研究AI代理在社交互动中实时规划的问题，需要预测信任、抵抗等潜在因素如何在代理动作下演化 生成式世界模型通过文本叙述预测未来，但自回归文本生成太慢且本质上是有损的，无法满足实时对话规划需求 提出LID-Bench基准和Social-JEPA方法，系统比较生成式与表示预测式世界模型在交互动态建模中的表现" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Imagine, Don&#x27;t Narrate: The Generative Bottleneck in World Models of Interaction Dynamics</h1>
             <div class="detail-meta">2026-12-01 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.01242" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.01242" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.01242</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文研究AI代理在社交互动中实时规划的问题，需要预测信任、抵抗等潜在因素如何在代理动作下演化 生成式世界模型通过文本叙述预测未来，但自回归文本生成太慢且本质上是有损的，无法满足实时对话规划需求 提出LID-Bench基准和Social-JEPA方法，系统比较生成式与表示预测式世界模型在交互动态建模中的表现</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Flybits Labs, Creative AI Hub</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文研究AI代理在社交互动中实时规划的问题，需要预测信任、抵抗等潜在因素如何在代理动作下演化</p>
+  <ul class="reading-intro-points"><li>论文研究AI代理在社交互动中实时规划的问题，需要预测信任、抵抗等潜在因素如何在代理动作下演化</li><li>生成式世界模型通过文本叙述预测未来，但自回归文本生成太慢且本质上是有损的，无法满足实时对话规划需求</li><li>提出LID-Bench基准和Social-JEPA方法，系统比较生成式与表示预测式世界模型在交互动态建模中的表现</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Flybits Labs, Creative AI Hub</strong></li><li><strong>Toronto Metropolitan University</strong></li><li><strong>MIT Media Lab</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文研究AI代理在社交互动中实时规划的问题，需要预测信任、抵抗等潜在因素如何在代理动作下演化</li><li>生成式世界模型通过文本叙述预测未来，但自回归文本生成太慢且本质上是有损的，无法满足实时对话规划需求</li><li>提出<strong>LID-Bench</strong>基准和<strong>Social-JEPA</strong>方法，系统比较生成式与表示预测式世界模型在交互动态建模中的表现</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>发现了<strong>观测空间瓶颈</strong>：生成式模型内部学习了交互动态，但在文本渲染过程中丢失89-100%的信号，且扩大2.8倍参数量无法弥合差距</li><li>构建<strong>LID-Bench</strong>基准套件，首个提供oracle潜在状态的交互动态测试平台，包含5种可控OOD分布偏移和3个评估任务</li><li>提出<strong>Social-JEPA</strong>方法，直接在表示空间预测潜在动态，准确率提升2.8-3.9倍，rollout速度快1059-2314倍</li><li>发现同一冻结动态模型可在合作和对抗目标下通用规划，展示了奖励无关的潜在规划能力</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>Social-JEPA</strong>基于JEPA架构，使用冻结的<strong>RoBERTa-base</strong>编码器(125M参数)将交互历史映射为上下文表示</li><li>通过学习的投影头将池化输出映射为紧凑嵌入，使用<strong>EMA目标投影</strong>和<strong>stop-gradient</strong>解耦在线预测器与目标</li><li>多步rollout训练(K=5)，使用<strong>VICReg正则化</strong>(方差和协方差正则)防止表示坍缩</li><li>潜在预测器为3层MLP，以动作嵌入和时间间隔嵌入为条件生成K步预测</li><li>LID-Bench使用<strong>GPT-4o</strong>渲染文本观察，采用行为描述符而非词汇处方，确保潜在状态需从对话历史恢复</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li><strong>LID-Bench</strong>数据集：4,750 episodes，约119k transitions，25轮/episode，5个领域</li><li>2,500 ID-train、150 ID-val、300 ID-test、1,800 OOD(5种机制×360)</li><li><strong>Social-JEPA</strong>：125M参数冻结编码器 + 500K可训练参数</li><li>基线模型：<strong>GPT-2</strong>(124M)、<strong>OPT-125M</strong>、<strong>OPT-350M</strong>、<strong>Claude Sonnet 4</strong>(零样本)</li><li>文本由<strong>GPT-4o</strong>生成，训练使用5个随机种子</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：LID-Bench的T1(多步潜在预测)、T2(反事实动作效果)、T3(潜在MPC规划)</li><li>主要指标：R²(编码与动态预测)、符号准确率、Spearman ρ(动作排序)、归一化改进NI(规划质量)</li><li><strong>Social-JEPA</strong>在k=1时R²=0.128，显著优于<strong>GenWM</strong>系列的0.033-0.045</li><li>生成式模型在k=5时信号损失89-100%，<strong>Social-JEPA</strong>在k=5时仍保持R²=0.053</li><li>rollout速度比匹配的生成式世界模型快1059-2314倍，使实时对话内规划可行</li><li>OOD鲁棒性测试中<strong>Social-JEPA</strong>在5种分布偏移下均保持优势</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

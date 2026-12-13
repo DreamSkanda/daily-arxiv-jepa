@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>EventWorld: Forecasting Future Geometry from Events Alone - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出 EventWorld，一个仅从事件相机数据预测未来场景几何的新框架 解决 RGB 视频在快速运动和极端光照条件下捕获运动信息困难的问题 核心洞察：预测几何需要场景结构和运动信息而非外观，而事件数据同时携带两者" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">EventWorld: Forecasting Future Geometry from Events Alone</h1>
             <div class="detail-meta">2026-12-02 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.03691" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.03691" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.03691</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出 EventWorld，一个仅从事件相机数据预测未来场景几何的新框架 解决 RGB 视频在快速运动和极端光照条件下捕获运动信息困难的问题 核心洞察：预测几何需要场景结构和运动信息而非外观，而事件数据同时携带两者</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Wuhan University of Technology</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出 EventWorld，一个仅从事件相机数据预测未来场景几何的新框架</p>
+  <ul class="reading-intro-points"><li>提出 EventWorld，一个仅从事件相机数据预测未来场景几何的新框架</li><li>解决 RGB 视频在快速运动和极端光照条件下捕获运动信息困难的问题</li><li>核心洞察：预测几何需要场景结构和运动信息而非外观，而事件数据同时携带两者</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Wuhan University of Technology</strong></li><li><strong>Nanyang Technological University</strong></li><li><strong>University of Science and Technology of China</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出 <strong>EventWorld</strong>，一个仅从事件相机数据预测未来场景几何的新框架</li><li>解决 RGB 视频在快速运动和极端光照条件下捕获运动信息困难的问题</li><li>核心洞察：预测几何需要场景结构和运动信息而非外观，而事件数据同时携带两者</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>EventWorld</strong> 框架，基于"事件同时携带场景结构和运动"的洞察，首次仅从事件预测未来几何</li><li>设计 <strong>geometry-guided fusion</strong> 机制，让场景结构引导运动特征的使用方式，使相同事件在不同深度处得到不同解释</li><li>设计 <strong>single-pass predictor</strong>，直接在查询时间点单次前向传播预测未来几何状态，避免逐步展开的误差累积</li><li>训练无需深度或位姿标签，利用事件的连续时间特性提供任意预测时间点的训练目标</li><li>平均深度误差比最佳 RGB 方法降低 <strong>19.1%</strong>，运行速度约快 <strong>32 倍</strong>，可零样本迁移至真实低光场景</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>使用两个冻结的预训练编码器：<strong>EventVGGT</strong> 提取几何状态作为结构特征，<strong>TESPEC</strong> 提取时间特征作为运动特征</li><li><strong>Geometry-guided fusion</strong>：通过 M=3 个投影对时间特征产生多种解释，由几何状态引导的 scoring network 加权混合，附加直接残差连接</li><li><strong>Single-pass forecasting</strong>：基于 <strong>VGGT-World</strong> 的 transformer 预测器，输入纯噪声和查询时间点编码，单次前向传播输出未来几何状态</li><li>训练采用 <strong>flow matching</strong> 框架，目标来自未来事件包经冻结编码器产生的几何状态，噪声分布特殊设计为 1/2 基础分布加 1/2 纯噪声点质量</li><li>仅训练融合模块和预测器，编码器与解码器保持冻结</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>训练数据集：<strong>EventScape</strong>（合成数据，7,603 个窗口）</li><li>评估数据集：<strong>EventScape</strong>（238 窗口，深度和点云）、<strong>DSEC</strong>（83 窗口，低光场景）、<strong>PEOD</strong>（73 窗口，高速场景）、<strong>M3ED</strong>（138 窗口，驾驶场景）</li><li>输入分辨率：<strong>252×504</strong>，使用 K=3 个过去事件包，每包 50ms</li><li>训练预测时间范围：100ms 至 800ms，间隔 50ms</li><li>训练硬件：单个 <strong>NVIDIA A100 GPU</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：与 <strong>DINO-Foresight</strong>、<strong>VFMF</strong>、<strong>VGGT-World</strong>、<strong>DriveLaW</strong> 四种 RGB 方法及其事件适配版本对比</li><li>深度预测指标：AbsRel、δ1；点云预测指标：Accuracy、Completeness、Chamfer Distance、F-score；位姿预测指标：ATE、RTE、RRE</li><li><strong>深度预测</strong>：在 EventScape 上所有时间点均取得最低 AbsRel（平均 <strong>0.0946</strong>），比最佳 RGB 方法 <strong>DriveLaW</strong> 降低 <strong>19.1%</strong>，800ms 时降低达 <strong>24.8%</strong></li><li><strong>点云预测</strong>：平均 Chamfer Distance <strong>0.0532</strong>，F-score <strong>44.65%</strong>，均为最优</li><li><strong>相机位姿预测</strong>：在 M3ED 上零样本测试，ATE <strong>0.0973m</strong>、RTE <strong>0.1144m</strong>、RRE <strong>0.7895°</strong>，优于所有 RGB 方法</li><li><strong>真实场景迁移</strong>：在 DSEC 低光场景上深度误差降低 <strong>50.4%</strong>，验证事件相机在极端条件下的优势</li><li>消融实验验证了时间特征、geometry-guided fusion 和直接时间点查询的有效性</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="预训练的潜在世界模型（latent world models）通常在固定的单回合动力学下评估，但执行过程中动力学变化会使规划所依赖的动作-结果关系失效 论文提出ShiftWM-Bench基准，包含四个任务特定的、状态触发的动力学变化事件，事件时间和响应参数对规划器隐藏 研究在不更新模型参数的前提下，能否利用交互历史改善冻结世界模型规划器在未通知的回合内动力学偏移后的表现" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts</h1>
             <div class="detail-meta">2026-12-01 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.01237" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.01237" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.01237</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">预训练的潜在世界模型（latent world models）通常在固定的单回合动力学下评估，但执行过程中动力学变化会使规划所依赖的动作-结果关系失效 论文提出ShiftWM-Bench基准，包含四个任务特定的、状态触发的动力学变化事件，事件时间和响应参数对规划器隐藏 研究在不更新模型参数的前提下，能否利用交互历史改善冻结世界模型规划器在未通知的回合内动力学偏移后的表现</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">广州大学人工智能学院（School of Artificial Intelligence, Guang…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">预训练的潜在世界模型（latent world models）通常在固定的单回合动力学下评估，但执行过程中动力学变化会使规划所依赖的动作-结果关系失效</p>
+  <ul class="reading-intro-points"><li>预训练的潜在世界模型（latent world models）通常在固定的单回合动力学下评估，但执行过程中动力学变化会使规划所依赖的动作-结果关系失效</li><li>论文提出ShiftWM-Bench基准，包含四个任务特定的、状态触发的动力学变化事件，事件时间和响应参数对规划器隐藏</li><li>研究在不更新模型参数的前提下，能否利用交互历史改善冻结世界模型规划器在未通知的回合内动力学偏移后的表现</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>广州大学人工智能学院</strong>（School of Artificial Intelligence, Guangzhou University）</li><li>作者：Xu-Jing Ye、<strong>Yuan-Gen Wang</strong>（通讯作者）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>预训练的<strong>潜在世界模型</strong>（latent world models）通常在固定的单回合动力学下评估，但执行过程中动力学变化会使规划所依赖的动作-结果关系失效</li><li>论文提出<strong>ShiftWM-Bench</strong>基准，包含四个任务特定的、状态触发的动力学变化事件，事件时间和响应参数对规划器隐藏</li><li>研究在不更新模型参数的前提下，能否利用交互历史改善冻结世界模型规划器在未通知的回合内动力学偏移后的表现</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出<strong>ShiftWM-Bench</strong>基准：包含四种任务特定的状态触发偏移族（Reacher执行器缩放、PushT接触摩擦、Cube动作映射旋转、TwoRoom命令延迟），配有配对场景和匹配对照</li><li>设计<strong>Proposal Shift</strong>组件：结合潜在检索、CEM初始化和可靠性加权评分，增强候选方案搜索</li><li>设计<strong>Latent Belief Recovery</strong>组件：从预测-观测残差推断预定义响应假设分布，据此分配候选计划并在最可能假设下排序</li><li>验证完整规划栈在<strong>LeWM</strong>和<strong>Fast LeWorldModel</strong>上的跨架构迁移性，以及与<strong>PRISM</strong>和<strong>IMWM</strong>接口的兼容性</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>Proposal Shift</strong>：将当前和目标观测编码后与名义轨迹库进行最近邻匹配，检索动作序列作为CEM搜索的先验初始化，并在评分中加入可靠性加权先验距离惩罚</li><li><strong>Latent Belief Recovery</strong>：将最近5个已完成动作块的预测-观测残差编码为历史向量，通过冻结的三层MLP集成模型输出响应类别概率（信念），据此按比例分配CEM候选预算到各响应分支</li><li>各响应类定义<strong>响应算子</strong>（如缩放潜在差异、旋转动作命令、前置延迟命令），在冻结预测器上施加变换而非更新权重</li><li>信念模型仅在名义轨迹和合成响应扰动上训练，无需真实偏移训练数据</li><li>排序阶段所有候选在同一最可能响应假设下竞争，使用模态类别评分进行CEM精炼和最终方案选择</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>四个任务：<strong>Reacher</strong>（操作）、<strong>PushT</strong>（推T块）、<strong>Cube</strong>（抓取立方体）、<strong>TwoRoom</strong>（双房间导航）</li><li>每任务<strong>300个场景</strong>（正式测试集），每场景<strong>3个规划器种子</strong>（{42,43,44}），共900配对回合/任务</li><li>使用冻结的<strong>LeWM</strong>和<strong>Fast LeWorldModel</strong>预训练检查点</li><li>CEM参数：300候选/迭代、30迭代、10%精英比例、先验权重λ=0.35</li><li>训练资源未在正文中明确提及具体GPU/TPU型号</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：<strong>formal-test-v1</strong>，300场景×3种子/任务，Macro-4四任务等权平均</li><li>主要指标：完整回合成功率（50物理控制步内达目标）</li><li><strong>Native LeWM</strong> Macro-4成功率：<strong>47.7%</strong></li><li><strong>Proposal Shift</strong>：<strong>64.8%</strong>（提升17.1个百分点）</li><li><strong>Proposal Shift + Recovery</strong>：<strong>72.7%</strong>（再提升7.9个百分点，95% CI [6.2, 9.5]）</li><li>Cube任务Recovery提升22.0个百分点，TwoRoom提升9.2个百分点</li><li>给予Proposal更多CEM迭代的高预算对照仅达<strong>66.4%</strong>，仍落后完整栈6.3个百分点</li><li>跨接口迁移：<strong>PRISM</strong>从56.8%升至68.9%，<strong>IMWM</strong>从56.1%升至63.7%，<strong>Fast LeWorldModel</strong>从65.5%升至71.2%</li><li>受控后触发实验：Cube在特定交接协议和预算下有正向收益（+4.6点），TwoRoom收益依赖轨迹，Reacher不确定，PushT出现回退</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

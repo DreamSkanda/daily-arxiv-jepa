@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文研究了基于视觉世界模型的规划器在目标图像受到微小对抗性扰动时的脆弱性，揭示了规划器可能会因此放弃原本能够成功的计划而选择失败的计划。 提出通过仅在首个动作前修改一次目标图像，即可在整个 replanning 过程中持续误导规划器，导致任务失败。 证明了即使仅修改背景像素（保持任务对象像素完全不变），依然能造成严重的规划失败，突显了目标图像作为攻击面的脆弱性。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning</h1>
             <div class="detail-meta">2026-12-01 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.00695" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.00695" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.00695</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文研究了基于视觉世界模型的规划器在目标图像受到微小对抗性扰动时的脆弱性，揭示了规划器可能会因此放弃原本能够成功的计划而选择失败的计划。 提出通过仅在首个动作前修改一次目标图像，即可在整个 replanning 过程中持续误导规划器，导致任务失败。 证明了即使仅修改背景像素（保持任务对象像素完全不变），依然能造成严重的规划失败，突显了目标图像作为攻击面的脆弱性。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Korea Institute of Robotics &amp; Technology Convergence</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文研究了基于视觉世界模型的规划器在目标图像受到微小对抗性扰动时的脆弱性，揭示了规划器可能会因此放弃原本能够成功的计划而选择失败的计划。</p>
+  <ul class="reading-intro-points"><li>论文研究了基于视觉世界模型的规划器在目标图像受到微小对抗性扰动时的脆弱性，揭示了规划器可能会因此放弃原本能够成功的计划而选择失败的计划。</li><li>提出通过仅在首个动作前修改一次目标图像，即可在整个 replanning 过程中持续误导规划器，导致任务失败。</li><li>证明了即使仅修改背景像素（保持任务对象像素完全不变），依然能造成严重的规划失败，突显了目标图像作为攻击面的脆弱性。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Korea Institute of Robotics & Technology Convergence</strong></li><li><strong>Electronics and Telecommunications Research Institute</strong></li><li><strong>University of Science and Technology</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文研究了基于视觉世界模型的规划器在目标图像受到微小对抗性扰动时的脆弱性，揭示了规划器可能会因此放弃原本能够成功的计划而选择失败的计划。</li><li>提出通过仅在首个动作前修改一次目标图像，即可在整个 replanning 过程中持续误导规划器，导致任务失败。</li><li>证明了即使仅修改背景像素（保持任务对象像素完全不变），依然能造成严重的规划失败，突显了目标图像作为攻击面的脆弱性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出了<strong>固定候选库诊断</strong>方法，通过记录候选动作序列及其预测结果并重放检查，精确分离出因目标图像改变而导致的“选择失败”。</li><li>设计了两种攻击方式：<strong>编码器攻击</strong>（仅需访问目标编码器及其梯度）和<strong>白盒候选库攻击</strong>（利用记录的预测和重放标签进行优化）。</li><li>引入了<strong>目标等价鲁棒性</strong>概念，并使用独立的状态读取器验证扰动后的目标图像在任务状态上与原图等价，排除了因目标本身改变而导致失败的可能。</li><li>发现仅对背景像素进行对抗性扰动即可大幅降低规划成功率，证明了规划器对背景特征的过度依赖。</li><li>全面评估了两种主流世界模型规划器在四个模拟任务上的脆弱性，提供了详实的定量分析。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>将目标图像 $g$ 替换为 $g' = g + \delta$，其中 $\delta$ 受到 $l_\infty$ 范数约束（默认预算 $\epsilon=8/255$），且该修改在整个 episode 期间保持不变。</li><li><strong>编码器攻击</strong>：最大化目标图像在编码器特征空间中的嵌入位移，不依赖动力学模型或规划器查询。</li><li><strong>白盒候选库攻击</strong>：在记录的固定候选库上，最小化最低代价的失败候选与原成功选择之间的代价差，从而逆转排名。</li><li>使用投影符号梯度方法进行优化，并在闭环执行中仅使用编码器攻击，规划器持续接收未修改的观测并进行重新规划。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用了四个模拟任务环境：<strong>Push-T</strong>、<strong>TwoRoom</strong>、<strong>Cube</strong> 和 <strong>Reacher</strong>。</li><li>评估了两种世界模型规划器：<strong>DINO-WM</strong> 和 <strong>LeWM</strong>。</li><li>每个规划器-环境设置包含 50 个配对实例，共 400 个候选库，每个库含 100 个候选动作序列。</li><li>对抗性扰动的像素预算设定为 <strong>8/255</strong>，并测试了 1/255 到 16/255 的不同预算。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：四个模拟任务上的闭环控制和固定候选库选择测试。</li><li>主要评估指标：闭环任务成功率、选择成功率、成功计划丢失率（S→F）。</li><li>在 8/255 预算下，编码器攻击使所有 8 个设置的闭环成功率下降 <strong>22–92 个百分点</strong>。</li><li>在 Push-T 任务上，LeWM 的成功率从 92% 降至 0%，DINO-WM 从 60% 降至 2%；在 Reacher 上，DINO-WM 从 62% 降至 0%。</li><li>白盒攻击在存在失败替代方案的可用决策中，使规划器在 <strong>66.9% (109/163)</strong> 的情况下选择了失败计划，而成功计划仍保留在候选库中。</li><li>仅修改背景像素的攻击使闭环成功率下降 <strong>60–74 个百分点</strong>，且所有被攻击的目标图像均通过了独立状态读取器的等价性检查。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

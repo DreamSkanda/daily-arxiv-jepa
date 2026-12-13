@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="本文提出了 FaB-Fly，一种用于无人机视觉语言导航的零样本分层导航框架。 该框架通过 Foresight（预见）机制在执行前评估候选飞行路径，以及 Backtracking（回溯）机制在执行后验证飞行轨迹并从错误选择中恢复。 论文旨在解决多个候选位置匹配同一地标描述导致的导航歧义，以及错误选择未被察觉而导致的错误累积问题。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation</h1>
             <div class="detail-meta">2026-12-01 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.01211" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.01211" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.01211</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">本文提出了 FaB-Fly，一种用于无人机视觉语言导航的零样本分层导航框架。 该框架通过 Foresight（预见）机制在执行前评估候选飞行路径，以及 Backtracking（回溯）机制在执行后验证飞行轨迹并从错误选择中恢复。 论文旨在解决多个候选位置匹配同一地标描述导致的导航歧义，以及错误选择未被察觉而导致的错误累积问题。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Institute of Science Tokyo</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">本文提出了 FaB-Fly，一种用于无人机视觉语言导航的零样本分层导航框架。</p>
+  <ul class="reading-intro-points"><li>本文提出了 FaB-Fly，一种用于无人机视觉语言导航的零样本分层导航框架。</li><li>该框架通过 Foresight（预见）机制在执行前评估候选飞行路径，以及 Backtracking（回溯）机制在执行后验证飞行轨迹并从错误选择中恢复。</li><li>论文旨在解决多个候选位置匹配同一地标描述导致的导航歧义，以及错误选择未被察觉而导致的错误累积问题。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Institute of Science Tokyo</strong></li><li><strong>The University of Tokyo</strong></li><li><strong>NII LLMC</strong></li><li><strong>AIST</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>本文提出了 <strong>FaB-Fly</strong>，一种用于无人机视觉语言导航的零样本分层导航框架。</li><li>该框架通过 <strong>Foresight</strong>（预见）机制在执行前评估候选飞行路径，以及 <strong>Backtracking</strong>（回溯）机制在执行后验证飞行轨迹并从错误选择中恢复。</li><li>论文旨在解决多个候选位置匹配同一地标描述导致的导航歧义，以及错误选择未被察觉而导致的错误累积问题。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>引入了 <strong>FaB-Fly</strong> 框架，在飞行执行前后根据当前指令片段对飞行轨迹进行评估。</li><li>提出 <strong>Foresight</strong> 机制，利用视频世界模型预测到各候选位置的飞行，并选择与指令最匹配的目标。</li><li>提出 <strong>Backtracking</strong> 机制，通过评估实际观察到的飞行轨迹，在不匹配时返回上一个决策点并尝试备选候选目标。</li><li>在 <strong>AerialVLN-S</strong> 和 <strong>AerialVLN-Fine</strong> 基准测试中取得了最高的成功率，证明了组件的有效性和良好的成本-性能权衡。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>Foresight</strong> 机制：通过视频世界模型根据当前观察和候选特定的移动指令，为每个候选位置生成预测飞行视频，然后由 MLLM 裁判将其与当前指令片段比较，选择最佳目标。</li><li>使用 <strong>Backtracking</strong> 机制：在实际飞行后，由 MLLM 裁判根据五分制评分标准评估观察到的飞行视频是否符合指令，若评分低于阈值（设为3），则返回前一决策点并重试备选候选目标。</li><li>结合了候选位置缩小策略（基于几何路由和当前视角）和 MLLM 驱动的低级控制。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>AerialVLN-S</strong> 和 <strong>AerialVLN-Fine</strong></li><li>使用的模型：<strong>Gemini 3.1 Pro</strong>（用于视角缩小和 Foresight/Backtracking 裁判）、<strong>Wan-3.0-Prime</strong>（视频世界模型）、<strong>Qwen 3.8 27B</strong>（用于地标描述、指令基础和低级控制）</li><li>训练资源：零样本方法，无需任务特定训练，主要依赖大模型推理。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：<strong>AerialVLN-S</strong> 和 <strong>AerialVLN-Fine</strong> 数据集的验证集。</li><li>主要评估指标：成功率 (SR)、Oracle 成功率 (OSR)、导航误差 (NE)、sDTW 和 nDTW。</li><li>关键实验结果：在 <strong>AerialVLN-S</strong> 上，SR 在 val-seen 和 val-unseen 上均达到最高（分别为 <strong>19.2%</strong> 和 <strong>13.2%</strong>），比最强基线 <strong>LookasideVLN</strong> 分别提升了 4.5 和 0.6 个百分点。在 <strong>AerialVLN-Fine</strong> 上，SR 达到最高（<strong>16.7%</strong>），比 <strong>LookasideVLN</strong> 提升了 3.7 个百分点。</li><li>消融实验证实 <strong>Foresight</strong> 和 <strong>Backtracking</strong> 均对性能有贡献，使用视频而非静态图像作为裁判输入效果更好，且在性能和计算时间之间取得了良好的权衡。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

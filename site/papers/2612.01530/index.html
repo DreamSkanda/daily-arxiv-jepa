@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出 ContextWorld 基准测试，用于评估动作条件的潜在世界模型在不更新权重的情况下，能否利用交互历史来适应不同环境动力学 核心问题是：低预测误差并不代表模型真正学会了从交互历史中推断隐藏物理属性（如摩擦力、质量等）并调整预测 通过配对反事实评估设计，同时测量模型预测是否区分正确的未来状态以及是否受益于对应的交互历史" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models</h1>
             <div class="detail-meta">2026-12-01 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.01530" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.01530" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.01530</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出 ContextWorld 基准测试，用于评估动作条件的潜在世界模型在不更新权重的情况下，能否利用交互历史来适应不同环境动力学 核心问题是：低预测误差并不代表模型真正学会了从交互历史中推断隐藏物理属性（如摩擦力、质量等）并调整预测 通过配对反事实评估设计，同时测量模型预测是否区分正确的未来状态以及是否受益于对应的交互历史</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Huawei（华为）</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出 ContextWorld 基准测试，用于评估动作条件的潜在世界模型在不更新权重的情况下，能否利用交互历史来适应不同环境动力学</p>
+  <ul class="reading-intro-points"><li>论文提出 ContextWorld 基准测试，用于评估动作条件的潜在世界模型在不更新权重的情况下，能否利用交互历史来适应不同环境动力学</li><li>核心问题是：低预测误差并不代表模型真正学会了从交互历史中推断隐藏物理属性（如摩擦力、质量等）并调整预测</li><li>通过配对反事实评估设计，同时测量模型预测是否区分正确的未来状态以及是否受益于对应的交互历史</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Huawei</strong>（华为）</li><li><strong>Zhejiang University</strong>（浙江大学）</li><li><strong>University of Science and Technology of China</strong>（中国科学技术大学）</li><li><strong>Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)</strong>（广东省人工智能与数字经济实验室）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出 <strong>ContextWorld</strong> 基准测试，用于评估动作条件的潜在世界模型在<strong>不更新权重</strong>的情况下，能否利用交互历史来适应不同环境动力学</li><li>核心问题是：低预测误差并不代表模型真正学会了从交互历史中推断隐藏物理属性（如摩擦力、质量等）并调整预测</li><li>通过配对反事实评估设计，同时测量模型预测是否区分正确的未来状态以及是否受益于对应的交互历史</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>ContextWorld</strong> 基准，包含跨4个环境的9个任务，涵盖隐藏动力学变化，配有独立的训练和评估数据</li><li>设计配对反事实评估协议，在保持当前观测和未来动作不变的情况下变化交互历史，直接从潜在空间预测中测量<strong>适应准确性</strong>和<strong>历史敏感性</strong></li><li>系统评估三种代表性潜在世界模型，揭示多动力学训练、数据规模和训练策略的效果在不同任务间差异显著</li><li>发现训练损失可以持续下降，但模型仍未能利用交互历史区分动力学条件，揭示了<strong>预测损失优化与上下文动力学适应之间的差距</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>采用<strong>配对反事实评估</strong>设计：两个动力学条件共享相同的当前观测和未来动作序列，但具有不同的交互历史和真实未来结果</li><li>忽略历史的确定性模型在配对任务上得分最高仅为50%，从而限制了历史无关的启发式策略</li><li>评估指标包括：<strong>适应准确性</strong>（预测是否更接近对应真实未来）、<strong>历史胜率</strong>（匹配历史是否产生更低误差）、<strong>归一化响应误差（NRE）</strong>和<strong>多步预测误差</strong></li><li>评估在潜在空间中直接进行，模型参数和目标编码器在评估时均保持冻结</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>四个仿真环境：<strong>TwoRoom</strong>（导航）、<strong>PushT</strong>（推物体）、<strong>Reacher</strong>（DeepMind Control Suite）、<strong>Cube</strong>（OGBench）</li><li>九个任务：Speed、Pusher displacement、Arm mass、Action delay、Contact friction、Motion damping、Gripper carry rule、Door traversability、Portal exit</li><li>每个配对任务提供最多 <strong>32,768</strong> 个训练对，每个评估集包含 <strong>256</strong> 个平衡反事实对</li><li>评估的三种模型：<strong>LeWM</strong>、<strong>PLDM</strong>、<strong>DINO-WM</strong>，历史长度从3到7帧不等</li><li>训练方案包括 Original、Mixed、Original→Mixed (Joint) 和 Original→Mixed (Frozen Encoder)</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准为 ContextWorld Test 分集，涵盖未见轨迹和未见动力学条件</li><li><strong>Original 训练方案下</strong>，三种模型在大多数任务上的适应准确性接近50%（随机水平），几乎不利用交互历史</li><li><strong>Mixed 训练方案</strong>显著提升部分任务的适应能力，如 LeWM 在 Speed 任务上达到 <strong>98.19%</strong> 准确率，PLDM 在 Action delay 上达到 <strong>100%</strong></li><li><strong>Frozen Encoder 方案</strong>（从 Original 继续训练）在某些任务上表现更优，如 PLDM 在 Pusher displacement 上达到 <strong>98.63%</strong></li><li>部分任务（如 Contact friction、Motion damping）即使使用多动力学训练，适应效果仍然有限</li><li>关键发现：训练损失下降与上下文动力学适应能力之间存在脱节，即使训练分布上的预测损失降低，模型仍可能无法利用历史信息</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

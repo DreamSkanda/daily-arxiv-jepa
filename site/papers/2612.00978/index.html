@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出了 Kairos 3.2，一个以可引导性为核心的基础世界-动作模型，旨在将通用智能体的推理规划能力转化为可靠的物理任务执行能力。 解决的关键问题是：大规模具身预训练虽然让模型获得了物理能力，但这些能力无法被智能体可靠调用（即缺乏“可引导性”），面临理解侧粗粒度监督不足和执行侧动作标注缺失及异构具身体差异的挑战。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents</h1>
             <div class="detail-meta">2026-12-01 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.00978" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.00978" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.00978</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出了 Kairos 3.2，一个以可引导性为核心的基础世界-动作模型，旨在将通用智能体的推理规划能力转化为可靠的物理任务执行能力。 解决的关键问题是：大规模具身预训练虽然让模型获得了物理能力，但这些能力无法被智能体可靠调用（即缺乏“可引导性”），面临理解侧粗粒度监督不足和执行侧动作标注缺失及异构具身体差异的挑战。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Kairos Team（论文中未详细列出各作者具体所属机构，但代码样式暗示可能与上海交通大学有关联）</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出了 Kairos 3.2，一个以可引导性为核心的基础世界-动作模型，旨在将通用智能体的推理规划能力转化为可靠的物理任务执行能力。</p>
+  <ul class="reading-intro-points"><li>论文提出了 Kairos 3.2，一个以可引导性为核心的基础世界-动作模型，旨在将通用智能体的推理规划能力转化为可靠的物理任务执行能力。</li><li>解决的关键问题是：大规模具身预训练虽然让模型获得了物理能力，但这些能力无法被智能体可靠调用（即缺乏“可引导性”），面临理解侧粗粒度监督不足和执行侧动作标注缺失及异构具身体差异的挑战。</li><li>提出以可引导性为中心的世界-动作预训练范式，将自我中心视频预训练成功扩展至 200K hours。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Kairos Team</strong>（论文中未详细列出各作者具体所属机构，但代码样式暗示可能与<strong>上海交通大学</strong>有关联）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>Kairos 3.2</strong>，一个以可引导性为核心的基础世界-动作模型，旨在将通用智能体的推理规划能力转化为可靠的物理任务执行能力。</li><li>解决的关键问题是：大规模具身预训练虽然让模型获得了物理能力，但这些能力无法被智能体可靠调用（即缺乏“可引导性”），面临理解侧粗粒度监督不足和执行侧动作标注缺失及异构具身体差异的挑战。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出<strong>以可引导性为中心的世界-动作预训练范式</strong>，将自我中心视频预训练成功扩展至 <strong>200K hours</strong>。</li><li>构建<strong>分层指令树</strong>，为原子动作、子任务和长视野目标提供多时间粒度的结构化监督，并提取 <strong>32D latent actions</strong> 和 <strong>256D OmniUAS actions</strong> 实现双重动作监督。</li><li>提出 <strong>Latent2Real</strong> 架构，采用嵌套 MoT-in-MoT 设计，结合单步未来视频预测和潜在-物理动作协同去噪，实现跨具身体物理控制的能力转移。</li><li>开发<strong>动作条件世界模型</strong>，预测执行的成功或失败物理后果，支持基于世界模型反馈的自我演化执行和动作选择，且无需更新基础策略权重。</li><li>在多个基准和真实机器人测试中取得<strong>SOTA结果</strong>，证明了大规模可引导性预训练的有效性。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>指令树构建</strong>：使用 V-JEPA 2 提取视觉特征并通过 Ward 层次聚类将视频分段，通过自适应修剪保留不同时间跨度的语义完整行为，结合节点变异技术沿动作细节、语义抽象和对象引用三个维度扩展指令表达。</li><li><strong>双重动作监督</strong>：使用冻结的 <strong>CD-LAM</strong> 模型提取 32 维潜在动作捕捉视觉运动先验；引入 <strong>OmniUAS</strong>（256维统一动作空间），通过物理语义布局和有效性掩码统一人形与机器人的异构动作表征。</li><li><strong>Latent2Real 架构</strong>：将 Action DiT 升级为 Latent2Real Action DiT，潜在与物理动作流共享对齐层（注意力与调制层）但保留独立的 FFN 与投影头，支持协同去噪和单次前向传播的未来视频预测。</li><li><strong>自我演化执行</strong>：通过监督和强化微调训练动作条件世界模型，预测候选动作的未来视觉结果，并利用冻结的任务完成评估器进行评估和动作选择，实现推理时的闭环自我修正。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>预训练数据：扩展至 <strong>200K hours</strong> 的自我中心人类视频数据。</li><li>评估基准：<strong>LIBERO</strong>, <strong>LIBERO-Plus</strong>, <strong>RoboTwin 2.0</strong>, <strong>RoboCasa50</strong>, <strong>WorldFailBench</strong>, <strong>PAI-Bench-G</strong>。</li><li>动作空间：<strong>32D 潜在动作空间</strong> 与 <strong>256D OmniUAS 真实动作空间</strong>。</li><li>硬件资源：边缘推理在 <strong>NVIDIA Jetson AGX Thor</strong> 上进行，单次调用延迟约 <strong>161.97 ms</strong>。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li><strong>数据规模效应</strong>：预训练从 50K 扩展到 200K 小时，真实机器人少样本成功率从 <strong>46.4%</strong> 提升至 <strong>75.0%</strong>（纯真实数据基线仅达 50.0%）；顺序子任务成功率从 <strong>46.7%</strong> 提升至 <strong>63.3%</strong>。</li><li><strong>基准测试结果</strong>：作为共享检查点通用模型，在 <strong>LIBERO-Plus</strong> 达到 <strong>96.5%</strong>，<strong>RoboTwin 2.0</strong> 达到 <strong>90.6%</strong>（引入世界模型动作选择后提升至 <strong>91.3%</strong>），<strong>RoboCasa50</strong> 达到 <strong>84.2%</strong>，超越了此前的通用模型并媲美或超越特定基准的专家模型。</li><li><strong>视频生成与预测</strong>：在 <strong>PAI-Bench-G</strong> 上达到 <strong>94.07</strong> (Domain/VQA) 和 <strong>85.54</strong> (Overall)；在 <strong>WorldFailBench</strong> 的六项失败预测指标上均排名第一。</li><li><strong>消融实验</strong>：证实指令树监督、单步未来视频预测、潜在-真实协同去噪及 Dual-FFN Action DiT 结构均对执行性能有显著正向贡献。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>
