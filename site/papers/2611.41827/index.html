@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Reciprocal World Models: Mutual Refinement of Planning and Imagination - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出 Reciprocal World Model (RecWM)，解决传统世界模型中&quot;动作先生成、视觉预测后展开&quot;导致动作无法被新生成的视觉证据修正的问题 核心思想是让规划（动作生成）和想象（视觉预测）在同一个 rollout 步骤内相互精化：动作为视觉预测提供条件，视觉证据反过来可以质疑和修正已提交的动作 通过掩码离散扩散模型联合生成推理、动作和观测，并在推理时引入互惠解码（RecD）机制实现动作检查和想象检查" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Reciprocal World Models: Mutual Refinement of Planning and Imagination</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.41827" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.41827" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.41827</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出 Reciprocal World Model (RecWM)，解决传统世界模型中&quot;动作先生成、视觉预测后展开&quot;导致动作无法被新生成的视觉证据修正的问题 核心思想是让规划（动作生成）和想象（视觉预测）在同一个 rollout 步骤内相互精化：动作为视觉预测提供条件，视觉证据反过来可以质疑和修正已提交的动作 通过掩码离散扩散模型联合生成推理、动作和观测，并在推理时引入互惠解码（RecD）机制实现动作检查和想象检查</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">7 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">University of Washington（主要作者单位，包括 Yifei Dong、Fengy…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出 Reciprocal World Model (RecWM)，解决传统世界模型中&quot;动作先生成、视觉预测后展开&quot;导致动作无法被新生成的视觉证据修正的问题</p>
+  <ul class="reading-intro-points"><li>论文提出 Reciprocal World Model (RecWM)，解决传统世界模型中&quot;动作先生成、视觉预测后展开&quot;导致动作无法被新生成的视觉证据修正的问题</li><li>核心思想是让规划（动作生成）和想象（视觉预测）在同一个 rollout 步骤内相互精化：动作为视觉预测提供条件，视觉证据反过来可以质疑和修正已提交的动作</li><li>通过掩码离散扩散模型联合生成推理、动作和观测，并在推理时引入互惠解码（RecD）机制实现动作检查和想象检查</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>University of Washington</strong>（主要作者单位，包括 Yifei Dong、Fengyi Wu、Yetong Sha、Lingdong Kong、Wei Chow、Karen Leung、Zhi-Qi Cheng）</li><li><strong>Microsoft Research</strong>（作者 Qi Dai）</li><li><strong>Georgia Institute of Technology</strong>（作者 Jiachen Li）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出 <strong>Reciprocal World Model (RecWM)</strong>，解决传统世界模型中"动作先生成、视觉预测后展开"导致动作无法被新生成的视觉证据修正的问题</li><li>核心思想是让规划（动作生成）和想象（视觉预测）在同一个 rollout 步骤内相互精化：动作为视觉预测提供条件，视觉证据反过来可以质疑和修正已提交的动作</li><li>通过掩码离散扩散模型联合生成推理、动作和观测，并在推理时引入互惠解码（RecD）机制实现动作检查和想象检查</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>Reciprocal World Model (RecWM)</strong> 框架，首次在单一 rollout 步骤内实现动作与想象视觉结果的互惠精化</li><li>设计<strong>两阶段训练方案</strong>：Stage 1 学习正向观测预测（forward mode）和反向动作推断（reverse mode），Stage 2 学习联合生成，为互惠检查奠定能力基础</li><li>提出 <strong>Reciprocal Decoding (RecD)</strong> 推理机制，通过 action check 和 imagine check 选择性地重新掩码不支持预测的 token 并重新生成</li><li>在游戏和自我中心导航任务上验证了规划、视觉预测和动作-观测一致性的全面提升</li><li>通过消融实验和配对分析量化了方向性训练和互惠检查的各自贡献</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>基于 <strong>Lumina-DiMOO</strong> 多模态掩码扩散模型作为骨干网络，使用统一词汇表将文本、动作和图像 token 统一表示</li><li>图像使用 <strong>aMUSEd-VQ tokenizer</strong> 编码，文本使用 <strong>BPE tokenizer</strong> 编码，游戏动作用专用 token 表示</li><li>序列布局包含上下文前缀（系统提示、指令、历史观测）和答案区域（推理、动作、下一帧观测），推理包含 SCENE、PROGRESS、NEXT STEP、PREDICTION 四个槽位</li><li><strong>两阶段训练</strong>：Stage 1 的 forward mode 保持动作可见（ρ_act=0），使用非对称掩码（ρ_txt=βρ, ρ_img=ρ）学习动作条件下的观测预测；reverse mode 完全掩码动作（ρ_act=1），从视觉证据推断动作；Stage 2 在 Stage 1 权重基础上进行联合生成训练</li><li><strong>Reciprocal Decoding</strong>：在去噪过程中，推理 token 按线性调度逐步揭示，动作在置信度达到阈值 τ_c 时提交，图像 token 按余弦调度生成；在 D/2 和 3D/4 步触发 action check（掩码动作并计算置信度分数 q_a，低于阈值 τ_a 则保持掩码重新生成）和 imagine check（掩码图像 token 并计算分数 q_i，低于阈值 τ_o 的 token 重新生成）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用三个网格游戏环境：<strong>Maze</strong>、<strong>FrozenLake</strong>、<strong>MiniBehavior</strong>（全局网格视角和自我中心视角）</li><li>自我中心导航数据集（egocentric navigation）</li><li>骨干模型为 <strong>Lumina-DiMOO</strong>，使用预训练的 <strong>aMUSEd-VQ</strong> 图像分词器</li><li>具体模型参数量和训练资源信息在 HTML 截断部分未完整展示</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估场景：指令引导的世界建模任务，涵盖全局网格游戏、自我中心网格游戏和自我中心导航</li><li>主要评估指标：规划成功率（SR↑）、动作-观测一致性（Cons.↑）、视觉质量（FID↓）、DreamSim（↓）</li><li>关键结果：添加互惠检查后，平均规划成功率从 <strong>70.9%</strong> 提升至 <strong>79.1%</strong>，最终帧 DreamSim 从 <strong>0.155</strong> 降至 <strong>0.130</strong></li><li>配对步骤级分析表明，触发的修正使动作-观测一致性获得净改善</li><li>消融实验验证了方向性训练（forward/reverse mode）和互惠检查（action check/imagine check）各自的贡献</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

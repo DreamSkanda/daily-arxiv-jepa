@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>HoloMotion-2 Technical Report - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出 HoloMotion-2，一个生成式行为基础模型，旨在通过统一的控制接口执行任意命令，涵盖密集运动序列以及空间/时间稀疏的任务指令 解决将欠定、稀疏命令映射到物理上可行的全身运动的难题，该问题具有欠约束和多模态特性 通过两阶段训练（行为克隆+DAgger 和基于可微世界模型的闭环RL），实现单一控制器同时执行密集和稀疏命令，并提升真实世界部署的物理鲁棒性" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">HoloMotion-2 Technical Report</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.41643" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.41643" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.41643</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出 HoloMotion-2，一个生成式行为基础模型，旨在通过统一的控制接口执行任意命令，涵盖密集运动序列以及空间/时间稀疏的任务指令 解决将欠定、稀疏命令映射到物理上可行的全身运动的难题，该问题具有欠约束和多模态特性 通过两阶段训练（行为克隆+DAgger 和基于可微世界模型的闭环RL），实现单一控制器同时执行密集和稀疏命令，并提升真实世界部署的物理鲁棒性</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Horizon Robotics HoloMotion Team</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出 HoloMotion-2，一个生成式行为基础模型，旨在通过统一的控制接口执行任意命令，涵盖密集运动序列以及空间/时间稀疏的任务指令</p>
+  <ul class="reading-intro-points"><li>提出 HoloMotion-2，一个生成式行为基础模型，旨在通过统一的控制接口执行任意命令，涵盖密集运动序列以及空间/时间稀疏的任务指令</li><li>解决将欠定、稀疏命令映射到物理上可行的全身运动的难题，该问题具有欠约束和多模态特性</li><li>通过两阶段训练（行为克隆+DAgger 和基于可微世界模型的闭环RL），实现单一控制器同时执行密集和稀疏命令，并提升真实世界部署的物理鲁棒性</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Horizon Robotics</strong> HoloMotion Team</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出 <strong>HoloMotion-2</strong>，一个生成式行为基础模型，旨在通过统一的控制接口执行任意命令，涵盖密集运动序列以及空间/时间稀疏的任务指令</li><li>解决将欠定、稀疏命令映射到物理上可行的全身运动的难题，该问题具有欠约束和多模态特性</li><li>通过两阶段训练（行为克隆+DAgger 和基于可微世界模型的闭环RL），实现单一控制器同时执行密集和稀疏命令，并提升真实世界部署的物理鲁棒性</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出统一的密集到稀疏控制生成式框架：将 Transformer 稀疏先验与潜在路由 MoE 状态-动作流解码器配对，统一了时空稀疏命令，解决了多模态模糊性</li><li>首次将闭环世界模型 RL 应用于生成式策略：通过学习到的动力学和迭代流求解器直接反向传播多步奖励梯度，将跟踪成功率提升超过 <strong>50%</strong>，确立了生成式策略物理后训练的通用范式</li><li>在多个基准上取得 SOTA 并验证真实世界泛化性：在 <strong>HumanTracker</strong> 和 <strong>MotionChallenge</strong> 等大规模基准上创下新纪录，并在 <strong>Unitree G1</strong> 机器人上验证了跨场景的真实世界鲁棒性</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>第一阶段采用密集到稀疏流蒸馏：通过行为克隆和 DAgger 算法，训练 Transformer 稀疏先验和潜在路由混合专家状态-动作流解码器，将密集跟踪专家知识转化为统一的稀疏命令接口</li><li>第二阶段采用可微世界模型策略优化：利用可微世界模型进行闭环强化学习，直接通过学习到的动力学模型和迭代流求解器反向传播多步奖励梯度，消除样本似然估计</li><li>核心创新在于端到端地将物理梯度无缝传播到生成式运动预测器中，大幅提升了合成轨迹的物理可执行性和闭环稳定性</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>训练数据：整合多个公开动捕和视频重建源的 <strong>SMPL</strong> 格式人类运动数据，包括 <strong>MotionMillion</strong>、<strong>MotionDecode</strong>、<strong>BONES-SEED</strong>、<strong>SnapMoGen</strong>、<strong>AMASS</strong> 等，总计 <strong>1,313,050</strong> 个片段（约 <strong>2,970.80</strong> 小时），并重定向到 <strong>Unitree G1</strong> 形态</li><li>模型规模：稀疏先验使用 N 层（3或6层）Transformer 编码器，输出 64 维潜在空间；MoE 解码器包含 1 个共享专家和从 <strong>1,024</strong> 个路由专家中选择 Top-2</li><li>训练资源：标准 6 层策略的完整训练在 8 张 <strong>NVIDIA RTX 5090</strong> GPU 上耗时 122.4 小时（979 GPU小时），其中行为克隆和 DAgger 耗时 19.1 小时，世界模型 RL 更新耗时 103.2 小时</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：在 <strong>HumanTracker</strong>（2,500个未见动作，测试零样本/OOD泛化）和 <strong>MotionChallenge</strong>（129,561个动作，测试大规模跟踪能力）基准上进行仿真评估，并在 <strong>Unitree G1</strong> 上进行真实世界部署测试</li><li>主要指标：成功率（SR）、关节角度跟踪误差（MPJPE，弧度）、关节抖动以及平均每关键点位置误差（MPKPE，毫米）</li><li>关键结果：在 <strong>HumanTracker</strong> 上达到 <strong>90.04%</strong> 的总体成功率（比 <strong>SONIC</strong> 高 3.23pp）和 <strong>0.0580 rad</strong> 的最低 MPJPE；在 <strong>MotionChallenge</strong> 上取得所有局部和全局 MPKPE 指标的最低误差（如 XY 误差 <strong>19.66mm</strong>，比 HEFT PMG 低 28.3%），同时保持 <strong>99.27%</strong> 的总体成功率</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

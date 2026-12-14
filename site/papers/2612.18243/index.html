@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models - JEPA / 世界模型 每日论文卡</title>
+    <meta name="description" content="论文提出 Future Context Planning (FCP) 框架，通过预测未来上下文来生成与后续任务进展一致的局部可执行子目标，解决长时程视觉规划中模型误差累积和远期目标引导不足的问题 核心思想是未来状态和近期子目标在视觉规划中起互补作用：子目标指定下一个状态，预测的未来状态提供候选延续，引导子目标生成考虑后续任务进展 该方法在冻结的潜在世界模型上进行闭环规划，将长期上下文与短时程动作规划显式连接" />
+    
+    <script>
+      (function() {
+        try {
+          var themePreference = window.localStorage.getItem('color-theme') || 'system';
+          var systemUsesDarkTheme = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolvedTheme = themePreference === 'system'
+            ? (systemUsesDarkTheme ? 'dark' : 'light')
+            : themePreference;
+          document.documentElement.dataset.theme = resolvedTheme;
+          document.documentElement.dataset.themePreference = themePreference;
+          document.documentElement.style.colorScheme = resolvedTheme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+          document.documentElement.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EJ%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../assets/style.css" />
+  </head>
+  <body class="detail-page" data-paper-id="2612.18243">
+    <div class="page-noise"></div>
+    <div class="page-blur page-blur-a"></div>
+    <div class="page-blur page-blur-b"></div>
+
+    <header class="header detail-page-header">
+      <div class="container">
+        <div class="detail-page-topbar">
+          <a class="back-link" href="../../index.html">返回列表</a>
+          <div class="detail-topbar-actions">
+            <span class="detail-site-name">JEPA / 世界模型 每日论文卡</span>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="当前主题：设备，点击切换主题" title="当前主题：设备">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+  <span class="theme-toggle-label" data-theme-toggle-label>设备</span>
+</button>
+          </div>
+        </div>
+
+        <div class="detail-hero-grid">
+          <div class="detail-hero-cover"><figure class="paper-figure-card paper-figure-card-detail">
+  <img class="paper-figure-image" src="https://raw.githubusercontent.com/DreamSkanda/daily-arxiv-jepa/master/site/assets/paper-images/2612.18243.webp" alt="Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models" loading="lazy" onclick="window.openPaperFigureImage && window.openPaperFigureImage(this)" />
+  <figcaption class="paper-figure-caption">论文提出 Future Context Planning (FCP) 框架，通过预测未来上下文来生成与后续任务进展一致的局部可执行子目标，解决长时程视觉规划中模型误差累积和远期目标引导不足的问题</figcaption>
+</figure></div>
+          <div class="detail-hero-copy">
+            <p class="eyebrow">论文详情</p>
+            <h1 class="detail-page-title">Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models</h1>
+            <div class="detail-meta">2026-12-11 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.18243" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.18243" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.18243</span></div>
+            <p class="detail-summary">论文提出 Future Context Planning (FCP) 框架，通过预测未来上下文来生成与后续任务进展一致的局部可执行子目标，解决长时程视觉规划中模型误差累积和远期目标引导不足的问题 核心思想是未来状态和近期子目标在视觉规划中起互补作用：子目标指定下一个状态，预测的未来状态提供候选延续，引导子目标生成考虑后续任务进展 该方法在冻结的潜在世界模型上进行闭环规划，将长期上下文与短时程动作规划显式连接</p>
+            <div class="detail-micro-meta">
+              <span class="meta-pill">7 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">北京邮电大学（Beijing University of Posts and Telecommunic…</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container detail-layout">
+      <div class="detail-shell">
+        <article id="detail-body" class="reading-flow"><section class="reading-card reading-card-intro">
+  <div class="reading-card-topline">
+    <span class="reading-badge">一眼看懂</span>
+  </div>
+  <p class="reading-intro-hook">论文提出 Future Context Planning (FCP) 框架，通过预测未来上下文来生成与后续任务进展一致的局部可执行子目标，解决长时程视觉规划中模型误差累积和远期目标引导不足的问题</p>
+  <ul class="reading-intro-points"><li>论文提出 Future Context Planning (FCP) 框架，通过预测未来上下文来生成与后续任务进展一致的局部可执行子目标，解决长时程视觉规划中模型误差累积和远期目标引导不足的问题</li><li>核心思想是未来状态和近期子目标在视觉规划中起互补作用：子目标指定下一个状态，预测的未来状态提供候选延续，引导子目标生成考虑后续任务进展</li><li>该方法在冻结的潜在世界模型上进行闭环规划，将长期上下文与短时程动作规划显式连接</li></ul>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>北京邮电大学</strong>（Beijing University of Posts and Telecommunications）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
+    <span class="reading-step-note">论文概述</span>
+  </div>
+  <h2>论文概述</h2>
+  <div class="reading-card-content"><ul><li>论文提出 <strong>Future Context Planning (FCP)</strong> 框架，通过预测未来上下文来生成与后续任务进展一致的局部可执行子目标，解决长时程视觉规划中模型误差累积和远期目标引导不足的问题</li><li>核心思想是未来状态和近期子目标在视觉规划中起互补作用：子目标指定下一个状态，预测的未来状态提供候选延续，引导子目标生成考虑后续任务进展</li><li>该方法在冻结的潜在世界模型上进行闭环规划，将长期上下文与短时程动作规划显式连接</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>Future Context Planning (FCP)</strong> 闭环视觉规划框架，将预测的任务延续信息纳入近期目标选择，通过冻结的潜在世界模型连接长期目标与局部动作规划</li><li>设计分解式的未来生成与子目标求解：<strong>FCG</strong> 先完成未来上下文生成，独立的 <strong>FGSS</strong> 在固定未来上下文条件下生成近期目标</li><li>在 6 个仿真环境和物理 <strong>PushT</strong> 评估中验证了方法有效性，涵盖操作和导航两类任务</li><li>通过预测诊断、结构对比和闭环执行实验，验证了未来上下文的预测效用和分解生成的设计优势</li><li>提供 <strong>FCP-True</strong>（使用真实未来上下文训练）和 <strong>FCP-Generated</strong>（使用生成未来上下文训练）两种变体</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li><strong>Future Context Generator (FCG)</strong>：基于条件流匹配，从高斯噪声积分生成有序的未来潜在状态序列，使用 6 个 Transformer (DiT) blocks，包含节点自注意力、对观测-目标记忆的交叉注意力和前馈网络，所有操作由流时间调制</li><li><strong>Future-Guided Subgoal Solver (FGSS)</strong>：独立的 6-block Transformer，在 FCG 生成的固定未来上下文条件下生成近期子目标，通过节点注意力和未来特征注入（blocks 5 和 6）两条路径引入未来信息</li><li>两阶段训练：先训练 FCG 再冻结，然后训练 FGSS，均使用条件流匹配在绝对潜在坐标中进行速度回归</li><li>闭环规划：冻结的世界模型结合 <strong>CEM</strong>（交叉熵方法）进行动作搜索，执行动作后更新观测并重新生成未来上下文和子目标</li><li>两个模块均使用 <strong>AdamW</strong> 优化器，采用显式 Euler 积分步骤</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li><strong>PushT</strong> 和 <strong>OGBench Cube</strong>：使用 <strong>LeWM</strong> 数据集</li><li><strong>LIBERO Scene2</strong> 和 <strong>Caddy</strong>：使用 <strong>SAGE</strong> 收集的数据</li><li><strong>AntMaze D3</strong> 和 <strong>FourRoom</strong>：使用 <strong>H-JEPA</strong> 数据集</li><li>物理 <strong>PushT</strong> 评估：50 次真实物理试验</li><li>模型规模：FCG 和 FGSS 各使用 6 个 Transformer blocks，隐藏宽度 512，结构消融中参数量差异不超过 <strong>3.52%</strong></li><li>动作先验：冻结 <strong>Transformer-GMM</strong>，3 层、8 个注意力头、8 个高斯分量</li><li>默认配置：子目标偏移 Δ=10，3 个未来节点，每个流 8 个 Euler 步骤，每次重规划 8 个完整采样（M=8）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：6 个仿真环境（<strong>PushT</strong>、<strong>Cube</strong>、<strong>Scene2</strong>、<strong>Caddy</strong>、<strong>AntMaze D3</strong>、<strong>FourRoom</strong>）+ 物理评估</li><li>主要指标：任务成功率（%），并评估不同目标偏移 H∈{25,50,75,100,125,150} 下的表现</li><li><strong>PushT 全任务</strong>：<strong>FCP-True</strong> 达到 <strong>86.82%</strong>，超过最强基线 <strong>CoGHP</strong>（68.18%）18.64 个百分点</li><li><strong>Scene2</strong>：<strong>FCP-Generated</strong> 达到 <strong>70.67%</strong>，超过 <strong>SAGE</strong>（48.67%）22 个百分点</li><li><strong>FourRoom H=100</strong>：<strong>FCP-True</strong> 达到 <strong>100%</strong>，<strong>H-JEPA</strong> 仅 <strong>26%</strong></li><li><strong>AntMaze D3</strong>：<strong>FCP-True</strong> 达到 <strong>97.33%</strong>，<strong>H-JEPA</strong> 为 <strong>70.00%</strong></li><li>在更远目标（H=150）下，<strong>FCP</strong> 在 <strong>PushT</strong> 上达到 <strong>84.67%</strong>，<strong>SAGE</strong> 为 <strong>62.00%</strong></li><li>物理评估：<strong>FCP</strong> 完成 <strong>39/50</strong> 次 <strong>PushT</strong> 试验（<strong>78%</strong>）</li><li>预测效用分析：<strong>FCG</strong> 生成的未来特征在 <strong>PushT</strong> 上将 MSE 降低 <strong>11.81%</strong>，在 <strong>FourRoom</strong> 上降低 <strong>13.81%</strong></li><li>分解生成消融：从 <strong>Subgoal-Only</strong>（54.32%）到 <strong>Joint</strong>（80.23%）再到 <strong>FCP-True</strong>（86.82%），验证分解设计的有效性</li></ul></div>
+</section></article>
+        <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
+          <p class="detail-toc-title">阅读目录</p>
+          <nav id="detail-toc-nav" class="detail-toc-nav"></nav>
+        </aside>
+      </div>
+      <nav class="paper-nav"><a class="paper-nav-link paper-nav-prev" href="../../papers/2612.18259/"><span class="paper-nav-label">← 上一篇</span><span class="paper-nav-title">ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics</span></a>
+      <a class="paper-nav-link paper-nav-next" href="../../papers/2612.18226/"><span class="paper-nav-label">下一篇 →</span><span class="paper-nav-title">CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</span></a></nav>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>内容来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a>，阅读卡片由静态站点生成器构建。</p>
+      </div>
+    </footer>
+
+    <script src="../../assets/theme.js"></script>
+    <script src="../../assets/media.js"></script>
+    <script src="../../assets/analytics.js"></script>
+    <script src="../../assets/paper.js"></script>
+  </body>
+</html>

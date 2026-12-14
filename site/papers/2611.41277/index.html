@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出了 Ref-Renderer，一种外观感知的视频世界渲染器，将时变结构代理统一为“几何流”并耦合独立的缓存外观资产库。 解决了当相机探索初始视角之外的未知区域时，纯几何代理无法指定新出现物体外观的问题，特别是在多个同类实例之间。 通过单帧原生 3D RoPE 空间绑定和独立资产库，避免了逐帧图像扭曲，使外观令牌数量与视频时长无关。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.41277" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.41277" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.41277</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出了 Ref-Renderer，一种外观感知的视频世界渲染器，将时变结构代理统一为“几何流”并耦合独立的缓存外观资产库。 解决了当相机探索初始视角之外的未知区域时，纯几何代理无法指定新出现物体外观的问题，特别是在多个同类实例之间。 通过单帧原生 3D RoPE 空间绑定和独立资产库，避免了逐帧图像扭曲，使外观令牌数量与视频时长无关。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">香港科技大学</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出了 Ref-Renderer，一种外观感知的视频世界渲染器，将时变结构代理统一为“几何流”并耦合独立的缓存外观资产库。</p>
+  <ul class="reading-intro-points"><li>论文提出了 Ref-Renderer，一种外观感知的视频世界渲染器，将时变结构代理统一为“几何流”并耦合独立的缓存外观资产库。</li><li>解决了当相机探索初始视角之外的未知区域时，纯几何代理无法指定新出现物体外观的问题，特别是在多个同类实例之间。</li><li>通过单帧原生 3D RoPE 空间绑定和独立资产库，避免了逐帧图像扭曲，使外观令牌数量与视频时长无关。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>香港科技大学</strong></li><li><strong>腾讯</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>Ref-Renderer</strong>，一种外观感知的视频世界渲染器，将时变结构代理统一为“几何流”并耦合独立的缓存外观资产库。</li><li>解决了当相机探索初始视角之外的未知区域时，纯几何代理无法指定新出现物体外观的问题，特别是在多个同类实例之间。</li><li>通过单帧原生 3D RoPE 空间绑定和独立资产库，避免了逐帧图像扭曲，使外观令牌数量与视频时长无关。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li><strong>外观感知的世界渲染</strong>：将可控世界渲染解耦为连续几何流和轨迹无关的资产库，解决多实例身份和视野外物体出现的问题。</li><li><strong>单帧原生 RoPE 交接</strong>：在原生 3D RoPE 空间中通过单一锚点帧绑定缓存资产潜变量，无需逐帧扭曲或辅助注意力模块，支持免训练的弹性潜变量读出。</li><li><strong>可扩展的数据构建与评估</strong>：构建自动化流程从真实视频中提取对齐的代理流、筛选资产和锚点，在匹配密集逐帧画布保真度的同时将外观令牌减少 38 倍。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>场景输入包括文本提示、首帧、无纹理几何流以及资产库（包含参考图、锚点帧和 2D 框）。</li><li>每个 <strong>参考图像</strong> 由 VAE 编码一次为缓存空间潜变量，不依赖相机轨迹和视频时长。</li><li>通过仿射映射将参考图的归一化坐标转换为目标实例在 <strong>MiniMax-H3</strong> 主干网络的原生 3D RoPE 坐标空间中的位置。</li><li>资产令牌、几何流、首帧和噪声目标令牌通过未修改的联合自注意力机制交互，沿几何流传播身份。</li><li>利用连续坐标绑定，支持 <strong>弹性潜变量读出</strong>，允许推理时自适应降低资产的空间分辨率以控制 Token 预算。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>训练数据从 <strong>RealEstate10K</strong> 和 <strong>Sekai</strong> 数据集中策展，产生 42,482 个训练片段（166,052 个参考），涉及 3,535 个源视频。</li><li>评估在 266 个真实视频片段上进行（151 个来自 <strong>RealEstate10K</strong>，115 个来自 <strong>Sekai</strong>），包含 358 个在首帧后进入视野的参考条目。</li><li>模型基于预训练视频扩散 Transformer <strong>MiniMax-H3</strong>，生成 107 帧且分辨率为 1344×768 的视频。</li><li>论文未明确说明训练所使用的具体 GPU/TPU 等计算资源数量。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>主要基线包括 <strong>Lyra2</strong>、<strong>Cosmos3-Nano</strong>、<strong>DreamVideo-Omni</strong> 和 <strong>H3 base</strong>。</li><li>评估指标包括外观保真度（<strong>Ref-DINO</strong> Tracked/Fixed、覆盖率）、相机控制（旋转误差、归一化平移误差 nMTE）和视频质量（<strong>VBench</strong> 指标）。</li><li>Ref-Renderer 在外观保真度上达到 Ref-DINO-Tracked <strong>0.759</strong>，覆盖率 <strong>96.9%</strong>，匹配密集逐帧画布基线（0.765），但外观令牌减少了 38 倍（平均 852 vs 32,256）。</li><li>在仅使用粗糙几何流的情况下，实现 <strong>1.173°</strong> 旋转误差和 <strong>1.908%</strong> 的平移 nMTE，性能与带有显式相机控制的生成方法具有竞争力。</li><li>在 VBench 指标上取得最高的主体一致性（<strong>89.68</strong>）、背景一致性（<strong>92.73</strong>）、时序闪烁（<strong>95.70</strong>）和美学质量（<strong>53.68</strong>），并在 107 帧视频生成中获得约 2 倍的加速。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

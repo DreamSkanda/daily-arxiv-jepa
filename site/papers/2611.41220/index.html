@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出 EO-JEPA，一种基于天气条件的潜在世界模型，用于地球观测的长期地表动态预测 核心思想是将地表表示为潜在状态，将气象数据作为外部条件信号，所有预测在潜在空间中演化，仅在输出阶段解码为像素 解决的问题是：像素空间模型在长期自回归预测中容易漂移至季节性模式，且将模型容量浪费在不可预测的视觉变化（如云、大气噪声）上，导致在干旱和极端高温事件期间预测能力严重不足" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.41220" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.41220" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.41220</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出 EO-JEPA，一种基于天气条件的潜在世界模型，用于地球观测的长期地表动态预测 核心思想是将地表表示为潜在状态，将气象数据作为外部条件信号，所有预测在潜在空间中演化，仅在输出阶段解码为像素 解决的问题是：像素空间模型在长期自回归预测中容易漂移至季节性模式，且将模型容量浪费在不可预测的视觉变化（如云、大气噪声）上，导致在干旱和极端高温事件期间预测能力严重不足</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">7 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Mohamed bin Zayed University of Artificial Intellig…</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出 EO-JEPA，一种基于天气条件的潜在世界模型，用于地球观测的长期地表动态预测</p>
+  <ul class="reading-intro-points"><li>论文提出 EO-JEPA，一种基于天气条件的潜在世界模型，用于地球观测的长期地表动态预测</li><li>核心思想是将地表表示为潜在状态，将气象数据作为外部条件信号，所有预测在潜在空间中演化，仅在输出阶段解码为像素</li><li>解决的问题是：像素空间模型在长期自回归预测中容易漂移至季节性模式，且将模型容量浪费在不可预测的视觉变化（如云、大气噪声）上，导致在干旱和极端高温事件期间预测能力严重不足</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</strong></li><li><strong>Massachusetts Institute of Technology (MIT)</strong></li><li><strong>IBM</strong></li><li><strong>Linköping University</strong></li><li><strong>Australian National University</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出 <strong>EO-JEPA</strong>，一种基于天气条件的潜在世界模型，用于地球观测的长期地表动态预测</li><li>核心思想是将地表表示为潜在状态，将气象数据作为外部条件信号，所有预测在潜在空间中演化，仅在输出阶段解码为像素</li><li>解决的问题是：像素空间模型在长期自回归预测中容易漂移至季节性模式，且将模型容量浪费在不可预测的视觉变化（如云、大气噪声）上，导致在干旱和极端高温事件期间预测能力严重不足</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>EO-JEPA</strong>，结合冻结的语义编码器（<strong>DOFA</strong>）和可解码编码器（<strong>EO-VAE</strong>），在潜在空间中执行自回归推演，将图像解码推迟到最终输出，避免像素空间误差传播</li><li>在极端事件和长期预测基准上取得最优性能，<strong>ENS</strong> 分别在 200 天和 700 天 <strong>EarthNet2021</strong> 赛道上提升 <strong>0.8</strong> 和 <strong>4.4</strong> 分</li><li>评估了天气响应保真度，将预测与观测的年间植被差异相关性（<strong>PDC</strong>）相对于 <strong>EO-WM</strong> 提升约 <strong>2 倍</strong></li><li>通过天气输入控制实验证明，传统精度指标可能掩盖天气响应保真度的显著损失</li><li>确立了潜在状态推演作为像素空间自回归的实用替代方案，适用于数百天的长期地表动态预测</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>使用两个冻结的预训练编码器提取互补的潜在表示：<strong>DOFA</strong>（ViT-B/16）提供语义流，<strong>EO-VAE</strong> 提供可解码流</li><li>将 <strong>ERA5-Land</strong> 气象数据编码为"动作"信号，通过因果时间卷积捕获累积和滞后效应，每个动作汇总其时间窗口内的天气特征</li><li><strong>Block-Causal Predictor</strong>（25M 参数）基于 <strong>V-JEPA 2-AC</strong> 架构，在交错的上下文、动作和状态 token 上执行块因果注意力</li><li>训练策略结合教师强制和推演训练（rollout training），采用 2→3→4 的课程式训练，使模型暴露于自身预测误差</li><li>损失函数在表示空间中计算（掩码 ℓ1 损失），而非像素空间，两个流等权加权</li><li>长期推理采用<strong>分块推演</strong>（chunked rollout），每个 100 天块从前一块的最后预测状态初始化</li><li>使用 <strong>Tessera</strong> 嵌入作为前一年地表先验上下文，条件 dropout（概率 0.15）使每个输入可独立移除以进行控制实验</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li><strong>EarthNet2021</strong> 数据集（包含 Extreme Summer 赛道和 Seasonal 赛道）</li><li><strong>Sentinel-2</strong> 卫星多光谱影像（B 个光谱波段，每 5 天采集一次）</li><li><strong>ERA5-Land</strong> 气象再分析数据（15 个日变量，40×40 网格，含天气和 4 层土壤湿度）</li><li><strong>Tessera</strong> 嵌入（128 维，汇总一整年 Sentinel-1/2 观测）</li><li>预测器模型规模为 <strong>25M 参数</strong></li><li>训练在 150 天窗口上进行（5 个上下文步骤 + 10 个预测步骤）</li><li>长期预测覆盖 <strong>200 天</strong>和 <strong>700 天</strong>轨道</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准包括 <strong>EarthNet2021</strong> 长期轨道（Extreme 200 天、Seasonal 700 天）以及 <strong>Extreme Summer</strong> 和 <strong>Seasonal</strong> 基准</li><li>主要评估指标：<strong>ENS</strong>（EarthNetScore）、<strong>MAD</strong>、<strong>OLS</strong>、<strong>EMD</strong>、<strong>SSIM</strong>、<strong>P-MAE</strong>、<strong>N-MAE</strong>、<strong>TN-MAE</strong>（谷值 NDVI 误差）、<strong>DAE</strong>（振幅误差）、<strong>DRR</strong>、<strong>DHR</strong>（方向命中率）、<strong>PDC</strong>（配对差异相关性）</li><li><strong>EO-JEPA</strong> 在 Extreme Summer 上取得最高 ENS（<strong>0.272</strong>），在 200 天和 700 天轨道上分别达到 <strong>0.282</strong> 和 <strong>0.263</strong>，均为学习模型中最优</li><li>相比最强学习基线，ENS 分别提升 <strong>1.7</strong>（Extreme Summer）、<strong>0.8</strong>（200 天）和 <strong>4.4</strong>（700 天）分</li><li>在 Seasonal 基准上 <strong>PDC</strong> 达到 <strong>0.594</strong>，约为 <strong>EO-WM</strong> 的两倍，<strong>DHR</strong> 达到 <strong>0.756</strong></li><li>在 700 天轨道上缩小了最优已发表学习模型与持续性基线之间 <strong>4.9</strong> 分差距的大部分</li><li>消融实验验证了语义表示、推演训练、时空混合和初始化等组件的有效性</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出了 GOLeWM (Global and Object-centric LeWorldModel)，一个从像素中联合学习对象中心表示和动作条件动力学的端到端世界模型 该模型无需图像重建或预训练，通过共享对象编码器结合全局级预测和槽级预测，解决了联合嵌入预测架构 (JEPA) 中对象实体和交互隐式化的问题 证明了无重建的预测框架可以直接从像素中学习到关注相关实体并编码其物理状态的对象中心表示" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.41536" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.41536" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.41536</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出了 GOLeWM (Global and Object-centric LeWorldModel)，一个从像素中联合学习对象中心表示和动作条件动力学的端到端世界模型 该模型无需图像重建或预训练，通过共享对象编码器结合全局级预测和槽级预测，解决了联合嵌入预测架构 (JEPA) 中对象实体和交互隐式化的问题 证明了无重建的预测框架可以直接从像素中学习到关注相关实体并编码其物理状态的对象中心表示</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">AREA Science Park</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出了 GOLeWM (Global and Object-centric LeWorldModel)，一个从像素中联合学习对象中心表示和动作条件动力学的端到端世界模型</p>
+  <ul class="reading-intro-points"><li>论文提出了 GOLeWM (Global and Object-centric LeWorldModel)，一个从像素中联合学习对象中心表示和动作条件动力学的端到端世界模型</li><li>该模型无需图像重建或预训练，通过共享对象编码器结合全局级预测和槽级预测，解决了联合嵌入预测架构 (JEPA) 中对象实体和交互隐式化的问题</li><li>证明了无重建的预测框架可以直接从像素中学习到关注相关实体并编码其物理状态的对象中心表示</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>AREA Science Park</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>GOLeWM</strong> (Global and Object-centric LeWorldModel)，一个从像素中联合学习对象中心表示和动作条件动力学的端到端世界模型</li><li>该模型无需图像重建或预训练，通过共享对象编码器结合全局级预测和槽级预测，解决了联合嵌入预测架构 (JEPA) 中对象实体和交互隐式化的问题</li><li>证明了无重建的预测框架可以直接从像素中学习到关注相关实体并编码其物理状态的对象中心表示</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出了首个无需重建和预训练的端到端对象中心世界模型 <strong>GOLeWM</strong>，联合学习对象表示及其动作条件下的动力学</li><li>设计了双分支预测架构：全局分支聚合槽表示并使用 <strong>SIGReg</strong> 防止坍塌，槽级分支直接在对象空间预测实体演化并支持规划</li><li>引入基于注意力掩码池化视觉特征的内容对比损失，确保相同的槽索引在不同帧和片段中关注相似的视觉内容</li><li>在四个视觉控制基准测试中取得了最高平均成功率，并在物理状态探测实验中验证了槽表示对实体位置和角度的高效编码</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>CNN</strong> 提取视觉特征，通过 <strong>Slot Attention</strong> 将其映射为 K 个对象槽，每帧独立编码</li><li>全局聚合器使用 Transformer 聚合槽表示，全局预测器（因果 Transformer）结合动作嵌入预测下一帧的全局嵌入，并通过 <strong>SIGReg</strong> 鼓励各向同性高斯分布</li><li>槽级预测器受 <strong>OCVP-Seq</strong> 启发，将对象交互和时间动态分解为两个连续的注意力块，采用残差连接预测下一帧槽集，使用方差归一化的相对均方误差作为损失</li><li>引入基于注意力掩码池化特征的 <strong>InfoNCE</strong> 对比损失，使槽在帧间和片段间保持一致的视觉角色</li><li>规划阶段使用 <strong>交叉熵方法 (CEM)</strong> 优化动作序列，最小化预测终端槽状态与目标槽状态之间的 Frobenius 范数距离</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用 <strong>LeWM 基准</strong>中的四个连续控制任务：<strong>Two-Room</strong>、<strong>Reacher</strong>、<strong>PushT</strong> 和 <strong>OGBench-Cube</strong></li><li>模型规模：全局嵌入维度 192，槽维度 128；槽数量根据任务不同设置为 2（Two-Room, Reacher）或 4（PushT, OGBench-Cube）</li><li>训练资源：未在正文中明确提及具体硬件资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：四个视觉控制环境，每个环境训练 3 个独立模型，每个模型评估 300 个 episode</li><li>主要评估指标：规划成功率 (%) 和线性探测物理状态（位置、角度）的皮尔逊相关系数</li><li>关键实验结果：<strong>GOLeWM</strong> 达到了 <strong>92.9%</strong> 的平均规划成功率，超过了 <strong>LeWorldModel</strong> (<strong>79.8%</strong>)、<strong>Sub-JEPA</strong> (<strong>86.1%</strong>) 和 <strong>DINO-WM</strong> (<strong>84.8%</strong>)</li><li>在 PushT 任务中，槽级规划比全局规划提升了 9.8 个百分点；线性探测显示串联槽在智能体和方块位置预测上取得最高相关性，且大部分方差集中在跟踪移动物体的槽上</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

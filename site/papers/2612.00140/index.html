@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>World Turing Machine: Learning Read-Write Memory for 3D Worlds - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出了 World Turing Machine (WTM)，一种通过学习的读-写计算机制来处理3D世界中空间世界建模问题的神经架构。 旨在解决如何跨视角收集证据并将其保持在持久状态中以进行未观测视角预测的挑战，特别是在组织和访问随时间累积的信息方面。 在 ScanNet 和 ViewSuite 基准上验证，WTM在特征预测和空间决策任务中显著优于现有基线，且无需特定任务的策略训练。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">World Turing Machine: Learning Read-Write Memory for 3D Worlds</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.00140" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.00140" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2612.00140</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出了 World Turing Machine (WTM)，一种通过学习的读-写计算机制来处理3D世界中空间世界建模问题的神经架构。 旨在解决如何跨视角收集证据并将其保持在持久状态中以进行未观测视角预测的挑战，特别是在组织和访问随时间累积的信息方面。 在 ScanNet 和 ViewSuite 基准上验证，WTM在特征预测和空间决策任务中显著优于现有基线，且无需特定任务的策略训练。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">5 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">University of Chinese Academy of Sciences</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出了 World Turing Machine (WTM)，一种通过学习的读-写计算机制来处理3D世界中空间世界建模问题的神经架构。</p>
+  <ul class="reading-intro-points"><li>提出了 World Turing Machine (WTM)，一种通过学习的读-写计算机制来处理3D世界中空间世界建模问题的神经架构。</li><li>旨在解决如何跨视角收集证据并将其保持在持久状态中以进行未观测视角预测的挑战，特别是在组织和访问随时间累积的信息方面。</li><li>在 ScanNet 和 ViewSuite 基准上验证，WTM在特征预测和空间决策任务中显著优于现有基线，且无需特定任务的策略训练。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>University of Chinese Academy of Sciences</strong></li><li><strong>Westlake University</strong>（通讯作者所属机构）</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出了 <strong>World Turing Machine (WTM)</strong>，一种通过学习的读-写计算机制来处理3D世界中空间世界建模问题的神经架构。</li><li>旨在解决如何跨视角收集证据并将其保持在持久状态中以进行未观测视角预测的挑战，特别是在组织和访问随时间累积的信息方面。</li><li>在 <strong>ScanNet</strong> 和 <strong>ViewSuite</strong> 基准上验证，WTM在特征预测和空间决策任务中显著优于现有基线，且无需特定任务的策略训练。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出了 <strong>WTM</strong> 神经读写架构，通过预测性读取指导残差 Content 纠正和几何 Address 适应来维护持久的世界记忆。</li><li>引入了局部和全局预测目标，在没有内部状态直接监督的情况下训练记忆的获取、保留和预测能力。</li><li>展示了同一个 Reader 可以同时支持前向视图预测和反向视点匹配，通过搜索候选位姿即可实现空间决策，无需额外的定位头或策略训练。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>使用由固定容量的 Address-Content 插槽组成的持久化记忆，Address 初始化为固定正交码，Content 初始化为零。</li><li><strong>Reader</strong> 使用内存交叉注意力机制查询记忆，结合 Address 和 Content 的相似度得分进行归一化，以预测任意查询条件下的视觉特征。</li><li><strong>Writer</strong> 采用预测引导机制，复用 Reader 的访问权重将预测残差路由到 Content 更新中，并使用球面插值更新 Address 方向，以融入几何证据。</li><li>训练目标包括局部监督（邻近视图预测）、全局监督（已访问视图重构和未访问视图外推）以及 Content 更新的正则化。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>ScanNet</strong>、<strong>ARKitScenes</strong>、<strong>ScanNet++</strong>、<strong>ViewSuite</strong></li><li>模型规模：WTM 可训练参数为 <strong>0.12B</strong>，包含冻结的教师编码器和深度估计器在内整个系统约 <strong>0.76B</strong> 参数</li><li>训练资源：推理评估在单个 <strong>A100 GPU</strong> 上进行</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：在 <strong>ScanNet</strong> 测试场景上评估视角特征预测和检索；在 <strong>ViewSuite</strong> (P2V, V2P, IVP) 上评估空间决策能力</li><li>主要评估指标：余弦相似度、Top-1 检索准确率 (R@1)、IVP 成功率</li><li>关键实验结果：在 ScanNet 视图预测中达到 <strong>0.528</strong> 余弦相似度和 <strong>26.91%</strong> R@1，优于 NVS、SfM 等基线</li><li>在 ViewSuite 的 IVP 任务中达到 <strong>56.8%</strong> 成功率，总体任务平均分为 <strong>68.5%</strong>，超越 ViewAgent <strong>+15.9</strong> 个百分点，且计算成本和延迟显著更低</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

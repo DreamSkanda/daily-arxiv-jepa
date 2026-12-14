@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="论文提出了 Terrain-Grounded Imagination (TGI)，一种完全通过学习到的世界模型来训练有感知能力的腿式机器人运动策略的方法。 解决了传统无模型强化学习（如PPO）需要海量模拟器交互的问题，以及世界模型在预测复杂地形感知输入和处理接触不连续性时面临的挑战。 TGI 将地形生成与世界模型学习解耦：世界模型仅学习机器人对已知地形的响应，而接触、感知、奖励和终止状态均通过可微地形几何查询计算，新地形或感知变化仅改变查询方式而无需重新训练世界模型。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.41771" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.41771" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.41771</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">论文提出了 Terrain-Grounded Imagination (TGI)，一种完全通过学习到的世界模型来训练有感知能力的腿式机器人运动策略的方法。 解决了传统无模型强化学习（如PPO）需要海量模拟器交互的问题，以及世界模型在预测复杂地形感知输入和处理接触不连续性时面临的挑战。 TGI 将地形生成与世界模型学习解耦：世界模型仅学习机器人对已知地形的响应，而接触、感知、奖励和终止状态均通过可微地形几何查询计算，新地形或感知变化仅改变查询方式而无需重新训练世界模型。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Robotic Systems Lab, ETH Zürich, Switzerland</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,59 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">论文提出了 Terrain-Grounded Imagination (TGI)，一种完全通过学习到的世界模型来训练有感知能力的腿式机器人运动策略的方法。</p>
+  <ul class="reading-intro-points"><li>论文提出了 Terrain-Grounded Imagination (TGI)，一种完全通过学习到的世界模型来训练有感知能力的腿式机器人运动策略的方法。</li><li>解决了传统无模型强化学习（如PPO）需要海量模拟器交互的问题，以及世界模型在预测复杂地形感知输入和处理接触不连续性时面临的挑战。</li><li>TGI 将地形生成与世界模型学习解耦：世界模型仅学习机器人对已知地形的响应，而接触、感知、奖励和终止状态均通过可微地形几何查询计算，新地形或感知变化仅改变查询方式而无需重新训练世界模型。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Robotic Systems Lab, ETH Zürich, Switzerland</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>论文提出了 <strong>Terrain-Grounded Imagination (TGI)</strong>，一种完全通过学习到的世界模型来训练有感知能力的腿式机器人运动策略的方法。</li><li>解决了传统无模型强化学习（如PPO）需要海量模拟器交互的问题，以及世界模型在预测复杂地形感知输入和处理接触不连续性时面临的挑战。</li><li>TGI 将地形生成与世界模型学习解耦：世界模型仅学习机器人对已知地形的响应，而接触、感知、奖励和终止状态均通过可微地形几何查询计算，新地形或感知变化仅改变查询方式而无需重新训练世界模型。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出 <strong>TGI</strong> 框架，完全在想象中训练有感知的腿式运动，世界模型仅学习机器人动态，其余环境信息由可微地形查询提供。</li><li>设计了针对 <strong>2.5D 和 3D 地形的地形查询机制</strong>，能够在想象中复现机器人的感知，支持人形和四足机器人在楼梯、间隙和踏脚石等复杂地形上的任务迁移。</li><li>引入了 <strong>脉冲世界模型</strong>，预测机器人每个部位的接触力，从而在想象中直接计算接触力惩罚奖励。</li><li>提出 <strong>梯度截断机制</strong>，在支撑不良的触地处（如踩到边缘）截断不可靠的一阶梯度并使用 critic 进行 bootstrap，有效减少了训练策略的摔倒率。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>采用基于模型的强化学习流程：策略在模拟器中收集转换数据存入重放缓冲区，世界模型拟合该数据，随后策略在世界模型生成的想象 rollout 中进行训练。</li><li>世界模型仅预测机器人的下一状态，地形特征、奖励等通过可微地形查询（如高度图查找或列场查询）获得，使得地形特征局部化于机器人，不依赖整体地形布局。</li><li>使用标准 MLP 模型预测状态增量和足部接触概率；对于接触丰富的任务，使用 <strong>脉冲世界模型</strong> 结合接触雅可比矩阵将预测的接触力映射到状态增量。</li><li>在想象 rollout 中，通过地形查询检测支撑不良的触地事件，在这些事件处切断返回梯度的反向传播，用值函数 估计后续回报，以平滑优化目标并减少梯度偏差。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>机器人平台：<strong>Unitree G1 人形机器人</strong> 和 <strong>ANYmal-D 四足机器人</strong></li><li>模拟环境：<strong>Isaac Lab 3</strong> 结合 <strong>Newton</strong> 物理引擎（同时在 <strong>PhysX</strong> 中测试）</li><li>地形数据：包含楼梯、间隙、踏脚石（G1 2.5D TGI），以及攀爬、沟槽、箱子等高达 1.0m 的障碍物（ANYmal-D 3D TGI），悬垂地形使用 5cm 分辨率的体素网格表示</li><li>模型规模：世界模型为 <strong>3层 MLP（隐藏层维度1024）</strong>，使用 LayerNorm 和 SiLU 激活函数，策略网络和值函数网络结构分别为 [512, 256, 128] 和 [512, 256]</li><li>训练资源：在单一 GPU 上进行（论文未明确具体型号），G1 训练 40000 次迭代，ANYmal-D 训练 30000 次迭代</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估基准：G1 在 13 种地形上进行移动测试（包含 5 种未见过地形），ANYmal-D 在 10 个难度的地形上测试目标到达率</li><li>主要评估指标：成功率、摔倒率、目标到达率、世界模型 8 步预测误差</li><li>关键实验结果：</li></ul>
+<p> - <strong>G1 机器人</strong>：TGI 在 Newton 和 PhysX 中的成功率与 PPO 相当或更高，但摔倒率略高。在相同迭代次数下，训练时间比 PPO 快 <strong>6.1倍</strong>（4.9h vs 29.9h）</p>
+<p> - <strong>ANYmal-D 机器人</strong>：TGI 在所有地形上的目标到达率均优于 PPO 默认设置，尤其在楼梯和箱子地形上提升显著。训练时间比 PPO 快 <strong>4.9倍</strong>，且达到 PPO 最终课程级别所需的模拟器转换次数少 <strong>10倍</strong></p>
+<p> - 消融实验证明了地形特征、梯度截断和预测视野等设计对模型误差和成功率的积极影响</p></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

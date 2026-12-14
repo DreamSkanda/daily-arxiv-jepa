@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="提出了 LoopCA，一种用于具身4D世界建模的循环双流扩散Transformer，旨在同时预测未来的RGB视频和3D点图。 解决了两个核心问题：联合外观-几何生成导致参数和延迟增加，难以在机器人上高效部署；相机参数与机器人动作属于异构模态，缺乏统一的几何对齐方式。 通过单一模型检查点，在广义的相机与动作控制下实现了高效、准确且可控的4D世界模拟。" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.41903" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.41903" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.41903</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">提出了 LoopCA，一种用于具身4D世界建模的循环双流扩散Transformer，旨在同时预测未来的RGB视频和3D点图。 解决了两个核心问题：联合外观-几何生成导致参数和延迟增加，难以在机器人上高效部署；相机参数与机器人动作属于异构模态，缺乏统一的几何对齐方式。 通过单一模型检查点，在广义的相机与动作控制下实现了高效、准确且可控的4D世界模拟。</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">6 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">Shanghai Jiao Tong University</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">提出了 LoopCA，一种用于具身4D世界建模的循环双流扩散Transformer，旨在同时预测未来的RGB视频和3D点图。</p>
+  <ul class="reading-intro-points"><li>提出了 LoopCA，一种用于具身4D世界建模的循环双流扩散Transformer，旨在同时预测未来的RGB视频和3D点图。</li><li>解决了两个核心问题：联合外观-几何生成导致参数和延迟增加，难以在机器人上高效部署；相机参数与机器人动作属于异构模态，缺乏统一的几何对齐方式。</li><li>通过单一模型检查点，在广义的相机与动作控制下实现了高效、准确且可控的4D世界模拟。</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>Shanghai Jiao Tong University</strong></li><li><strong>Jilin University</strong></li><li><strong>PrimalVerse</strong></li><li><strong>Zhejiang University</strong></li><li><strong>University of Wisconsin–Madison</strong></li><li><strong>AIR, Tsinghua University</strong></li><li><strong>Wuhan University</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>提出了 <strong>LoopCA</strong>，一种用于具身4D世界建模的循环双流扩散Transformer，旨在同时预测未来的RGB视频和3D点图。</li><li>解决了两个核心问题：联合外观-几何生成导致参数和延迟增加，难以在机器人上高效部署；相机参数与机器人动作属于异构模态，缺乏统一的几何对齐方式。</li><li>通过单一模型检查点，在广义的相机与动作控制下实现了高效、准确且可控的4D世界模拟。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>提出耦合双流4D生成架构：在共享视频潜在空间中保持特定模态状态，通过几何适配器和停止梯度的RGB到点图侧向连接实现连贯合成。</li><li>引入循环多出口计算机制：通过跨流和跨深度的块重用、逻辑深度特定条件注入及多出口监督，大幅减少骨干网络参数并支持可调节的推理深度。</li><li>设计渲染对齐的相机-动作控制：将相机参数编码为逐像素Plücker射线场，并将机器人轨迹渲染为相同像素网格上的动作场，消除异构相机和动作间的几何不对齐。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>基于预训练的视频扩散Transformer（<strong>Wan2.1-1.3B</strong>），使用冻结的视频VAE对RGB和点图进行编码与解码。</li><li>双流骨干网络：RGB和点图流共享Transformer块，但保持独立的潜在状态，并通过停止梯度的侧向连接将RGB上下文传递给几何流。</li><li>循环计算：将骨干网络拆分为前置堆栈、共享核心和后置堆栈，共享核心循环执行L次（默认L=4），每次循环均有独立的条件注入和监督出口。</li><li>渲染对齐条件：通过Plücker射线场统一表示不同相机模型（针孔/鱼眼）的几何，并通过正向运动学将机器人轨迹投影渲染至同一图像网格上形成动作场（RAAFs）。</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集：<strong>RoboTwin</strong>（包含2,418个剧集，50个任务，配备双针孔和双鱼眼相机）</li><li>模型规模和参数量：基础模型为 <strong>Wan2.1-1.3B</strong>，LoopCA实际参数量为 <strong>1.381B</strong>，比非循环基线减少 <strong>35.7%</strong></li><li>训练资源：使用AdamW优化器，学习率10^-5，批次大小为16，分两阶段训练，未明确提及具体硬件资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：在 <strong>RoboTwin</strong> 基准的Test Set（400个窗口）和Pose Set（123个移动相机窗口）上进行评估，与多种相机控制、动作条件和几何预测基线对比。</li><li>主要评估指标：PSNR, SSIM, LPIPS, FID, FVD（视觉质量）；AbsErr, $\delta_p$（几何质量）；RotErr, TransErr（相机精度）；TrajAcc, EEFErr, PCK-AUC（动作控制）。</li><li>关键实验结果：</li><li>RGB预测达到 <strong>27.91 dB</strong> PSNR和 <strong>0.930</strong> SSIM，优于最强基线。</li><li>几何预测的3D点误差低至 <strong>3.67 cm</strong>，内点率达 <strong>90.1%</strong>，超越从真实视频重建的方法。</li><li>相机控制误差最低，旋转误差 <strong>2.17°</strong>，平移误差 <strong>1.45 cm</strong>。</li><li>效率优异，两循环推理将延迟降低 <strong>25.7%</strong>，PSNR仅下降0.15 dB。</li><li>在下游策略学习中，用LoopCA生成的视图增强策略使操作成功率提升了 <strong>61.8</strong> 个百分点。</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>

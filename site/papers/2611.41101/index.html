@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>GOALPOST: Where Does the Planning Gain from Test-Time Adaptation Come From? - JEPA / 世界模型 每日论文卡</title>
-    <meta name="description" content="待生成" />
+    <meta name="description" content="本文探讨了潜在世界模型中，测试时适应带来的规划性能增益究竟来源于何处 通常认为增益是因为更新降低了预测误差，从而让模型更好地区分不同候选动作的结果，但本文发现增益主要来自一种施加于所有候选预测的“共享平移” 这种共享平移在潜在目标到达成本下等效于在每次重规划时移动目标，论文提出 GOALPOST 诊断工具来验证这一发现" />
     
     <script>
       (function() {
@@ -70,11 +70,11 @@
             <p class="eyebrow">论文详情</p>
             <h1 class="detail-page-title">GOALPOST: Where Does the Planning Gain from Test-Time Adaptation Come From?</h1>
             <div class="detail-meta">2026-11-30 · <a data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2611.41101" target="_blank" rel="noopener noreferrer">原文</a> · <a data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2611.41101" target="_blank" rel="noopener noreferrer">翻译</a> · <span class="meta-pill">2611.41101</span></div>
-            <p class="detail-summary">待生成</p>
+            <p class="detail-summary">本文探讨了潜在世界模型中，测试时适应带来的规划性能增益究竟来源于何处 通常认为增益是因为更新降低了预测误差，从而让模型更好地区分不同候选动作的结果，但本文发现增益主要来自一种施加于所有候选预测的“共享平移” 这种共享平移在潜在目标到达成本下等效于在每次重规划时移动目标，论文提出 GOALPOST 诊断工具来验证这一发现</p>
             <div class="detail-micro-meta">
-              <span class="meta-pill">1 分钟读完</span>
-              <span class="meta-pill">1 张阅读卡</span>
-              
+              <span class="meta-pill">4 分钟读完</span>
+              <span class="meta-pill">6 张阅读卡</span>
+              <span class="meta-pill">哈尔滨工业大学（深圳）</span>
             </div>
           </div>
         </div>
@@ -87,16 +87,56 @@
   <div class="reading-card-topline">
     <span class="reading-badge">一眼看懂</span>
   </div>
-  <p class="reading-intro-hook">待生成</p>
-  <ul class="reading-intro-points"><li>待生成</li></ul>
+  <p class="reading-intro-hook">本文探讨了潜在世界模型中，测试时适应带来的规划性能增益究竟来源于何处</p>
+  <ul class="reading-intro-points"><li>本文探讨了潜在世界模型中，测试时适应带来的规划性能增益究竟来源于何处</li><li>通常认为增益是因为更新降低了预测误差，从而让模型更好地区分不同候选动作的结果，但本文发现增益主要来自一种施加于所有候选预测的“共享平移”</li><li>这种共享平移在潜在目标到达成本下等效于在每次重规划时移动目标，论文提出 GOALPOST 诊断工具来验证这一发现</li></ul>
 </section>
 <section class="reading-card reading-card-section">
   <div class="reading-card-topline">
     <span class="reading-step">Card 01</span>
+    <span class="reading-step-note">研究单位</span>
+  </div>
+  <h2>研究单位</h2>
+  <div class="reading-card-content"><ul><li><strong>哈尔滨工业大学（深圳）</strong></li><li><strong>中山大学</strong></li><li><strong>代尔夫特理工大学</strong></li><li><strong>X-Era AI Lab</strong></li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 02</span>
     <span class="reading-step-note">论文概述</span>
   </div>
   <h2>论文概述</h2>
-  <div class="reading-card-content"><p>待生成</p></div>
+  <div class="reading-card-content"><ul><li>本文探讨了潜在世界模型中，测试时适应带来的规划性能增益究竟来源于何处</li><li>通常认为增益是因为更新降低了预测误差，从而让模型更好地区分不同候选动作的结果，但本文发现增益主要来自一种施加于所有候选预测的“共享平移”</li><li>这种共享平移在潜在目标到达成本下等效于在每次重规划时移动目标，论文提出 GOALPOST 诊断工具来验证这一发现</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 03</span>
+    <span class="reading-step-note">核心贡献</span>
+  </div>
+  <h2>核心贡献</h2>
+  <div class="reading-card-content"><ul><li>揭示了 AdaJEPA 等模型在规划任务上的测试时适应增益主要来自共享平移，该平移等效于重新瞄准规划目标</li><li>提出了 <strong>GOALPOST</strong>，一种闭环诊断方法，通过将共享平移添加到冻结模型或从适应模型中移除，来干预并测试增益的真正来源</li><li>在涵盖 3 个世界模型（<strong>ResNet</strong>、<strong>LeWM</strong>、<strong>DINO-WM</strong>）和 2 个代码库的 32 种不同设置中进行了广泛验证，证明添加该平移在所有有效设置中均能恢复增益</li><li>发现共享平移能够反映规划增益随搜索预算变化的规律，利用该平移可以用极少的 CEM 迭代次数达到高搜索预算的性能</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 04</span>
+    <span class="reading-step-note">方法描述</span>
+  </div>
+  <h2>方法描述</h2>
+  <div class="reading-card-content"><ul><li>将测试时适应更新对预测的改变分解为两部分：所有候选动作共享的“共享平移”和依赖于具体动作的“余项”</li><li><strong>GOALPOST</strong> 诊断工具在闭环控制中执行两路测试：将共享平移加回冻结模型，或从适应模型中减去该平移</li><li>通过数学推导证明，在基于潜在目标距离的成本函数下，为所有预测添加相同的共享平移等效于移动目标位置</li><li>设计了多组对照实验，如同范数的随机平移、反转平移、跨回合平移等，验证平移的方向和动态计算是产生增益的关键</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 05</span>
+    <span class="reading-step-note">数据集与资源</span>
+  </div>
+  <h2>数据集与资源</h2>
+  <div class="reading-card-content"><ul><li>使用的数据集和任务：<strong>PushObj</strong>、<strong>PushT</strong>、<strong>PointMaze</strong> (D4RL)</li><li>使用的世界模型：<strong>ResNet</strong> (SmallResNet编码器，ViT预测器)、<strong>LeWM</strong>、<strong>DINO-WM</strong> (DINOv2编码器)</li><li>更新策略：仅更新预测器的最后一个块和最终的 LayerNorm，编码器保持冻结</li><li>训练资源：论文未明确提及训练和推理所使用的 GPU/TPU 等硬件资源</li></ul></div>
+</section>
+<section class="reading-card reading-card-section">
+  <div class="reading-card-topline">
+    <span class="reading-step">Card 06</span>
+    <span class="reading-step-note">评估与结果</span>
+  </div>
+  <h2>评估与结果</h2>
+  <div class="reading-card-content"><ul><li>评估环境：在原始任务、不同形状未见物体、以及椒盐噪声、模糊、变暗、对比度变化等多种图像损坏条件下进行评估</li><li>主要评估指标：规划成功率、适应带来的增益、恢复比例、余项增益</li><li>关键实验结果：在 PushObj 主任务上，适应带来 +25.4% 的增益，添加共享平移恢复了 94% 的增益，而移除它后增益几乎为零（-0.6%）</li><li>在 32 种增益超过 5% 的设置中，添加平移在所有情况下均有效，移除平移在 18 种情况下消除了大部分增益，证明大部分规划增益来自共享平移而非动作间预测差异的改善</li></ul></div>
 </section></article>
         <aside id="detail-toc" class="detail-toc hidden" aria-label="内容目录">
           <p class="detail-toc-title">阅读目录</p>
