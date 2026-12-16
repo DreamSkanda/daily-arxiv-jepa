@@ -1,5 +1,32 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-15 | Tour the World Using Internet Photos | http://arxiv.org/abs/2612.25140 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | BADAS-3-Edge: A Driving World Model That Runs on the Dashcam | http://arxiv.org/abs/2612.25011 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling | http://arxiv.org/abs/2612.24933 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors | http://arxiv.org/abs/2612.24874 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video | http://arxiv.org/abs/2612.24835 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Predicting Semantic Latents for Robust and Efficient World-Action Models | http://arxiv.org/abs/2612.24777 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control | http://arxiv.org/abs/2612.24638 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation | http://arxiv.org/abs/2612.24587 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Film World Model: Films as Observations of Executable Worlds | http://arxiv.org/abs/2612.24488 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | CoFa-Plan: Compact Factorized World Models for Generative Visual Planning | http://arxiv.org/abs/2612.24422 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning | http://arxiv.org/abs/2612.24306 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems | http://arxiv.org/abs/2612.24283 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Action as anchor: Constructing global structure through closed loops from the inside-out | http://arxiv.org/abs/2612.24276 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing | http://arxiv.org/abs/2612.24269 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings | http://arxiv.org/abs/2612.24257 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red | http://arxiv.org/abs/2612.24160 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment | http://arxiv.org/abs/2612.24096 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space | http://arxiv.org/abs/2612.23913 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | A trainable world-model environment platform for embodied animal simulation | http://arxiv.org/abs/2612.23869 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation | http://arxiv.org/abs/2612.23828 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering | http://arxiv.org/abs/2612.23627 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Super Visual Mimic: Learning Perceptive Humanoid Control in Hours | http://arxiv.org/abs/2612.23596 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue | http://arxiv.org/abs/2612.23558 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks | http://arxiv.org/abs/2612.23452 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation | http://arxiv.org/abs/2612.23371 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation | http://arxiv.org/abs/2612.23210 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos | http://arxiv.org/abs/2612.23185 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-14 | SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning | http://arxiv.org/abs/2612.22962 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-14 | Provenance Tracing for World Models: Was This Agent Trained in My World Model? | http://arxiv.org/abs/2612.22953 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-14 | Just-in-Time Worlds: An Agentic World Model That Grows Where You Go | http://arxiv.org/abs/2612.22951 | <details><summary>展开</summary>待生成</details> |
