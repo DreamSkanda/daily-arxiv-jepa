@@ -1,5 +1,31 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-16 | HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction | http://arxiv.org/abs/2612.27022 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning | http://arxiv.org/abs/2612.26987 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination | http://arxiv.org/abs/2612.26977 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Generative Artificial Intelligence | http://arxiv.org/abs/2612.26960 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | http://arxiv.org/abs/2612.26944 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | EtherWM: Large Video Models for Minute-Long Robot World Modeling | http://arxiv.org/abs/2612.26939 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning | http://arxiv.org/abs/2612.26920 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Towards a medical world model: architecture, roadmap and endgame | http://arxiv.org/abs/2612.26808 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA | http://arxiv.org/abs/2612.26729 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | AuraWorld: An Agent Harness for Self-Evolving Code to World | http://arxiv.org/abs/2612.26709 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Low-Rank Camera Removal for Foundation-Model Gait Recognition | http://arxiv.org/abs/2612.26682 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Context as Action: Composable Language Interventions for Time-Series World Models | http://arxiv.org/abs/2612.26681 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series | http://arxiv.org/abs/2612.26644 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings | http://arxiv.org/abs/2612.26617 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning | http://arxiv.org/abs/2612.26579 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models | http://arxiv.org/abs/2612.26488 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals | http://arxiv.org/abs/2612.26477 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators | http://arxiv.org/abs/2612.26425 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance | http://arxiv.org/abs/2612.26362 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Beyond Token Counts: Efficient Video Encoding Across Tasks | http://arxiv.org/abs/2612.26345 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure | http://arxiv.org/abs/2612.26213 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation | http://arxiv.org/abs/2612.26008 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Emergent Effective Physics Inside Frozen Neural World Models | http://arxiv.org/abs/2612.25794 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning | http://arxiv.org/abs/2612.25726 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | World-Model-Based System Identification and Adaptive Humanoid Control | http://arxiv.org/abs/2612.25700 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Improving Counterfactual Action Faithfulness for Surgical World Models | http://arxiv.org/abs/2612.25474 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-15 | Tour the World Using Internet Photos | http://arxiv.org/abs/2612.25140 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-15 | BADAS-3-Edge: A Driving World Model That Runs on the Dashcam | http://arxiv.org/abs/2612.25011 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-15 | HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling | http://arxiv.org/abs/2612.24933 | <details><summary>展开</summary>待生成</details> |
