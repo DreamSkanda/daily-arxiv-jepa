@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="研究基于 Diffusion Transformers (DiTs) 的 World-Action Models (WAMs) 中，动作 token 在去噪过程中究竟关注哪些视觉 token 这一基础问题 通过对主流条件化布局（first-frame 与 future-state conditioning）的注意力可视化分析，发现稠密 action-to-world 注意力存在两大结构性缺陷：跨深度与任务阶段的注意力同质化，以及深层网络中的 &quot;A-to-V attention sinks&quot;（注意力反复锚定在视觉显著但与任务无关的区域，如背景、桌面边缘、机器人底座） 提出 Progressive Sparse Forcing (PSF) 框架，将稠密视觉上下文聚合转化为主动的视觉聚焦，让噪声动作 token 在去噪过程中主动选择与去噪相关的视觉上下文" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.30683">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.30683" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.30683" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">研究基于 Diffusion Transformers (DiTs) 的 World-Action Models (WAMs) 中，动作 token 在去噪过程中究竟关注哪些视觉 token 这一基础问题</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.30683.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.30683.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.30683.webp" alt="Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">香港城市大学（City University of Hong Kong，依据通讯邮箱 huahu3-c…</p>
+        <ul class="article-facts"><li>arXiv 2612.30683</li><li>6 节精读</li><li>约 10 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li>香港城市大学（City University of Hong Kong，依据通讯邮箱 huahu3-c@my.cityu.edu.hk）</li><li>论文作者：Hua Hu、Zikang Zhou、Chengtai Cao、Peiliang Li、Xiaozhi Chen、Jianping Wang</li><li>代码开源于 <strong>ZYT-AIM/PSF</strong>（GitHub）</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>研究基于 <strong>Diffusion Transformers (DiTs)</strong> 的 <strong>World-Action Models (WAMs)</strong> 中，动作 token 在去噪过程中究竟关注哪些视觉 token 这一基础问题</li><li>通过对主流条件化布局（first-frame 与 future-state conditioning）的注意力可视化分析，发现稠密 action-to-world 注意力存在两大结构性缺陷：<strong>跨深度与任务阶段的注意力同质化</strong>，以及深层网络中的 <strong>"A-to-V attention sinks"</strong>（注意力反复锚定在视觉显著但与任务无关的区域，如背景、桌面边缘、机器人底座）</li><li>提出 <strong>Progressive Sparse Forcing (PSF)</strong> 框架，将稠密视觉上下文聚合转化为主动的视觉聚焦，让噪声动作 token 在去噪过程中主动选择与去噪相关的视觉上下文</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li><strong>揭示 WAMs 的共享结构性局限</strong>：深层 action-to-world 注意力在网络深度和任务执行阶段上高度同质，且频繁锚定于任务无关区域而非动作相关的物理线索（物体、接触点、目标位置）</li><li><strong>提出 PSF 框架</strong>：包含 <strong>Depth-Aware Action-World Router (DAAR)</strong> 和 <strong>Progressive Sparsity Schedule (PSS)</strong> 两个协同组件，通过端到端学习的路由器逐步强制稀疏的 action-to-world 可见性</li><li><strong>跨主流 WAM 布局实例化</strong>：在 first-frame（FastWAM）和 future-state（IDM-WAM 逆动力学、JD-WAM 联合去噪）布局上均适用，并在室内机器人操作（LIBERO/LIBERO-Plus）与户外自动驾驶（PhysicalAI-AV）双域验证</li><li><strong>效率提升</strong>：稀疏条件化下仅需 2 步动作去噪即可相对默认 DriveWAM 调度取得 <strong>2.94× 加速</strong>，同时 <strong>FDE@4s 降低 9.8%</strong>；注意力计算成本从 O(N_a\|V_c\|) 降至 O(N_a K)</li><li><strong>行为学证据</strong>：匹配的视觉特征干预实验表明，扰动路由选中的 token 使动作 L1 误差增加 <strong>16.55%</strong>，而未选中 token 仅增加 <strong>1.19%</strong>，证明动作预测确实更依赖路由器选中的视觉信息</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li><strong>DAAR（深度感知动作-世界路由器）</strong>：利用当前层、受时间步调制的隐藏状态，通过轻量级多头路由设计（log-sum-exp 软投票聚合）计算 action-to-world 相关性矩阵，不同头捕捉物体身份、接触几何、目标区域等互补关系</li><li><strong>PSS（渐进稀疏调度）</strong>：浅层保持稠密可见性（l &lt; l_s），在稀疏化边界 b_1...b_m 处激活 DAAR 并按单调递减的保留率 ρ_1 &gt; ... &gt; ρ_m 收缩视觉上下文，区间内持久化避免逐层重选的不稳定性</li><li><strong>稀疏强制注意力层</strong>：在候选集合内做 Top-K 选择后仅聚集被选中的视觉键值对，并将 DAAR 路由分数以系数 λ 注入主注意力 logits，使原始去噪损失的梯度可直接塑造稀疏路由</li><li><strong>端到端训练</strong>：完全使用原始 WAM 目标（动作去噪损失 + 视频去噪损失），无需外部 grounding 标签或辅助路由损失；保留基线的骨干网络、训练超参数与时序/因果可见性约束</li><li><strong>理论支撑</strong>：基于流匹配残差路径视角的推论——更深的动作状态在计算图上更接近受监督的速度读出，可为选择去噪相关视觉 token 提供更强线索（附录 A.3 给出条件流匹配界的形式化证明）</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li><strong>LIBERO</strong>：闭环机器人操作评测（Spatial/Object/Goal/Long 四套件，3 个训练种子取均值与标准差）</li><li><strong>LIBERO-Plus</strong>：零样本 OOD 鲁棒性评测，每检查点 10,030 个评估片段，覆盖背景、相机、语言、光照、布局、初始状态、传感器 7 个扰动轴</li><li><strong>PhysicalAI-Autonomous-Vehicles 数据集</strong>：1,700 小时真实驾驶数据，采用 4K、20K、100K 三种训练片段规模</li><li><strong>模型骨干</strong>：预训练 <strong>Wan2.2-5B</strong> DiT 骨干；基线包括 <strong>FastWAM</strong>、<strong>IDM-WAM</strong>（Lingbot-VA 设计）、<strong>JD-WAM</strong>（DreamZero 风格联合去噪）、<strong>DriveWAM</strong>；对比方法含 π0.5、Motus、Abot-M0、π0、π0-Fast、VaVAM、Alpamayo-1.5</li><li>训练资源（GPU 型号/数量）在截断文本中未明确给出</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li><strong>机器人操作（LIBERO 闭环成功率）</strong>：PSF 分别为 IDM-WAM、JD-WAM、FastWAM 带来 +0.4、+0.4、+1.0 个百分点的总体平均提升；Overall 分别达 <strong>98.5%</strong>（IDM-WAM+PSF）、<strong>98.7%</strong>（JD-WAM+PSF）、<strong>97.3%</strong>（FastWAM+PSF）；Long 套件上 JD-WAM 从 96.1%→<strong>97.5%</strong>，FastWAM 从 92.9%→<strong>95.0%</strong></li><li><strong>OOD 鲁棒性（LIBERO-Plus）</strong>：IDM-WAM+PSF 在 Background（57.4）、Camera（40.7）、Layout（79.9）等轴上均有提升；JD-WAM+PSF 总体 66.7</li><li><strong>自动驾驶（ADE/FDE@3s/4s，100K split）</strong>：DriveWAM+PSF 将 ADE@4s 从 0.84 降至 <strong>0.79</strong>（-6.0%），FDE@4s 从 2.48 降至 <strong>2.39</strong>（-3.6%）；DriveWAM-b+PSF 达 ADE@4s 0.76、FDE@4s 2.21；增益在 4K/20K/100K 三个数据规模上均持续存在</li><li><strong>去噪步数效率</strong>：2 步动作去噪下 PSF 将 ADE@4s 从 0.945 降至 0.793、FDE@4s 从 2.465 降至 2.239，且优于 5 步稠密配置（2.15× 加速）；相对默认 DriveWAM（3 视频 + 10 动作步，延迟 1285.6ms）实现 <strong>2.94× 加速</strong> 与约 <strong>9.8% 的 FDE@4s 改善</strong></li><li><strong>定性分析</strong>：注意力可视化显示 PSF 的视觉条件化跟随任务相关物体、交互区域与目标位置（含纹理干扰下），支持其无需辅助监督即可诱导动作对齐的视觉聚焦</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.30686/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.30659/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">Can Action-Free Vision Mislead World-Action Models?</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

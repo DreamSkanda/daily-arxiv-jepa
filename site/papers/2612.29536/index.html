@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Hyper-Dynamic Robot Manipulation - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="论文提出 ExoDyn，一种面向超动态机器人操作的新方法，解决接球、光剑格挡、动态物体交接等物体高速运动、机器人反应时间极短的任务 核心思想是将视觉运动学习解耦为两部分：从机器人关机状态下记录的物体运动中学习场景动力学，在物理模拟器中通过强化学习学习执行器动力学 旨在突破传统模仿学习依赖人类专家遥操作演示的局限，以及传统 sim-to-real 方法在物体运动由人主导时因场景差距导致的失败" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.29536">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-17">2026-12-17</time></p>
+        <h1 class="article-title">Hyper-Dynamic Robot Manipulation</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.29536" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.29536" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">论文提出 ExoDyn，一种面向超动态机器人操作的新方法，解决接球、光剑格挡、动态物体交接等物体高速运动、机器人反应时间极短的任务</p>
+        <figure class="article-figure"><div class="note-cover" style="--cover-from: #6f4cc9; --cover-to: #c57be8; --cover-spot: #efd9ff; --cover-ink: #fdf7ff" aria-hidden="true">
+  <p class="note-cover-title">Hyper-Dynamic Robot Manipulation</p>
+</div></figure>
+        <p class="article-unit">论文作者均来自 University of California, Irvine</p>
+        <ul class="article-facts"><li>arXiv 2612.29536</li><li>6 节精读</li><li>约 8 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li>论文作者均来自 <strong>University of California, Irvine</strong></li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>论文提出 <strong>ExoDyn</strong>，一种面向超动态机器人操作的新方法，解决接球、光剑格挡、动态物体交接等物体高速运动、机器人反应时间极短的任务</li><li>核心思想是将视觉运动学习解耦为两部分：从机器人关机状态下记录的物体运动中学习<strong>场景动力学</strong>，在物理模拟器中通过强化学习学习<strong>执行器动力学</strong></li><li>旨在突破传统模仿学习依赖人类专家遥操作演示的局限，以及传统 sim-to-real 方法在物体运动由人主导时因场景差距导致的失败</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li>提出将超动态操作中的视觉运动学习解耦为外生场景动力学（从无机器人动作记录学习）与执行器动力学（在物理仿真中强化学习），利用物体在接触前独立于机器人动作的特性</li><li>构建 <strong>ExoDyn</strong> 系统：用基于 MDM 的 Transformer 扩散模型从少量机器人自由记录中生成物体意图运动；通过<strong>软重放</strong>（有界引导力，接触时降低）将生成运动嵌入物理仿真；用 PPO 和不对称 actor-critic 训练策略，并直接部署到真实机器人，无需微调或遥操作演示</li><li>在三个真实世界超动态任务上验证 <strong>ExoDyn</strong> 全面超越所有模仿学习和 sim-to-real 基线，在接球和格挡任务上还超越了遥操作人类专家</li><li>系统分析了模仿学习的双重局限（演示者能力不足与学习范式本身），以及传统 sim-to-real 基线因手工设定物体运动范围导致的大规模场景差距</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li><strong>问题建模</strong>：将任务建模为外生场景动力学下的控制问题，物体意图运动在接触前独立于机器人动作，成功率是意图运动分布上的期望</li><li><strong>场景动力学学习</strong>：在机器人关机状态下用机载相机记录约 5 分钟物体运动（球、光剑、瓶子），训练运动扩散模型；模型对固定长度运动段去噪，并增加帧间差分正则以减少抖动，可自回归生成长期运动</li><li><strong>软重放（Soft Replay）</strong>：在物理仿真中通过一个有上界的引导力让物体跟随生成的意图运动；引导力在自由运动时上限较大，接触后降为较小值（接球任务降为 0），接触力由物理引擎计算，实现接触前跟随、接触后物理接管</li><li><strong>执行器学习</strong>：用 PPO 训练 MLP actor，actor 仅接受机载可获取的观测（关节状态、上一动作、近 K 帧带噪声和延迟的物体检测）；critic 额外获取真实物体状态（不对称 actor-critic）；训练时对传感噪声、机器人参数和接触参数进行随机化以缩小 actor gap</li><li><strong>部署</strong>：训练好的 actor 复制到真实机器人并冻结，真实相机检测器提供与仿真相同形式的检测输入，策略以 100Hz 运行</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li><strong>记录数据</strong>：每个任务约 5 分钟机器人关机状态下的物体运动记录，包括 200 次投掷（球）、5 分钟光剑挥击、20 次人行走持瓶经过</li><li><strong>演示数据（仅用于基线）</strong>：人类专家通过 GELLO 遥操作收集，接球和交接各 50 集，光剑防御约 5 分钟（约 1000 次挥击）</li><li><strong>模型规模</strong>：场景动力学为基于 MDM 的 Transformer 扩散模型；执行器为 MLP；检测器为 YOLO11（球和光剑微调，瓶子使用预训练模型）</li><li><strong>训练资源</strong>：MuJoCo + mjlab，单块 NVIDIA RTX PRO 6000 Blackwell GPU，训练约 4 小时；推理运行于 NVIDIA RTX 5090，频率 100Hz</li><li><strong>硬件</strong>：YAM Ultra 6 自由度手臂，Intel RealSense D435 头戴相机（640×480，30Hz）</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li><strong>评估环境</strong>：三个真实世界任务：Ball Catch（6 米外投掷，球约 0.6s 到达，速度约 8m/s）、Saber Defense（蒙眼人攻击）、Bottle Handover（蒙眼人行走持瓶交接）；接球 ExoDyn 100 次、基线 50 次；防御约 3 分钟攻击；交接 50 次试验；同一人负责所有方法的投掷/攻击/行走</li><li><strong>评估指标</strong>：成功率（接球包含 half success 权重 0.5 的总体成功率；防御和交接为二元成功率）；同时分析不同球落点距离和光剑尖端速度下的成功率分布</li><li><strong>关键结果</strong>：ExoDyn 接球 <strong>64.5%</strong>（半成功 37.0%，全成功 46.0%）、格挡 <strong>80.1%</strong>、交接 <strong>94.0%</strong>，全面超越最佳基线（接球 29.0%、格挡 24.3%、交接 74.0%）；在接球和防御上超过遥操作人类专家（37.5% 和 50.0%）</li><li><strong>Sim-to-Real 对比</strong>：ExoDyn 在三个任务上 sim/real 成功率为 76.4/64.5、56.5/80.1、78.8/94.0；Dynamics Randomization 和 Phys2Real 在真实世界丢失大部分仿真性能（如防御从 99.8% 降至 1.9%）</li><li><strong>行为分析</strong>：ExoDyn 覆盖更广的接球落点（如 &gt;41cm 仍能稳定接住）、对快速光剑攻击保持稳健，并涌现出未显式教学的策略，如接球时调整板面角度、中段修正，防御时保持水平守势并以极小动作格挡（机器人光剑中心平均运动速度 300.5 px/s vs 对手 331.0 px/s，角变化 55.9°/s vs 91.8°/s）</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.29539/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.29375/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">WAMology: What Matters in World Action Modeling</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

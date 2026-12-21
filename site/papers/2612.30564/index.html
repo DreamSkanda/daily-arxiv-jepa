@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="针对“技术工人退休导致工业社会物理专有技能流失”的问题，提出 Teachable Robot：让人类专家通过动觉示教（kinesthetic teaching）把“成功的手感”（sense of success）直接注入机器人 指出现有机器人学习系统（模仿学习、强化学习、VLA 大模型）将接触丰富行为绑定到单一策略或任务实例上，更换物体实例就需要重新采集数据或微调，且无法表达专家“感觉到接触建立、特征找到、零件到位”的工艺诀窍 核心主张：可复用的物理专长需要过程的显式表示——交互状态、状态间转换、以及为每次转换定时的触觉历史；新物体实例无需任何再训练" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.30564">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.30564" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.30564" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">针对“技术工人退休导致工业社会物理专有技能流失”的问题，提出 Teachable Robot：让人类专家通过动觉示教（kinesthetic teaching）把“成功的手感”（sense of success）直接注入机器人</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.30564.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.30564.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.30564.webp" alt="The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">MIRMI, Technical University of Munich (TUM)（慕尼黑工业大学）</p>
+        <ul class="article-facts"><li>arXiv 2612.30564</li><li>6 节精读</li><li>约 8 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li><strong>MIRMI, Technical University of Munich (TUM)</strong>（慕尼黑工业大学）</li><li><strong>Chair of Robotics and Systems Intelligence, TUM</strong></li><li><strong>Mohamed Bin Zayed University of Artificial Intelligence (MBZUAI)</strong>（穆罕默德·本·扎耶德人工智能大学）</li><li>作者：Kübra Karacan、Lingyun Chen、Sami Haddadin</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>针对“技术工人退休导致工业社会物理专有技能流失”的问题，提出 <strong>Teachable Robot</strong>：让人类专家通过动觉示教（kinesthetic teaching）把“成功的手感”（sense of success）直接注入机器人</li><li>指出现有机器人学习系统（模仿学习、强化学习、VLA 大模型）将接触丰富行为绑定到单一策略或任务实例上，更换物体实例就需要重新采集数据或微调，且无法表达专家“感觉到接触建立、特征找到、零件到位”的工艺诀窍</li><li>核心主张：可复用的物理专长需要过程的显式表示——交互状态、状态间转换、以及为每次转换定时的触觉历史；新物体实例无需任何再训练</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li>将接触丰富的专家技能形式化为五要素：由物理约束定义的<strong>基本操作</strong>、显式<strong>过程图</strong>、专家教授的<strong>触觉过程记忆</strong>、基本操作间的<strong>连续转换流</strong>、以及在新工件上<strong>无需再训练的确定性复用</strong></li><li>提出<strong>成功定义的分级体系（Level I–V）</strong>，并以工厂级标准（Level V：完整流程、容差内、机器人自主结束、无人工干预/重试/重置）作为最严格的评估基准</li><li>在 6 种接触丰富过程、16 个工件上验证“一过程一模型”：92%（115/125）成功率的跨工件迁移，示教仅需平均 <strong>7.4 分钟/基本操作</strong> 的机器人录制数据</li><li>发现交互历史按“过程”而非“工件”组织（PERMANOVA：过程解释 54% 方差，工件仅 4%），为跨工件共享记忆提供统计依据</li><li>训练成本分析：拟合一个 BO 的触觉记忆比微调 VLA 到单一物体少 <strong>5–6 个数量级</strong> 的训练计算量</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li><strong>基本操作库</strong>：移动、建立接触、搜索、执行等操作由统一的力-阻抗控制律确定性执行，刚度和力设定点按 BO 设定一次（而非按物体）</li><li><strong>示教流程</strong>：专家在单个示教工件上引导机器人完成过程，演示自动划分为 BO 序列构成过程图 G_p；专家通过少量示教录制标注每个 BO 的完成事件（即“成功的手感”）</li><li><strong>触觉过程记忆 M_p</strong>：为每个完成事件学习一个时序检测器（窗口化 <strong>BiLSTM</strong>，约 1.5×10⁵ 参数/BO），将近期交互历史转换为完成证据</li><li><strong>转换流机制</strong>：触觉流定律结合测量交互 y(t)、过程图与过程记忆，生成 BO 权威权重 w(t)（Σw=1），相邻 BO 可重叠混合，实现显式且连续的相位转换</li><li>位置/姿态、力/力矩、机械功率、累积功、接触状态时序等物理量构成过程表征，使不同几何实例通过交互历史相互关联</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li><strong>基准</strong>：6 种过程（插插头、轴孔插入、拧螺丝、卸螺丝、表面擦拭、针头注射）×16 个工件，工件在几何、材料、公差、接口类型上各异（插销间隙 &lt;0.03 mm 与 &lt;0.07 mm，连接器/螺丝靠机械保持）</li><li><strong>示教工件</strong>：USB-A 插座、短插销、六角 6.20 螺丝（拧/卸共用）、静脉模型、平面表面</li><li><strong>示教数据</strong>：每个 BO 需 0.7–31.2 分钟机器人录制（平均 7.4 分钟）；完整插头过程共 18.5 分钟</li><li><strong>模型规模</strong>：触觉记忆模型每个 BO 约 1.5×10⁵ 参数；对比的 VLA 基线为 <strong>π₀、π₀.5、SmolVLA</strong>（自行微调）及已发表的 <strong>π₀.6 + RLT</strong></li><li><strong>工具</strong>：夹爪、电动螺丝刀（按压触发）、注射器、擦拭垫</li><li>训练所用 GPU/TPU 等具体计算资源未在提供的原文中明确说明</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li><strong>评估标准</strong>：Level V 工厂级成功标准（机器人自主完成全流程、单元容差内、无干预）；VLA 基线因不能自主判停，按 90 秒时限后以 Level III/IV（宽松/严格标准）评分</li><li><strong>总体结果</strong>：125 次试验成功 115 次（<strong>92%</strong>，95% Wilson 区间 86–96%）；注射 20/20、擦拭 5/5、拧螺丝 29/30、插入 19/20、插插头 18/20、卸螺丝 24/30</li><li><strong>消融实验</strong>：换成基于位置阈值的顺序切换（hard switching），成功率降至 0–40%（如拧螺丝 0/10 vs Teachable Robot 29/30）</li><li><strong>VLA 对比</strong>：三个微调后的前沿 VLA 模型在 <strong>60 次插头试验中 0 次成功</strong>；擦拭任务仅 π₀ 1/20、SmolVLA 2/20、π₀.5 7/20；已发表 π₀.6+RLT 全任务拧螺丝约 47%（操作员标注，Level II）</li><li><strong>吞吐量</strong>：每分钟完成 8.91 次拧螺丝、6.73 次注射、5.32 次卸螺丝、1.48 次插入、1.18 次插插头、擦拭 1.64 米路径；关键阶段拧螺丝 3.3 秒/次</li><li><strong>过程组织统计</strong>：关键相位描述子的 PERMANOVA 检验 R²=0.94，P=0.001（按过程）；嵌套检验中过程解释 54% 方差、同过程内更换工件仅 4%，支持“共享过程记忆”的可行性</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.30659/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">Can Action-Free Vision Mislead World-Action Models?</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.30528/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

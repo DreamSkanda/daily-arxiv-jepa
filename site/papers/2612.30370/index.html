@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="研究细粒度机器人操作（插入、嵌槽、堆叠等毫米级精度任务）中失败数据的价值：标准做法要么丢弃失败试验，要么将其压缩为标量奖励/偏好/优势，损失了大量信息 通过系统性审计发现一个显著规律：大多数失败是 last-mile（最后一英里）失败——失败轨迹几乎完整复现成功轨迹的运动，仅在接触决定成败的短窗口内偏离（96.2% 的人工遥操作失败属于此类） 提出核心问题：仅由结果标签标注的失败试验，何时能携带成功执行所需的修正信号，并给出理论条件与实用框架 CALM" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.30370">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.30370" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.30370" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">研究细粒度机器人操作（插入、嵌槽、堆叠等毫米级精度任务）中失败数据的价值：标准做法要么丢弃失败试验，要么将其压缩为标量奖励/偏好/优势，损失了大量信息</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.30370.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.30370.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.30370.webp" alt="Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">Show Lab, National University of Singapore（新加坡国立大学…</p>
+        <ul class="article-facts"><li>arXiv 2612.30370</li><li>6 节精读</li><li>约 8 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li><strong>Show Lab, National University of Singapore</strong>（新加坡国立大学 Show Lab）</li><li>作者：Yanzhe Chen*、Zechen Bai*、Zhijun Cao*（共同一作）、Yiqi Lin、Guoqiang Liang、Kevin Yuchen Ma、Mike Zheng Shou†（通讯作者）</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>研究细粒度机器人操作（插入、嵌槽、堆叠等毫米级精度任务）中失败数据的价值：标准做法要么丢弃失败试验，要么将其压缩为标量奖励/偏好/优势，损失了大量信息</li><li>通过系统性审计发现一个显著规律：大多数失败是 <strong>last-mile（最后一英里）失败</strong>——失败轨迹几乎完整复现成功轨迹的运动，仅在接触决定成败的短窗口内偏离（96.2% 的人工遥操作失败属于此类）</li><li>提出核心问题：仅由结果标签标注的失败试验，何时能携带成功执行所需的修正信号，并给出理论条件与实用框架 <strong>CALM</strong></li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li><strong>实证发现</strong>：在训练前对失败数据进行审计（Last-Mile Audit），发现细粒度操作中失败绝大多数为 last-mile 类型，且该规律跨操作员、跨任务、并在公开 REASSEMBLE 数据集上成立</li><li><strong>理论分析</strong>：证明所有两权重引导规则（包括已有的吸引、排斥、双分支规则）都沿同一条对比方向作用，规则仅决定增益；并推导出可测量的<strong>支架比（scaffold ratio）&lt; 1</strong> 的有效性条件，此时一条轨迹级标签即可定位误差、无需步级标注或 critic</li><li><strong>实用框架 CALM</strong>（Contrast At the Last Mile）：通过结果条件化训练（OCT）和对比去噪引导（CDG），将二值结果标签转化为世界动作模型去噪时的修正信号</li><li><strong>实验验证</strong>：在六个真实机器人任务上，CALM 较最强基线平均成功率提升 <strong>12.8 个百分点</strong>，且在每个任务上均有提升；当混入非支架失败使支架比升至 1.08 时增益消失，与理论预测一致</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li><strong>Last-Mile 审计协议</strong>：对齐轨迹后拟合成功支架（成功轨迹的逐步均值位姿）及其容差包络，计算失败轨迹在收回前窗口的预收回覆盖率 C_int；C_int ≥ 0.6 判定为 last-mile</li><li><strong>结果条件化训练（OCT）</strong>：在 <strong>Cosmos Policy</strong> 世界动作模型（WAM）上，用成功、失败、[NULL] 三种结果 token 训练单一去噪器（null dropout 概率 0.15），采用 EDM 损失，目标按 70/30 分配于动作块与未来观测，成功：失败小批量比为 2:1，无需 critic、奖励模型或辅助损失</li><li><strong>对比去噪引导（CDG）</strong>：在每个去噪步组合三支预测，权重默认 (λ+, λ-) = (2,1)，吸引样本趋向成功、排斥其远离失败；该配置位于“无 null 线”上，推理时只需评估成功与失败两支</li><li><strong>三步配方</strong>：先审计失败池（训练前用审计门控筛查污染）→ 用结果 token 训练 OCT → 以 (2,1) 权重进行 CDG 采样</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li><strong>硬件平台</strong>：Franka Research 3 机械臂，腕部 D405 相机 + 前方 D435 相机</li><li><strong>六个细粒度真实机器人任务</strong>：位姿类（Tube Insertion、Peg Insertion）、朝向类（Card Slotting、Cup Hanging）、稳定性类（Block Stacking、Cup Stacking）</li><li><strong>数据规模</strong>：每任务 50 条轨迹（仅成功 50S 或 40 成功 + 10 失败 40S+10F）；审计语料含 132 条完整遥操作失败，另有六名操作员为 28 个任务采集的 3K+ 条遥操作轨迹（约 82% 失败为 last-mile）；公开 <strong>REASSEMBLE</strong> 语料用于交叉验证</li><li><strong>模型规模</strong>：基于 <strong>Cosmos-Predict2-2B</strong>（2B 参数）微调的 Cosmos Policy 世界动作模型，视频预训练骨干</li><li><strong>推理资源</strong>：单张 RTX 4090，5 步 EDM 采样、5 Hz 重规划，三支批量时单次动作调用 78 ms，帧到指令延迟 102 ms</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li><strong>评估设置</strong>：每任务 30 次 rollout、来自 30 个共享初始配置，共 180 次 rollout；报告 Wilson 95% 区间、Newcombe 差值区间、双比例 z 检验及精确 McNemar p 值</li><li><strong>基线</strong>（覆盖三类失败处理方式）：<strong>Cosmos Policy</strong> 与 <strong>π0.5</strong>（丢弃失败，50S）、两者在混合 40S+10F 上模仿学习、Cosmos Policy Best-of-N 选择、π0.5 + DPO（排序）、同骨干单独训练的结果分类器引导（critic 式）</li><li><strong>控制实验</strong>：Cosmos Policy（40S）48.9%、（50S）52.8%、退化 outcome-CFG 53.3%、Context-CFG 58.9% 等，隔离 CALM 各组件的贡献</li><li><strong>主要结果</strong>：CALM 较 6 个基线中最强者平均提升 12.8 个百分点，所有任务均提升；较同骨干结果分类器高 8.9 个百分点</li><li><strong>条件验证</strong>：将一半遥操作失败替换为构造的非支架执行后，支架比升至 1.08，成功率降至仅吸引引导水平，验证了有效性条件；审计门控保留 96% 自然失败、拒绝 93% 非支架执行，可在训练前预警失败池污染</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.30380/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.30283/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

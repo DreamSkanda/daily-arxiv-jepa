@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="论文聚焦于流匹配（flow-matching）VLA 策略中的动作生成：动作生成可视为在多模态条件下的“源到动作”（source-to-action）过程，而源分布决定了生成的初始状态 现有条件源（conditioned-source）方法虽然用上下文相关的分布替代固定高斯源，但标准模仿学习只独立监督每条 source-to-action 路径，无法在同一训练样本内显式比较不同候选起点 论文提出核心问题：流匹配动作头如何不仅学习生成应从哪里开始，还要学会判断哪个候选起点能产生更好的终端动作，并提出 Flow-GRO 来解决该问题" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.30686">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.30686" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.30686" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">论文聚焦于流匹配（flow-matching）VLA 策略中的动作生成：动作生成可视为在多模态条件下的“源到动作”（source-to-action）过程，而源分布决定了生成的初始状态</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.30686.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.30686.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.30686.webp" alt="Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">Nanyang Technological University（南洋理工大学）</p>
+        <ul class="article-facts"><li>arXiv 2612.30686</li><li>6 节精读</li><li>约 8 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li><strong>Nanyang Technological University</strong>（南洋理工大学）</li><li><strong>Fudan University</strong>（复旦大学）</li><li><strong>Beijing University of Posts and Telecommunications</strong>（北京邮电大学）</li><li>通讯作者：Ziwei Wang（NTU），论文代码开源于 GitHub（BofangJia/Flow-GRO）</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>论文聚焦于流匹配（flow-matching）VLA 策略中的动作生成：动作生成可视为在多模态条件下的“源到动作”（source-to-action）过程，而源分布决定了生成的初始状态</li><li>现有条件源（conditioned-source）方法虽然用上下文相关的分布替代固定高斯源，但标准模仿学习只独立监督每条 source-to-action 路径，无法在同一训练样本内显式比较不同候选起点</li><li>论文提出核心问题：<strong>流匹配动作头如何不仅学习生成应从哪里开始，还要学会判断哪个候选起点能产生更好的终端动作</strong>，并提出 Flow-GRO 来解决该问题</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li>提出 <strong>Flow-GRO</strong>，一种条件源动作头：通过比较成对候选起点产生的终端动作（terminal actions），并用组相对权重（group-relative weights）更新预测的源均值</li><li>提出<strong>线性路径状态匹配</strong>（Linear Path-State Matching），联合训练条件源分布与用于候选比较和确定性推理的有限步 source-to-action 过程</li><li>设计 <strong>Action Positional Embedding (APOS)</strong> 和 <strong>Action Self-Attention (ASA)</strong> 强化动作建模，并通过 <strong>Attention Memory</strong> 仅经动作条件注入近期执行历史</li><li>通过渐进式设计研究（source 比较、action 建模、history 条件化三阶段）确定最终策略设计，并在仿真与真实机器人上验证长程操作、训练效率与多任务部署能力</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li><strong>条件源分布</strong>：源分支从多层 VLM 特征与机器人状态预测因子化高斯源分布（均值 μ_t 与方差 σ_t），推理时从均值确定性出发；动作条件分支提供多模态条件 token 引导生成过程</li><li><strong>GRO（Group-Relative Optimization）</strong>：在预测源均值周围构造 G 个成对（对偶/antithetic）候选起点，经过相同的 K 步 source-to-action 映射计算终端动作误差，归一化为组内相对权重（低误差候选吸引均值、高误差候选排斥均值），以停梯度代理目标更新源均值；候选组仅用于训练，推理走单条确定性路径</li><li><strong>线性路径状态匹配</strong>：将递归更新产生的动作状态与从源起点到专家动作的线性目标路径匹配（Smooth L1 损失），同时监督采样源路径与预测均值路径</li><li><strong>动作建模</strong>：APOS 编码未来执行位置（在 K 次更新间共享），ASA 在多模态交叉注意力前建模 H 个未来动作间的依赖；门控初始化为零保证训练稳定</li><li><strong>Attention Memory</strong>：将带掩码的 W 步动作历史压缩为 M 个当前条件化的记忆 token，以门控方式附加到动作条件上，源条件与 VLM 特征流保持不变</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li>仿真基准：<strong>LIBERO</strong>（四个套件：Spatial、Object、Goal、Long），重点在 <strong>LIBERO-Long</strong> 长程任务</li><li>迁移实验：将 Flow-GRO 迁移至 <strong>π0.5</strong>（3B backbone）流匹配 VLA</li><li>训练开销：四个 LIBERO 套件联合训练仅需 <strong>96 GPU-hours</strong>（对比 π0.5 SFT 需超过 96 GPU-hours，在线 RL 方法需超过 1536 GPU-hours）</li><li>真实世界评估：真实机器人上的长程与多任务操作场景</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li><strong>LIBERO-Long 公式对比</strong>：标准流匹配（固定高斯源）94.6%；条件源 + 路径状态监督 92.6%，加 GRO 提升至 95.2%；完整 <strong>Flow-GRO 达到 98.0%</strong>（在速度监督下加 GRO 反而降至 86.0%，证明路径状态监督与 GRO 组合的必要性）</li><li><strong>π0.5 迁移</strong>：Flow-GRO 将平均成功率从 <strong>96.9% 提升至 98.4%</strong>，且训练计算量（96 GPU-hours）低于 π0.5 SFT，也大幅优于需 &gt;1536 GPU-hours 的在线 RL 方法（π_RL-Flow-SDE 97.9%、π_RL-Flow-Noise 98.3%、π-StepNFT 94.0%）</li><li><strong>LIBERO 四套件对比</strong>：优于 Cocos（平均 94.8%）、ResVLA（96.6%）、NORA-1.5（95.0%）、ARFM（92.1%）等条件源与离线优化方法；与 OpenVLA-OFT（97.1%）、π0（94.2%）、π0.5（96.9%）等大型模仿策略相当；SimpleVLA-RL（99.1%）为最强在线 RL 基线</li><li>结论：基于示范的低成本源优化（GRO）可达到与昂贵在线 RL 相当的性能，同时在长程操作、训练效率与真实机器人多任务部署上表现出显著优势</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.31228/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">Refusal Does Not Reliably Generalize When Models Are Embodied</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.30683/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

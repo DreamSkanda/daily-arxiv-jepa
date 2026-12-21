@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="提出 Drift-WAM，一种直接训练一步式世界-动作模型（World-Action Model, WAM）的方法，无需预训练多步教师模型或单独蒸馏阶段。 针对现有 WAM 在闭环机器人控制中因多步采样导致的高延迟，以及简单将采样步数降为一步后成功率大幅下降的问题。 通过为视频分支设计 Future Video Alignment (FVA)，为动作分支设计 drifting loss，使两个分支均只需一次前向计算即可生成动作块。" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.29867">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.29867" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.29867" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">提出 Drift-WAM，一种直接训练一步式世界-动作模型（World-Action Model, WAM）的方法，无需预训练多步教师模型或单独蒸馏阶段。</p>
+        <figure class="article-figure"><div class="note-cover" style="--cover-from: #316b57; --cover-to: #8bb174; --cover-spot: #d9e7c7; --cover-ink: #fbfff6" aria-hidden="true">
+  <p class="note-cover-title">Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models</p>
+</div></figure>
+        <p class="article-unit">Meta</p>
+        <ul class="article-facts"><li>arXiv 2612.29867</li><li>6 节精读</li><li>约 7 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li><strong>Meta</strong></li><li><strong>KAIST</strong></li><li><strong>Meta FAIR</strong></li><li>作者 Juil Koo 在 Meta 实习期间完成该工作（同时隶属 KAIST），其他作者来自 Meta、Meta FAIR 和 KAIST。</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>提出 <strong>Drift-WAM</strong>，一种直接训练<strong>一步式世界-动作模型（World-Action Model, WAM）</strong>的方法，无需预训练多步教师模型或单独蒸馏阶段。</li><li>针对现有 WAM 在闭环机器人控制中因多步采样导致的高延迟，以及简单将采样步数降为一步后成功率大幅下降的问题。</li><li>通过为视频分支设计 <strong>Future Video Alignment (FVA)</strong>，为动作分支设计 <strong>drifting loss</strong>，使两个分支均只需一次前向计算即可生成动作块。</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li>提出 <strong>Drift-WAM</strong> 训练配方，直接训练一步式 WAM，避免依赖多步教师和独立蒸馏阶段。</li><li>发现动作预测性能主要取决于单次视频特征中包含的未来信息，而不是生成视频的视觉质量；据此提出 <strong>FVA</strong> 直接监督单次特征学习未来信息。</li><li>将 <strong>drifting loss</strong> 引入动作分支，实现一步式多模态动作分布建模；并按动作分量（如连续关节角度、二元夹爪指令）分别计算 drift 场，避免不同统计特性分量之间的干扰。</li><li>在 <strong>RoboTwin 2.0</strong>、<strong>LIBERO</strong>、<strong>LIBERO-Plus</strong> 及真实机器人实验中，Drift-WAM 在同类一步式 WAM 中取得最高成功率；<strong>RoboTwin 2.0 平均成功率 92.6%，延迟仅 45.5 ms/动作块</strong>。</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li>保留预训练视频扩散 Transformer（<strong>video DiT</strong>）作为视频分支，并使用独立动作分支从视频中间特征解码动作；两分支通过 video-action mixture of transformers 耦合，动作块读取视频 keys/values。</li><li><strong>FVA（Future Video Alignment）</strong>：在线网络用纯高斯噪声填充未来视频槽得到单次特征；目标网络（EMA）用部分加噪的 ground-truth 未来帧提取目标特征；对选定视频块的未来 token 的 key/value 施加余弦相似度损失，训练单次特征显式捕获未来信息。</li><li><strong>drifting loss</strong>：动作分支将动作噪声一次性映射为整个动作块；对每个动作分量的完整轨迹分别计算吸引力/排斥力（drift field），并通过固定点回归（stop-gradient）使采样分布逼近演示动作分布。</li><li>最终损失由视频流匹配损失、辅助动作流匹配损失、FVA 损失和 drift 损失加权组成，推理时视频分支与动作分支各只执行一次前向。</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li>使用 <strong>RoboTwin 2.0</strong>（50 个任务）、<strong>LIBERO</strong>（Spatial / Object / Goal / Long 四个套件）、<strong>LIBERO-Plus</strong> 以及自定义真实机器人演示任务。</li><li>视频分支初始化自预训练 <strong>video DiT</strong>；动作分支为独立 transformer 解码器，具体参数量在提供的论文正文摘要中未明确列出。</li><li>训练资源与硬件细节（GPU 型号/数量）在提供的摘要文本中未明确给出；论文附录提及 training cost，但具体数值未包含在当前截取内容中。</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li>评估环境与基准：<strong>RoboTwin 2.0</strong>、<strong>LIBERO</strong>、<strong>LIBERO-Plus</strong> 及真实机器人任务，比较 VLA、多步 WAM 与一步式 WAM 基线。</li><li>主要指标：任务成功率（success rate %）、每个动作块的推理延迟（ms）、视频生成质量（<strong>FVD</strong>）及特征对齐度（<strong>CKNNA</strong>）用于分析。</li><li>关键结果：</li></ul>
+<p> - 在 <strong>RoboTwin 2.0</strong> 上，<strong>Drift-WAM</strong> 平均成功率 <strong>92.6%</strong>（Clean 93.5% / Random 91.8%），延迟 <strong>45.5 ms</strong>；优于一步式 <strong>Faster-WAM</strong>（68.9%）和蒸馏基线 <strong>Faster-WAM-CD</strong>（90.8%），并接近多步 <strong>Faster-WAM</strong>（93.1%，175.9 ms）。</p>
+<p> - 在 <strong>LIBERO</strong> 四套件上，Drift-WAM 在一步式 WAM 中取得最佳或次佳的平均成功率。</p>
+<p> - 真实机器人实验中，Drift-WAM 同样取得最高成功率之一，验证了其一步式控制的实际有效性。</p></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.29869/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.29585/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

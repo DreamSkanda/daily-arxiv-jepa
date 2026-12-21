@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="研究流式视觉-语言-动作（Flow-VLA）策略的强化学习信用分配问题：一个动作块通过多个去噪步骤生成，但环境只返回一个优势值 提出 Denoising-Aware Policy Credit (DAPC) 框架，包含两种变体：DAPC-Static（固定调度）和 DAPC-Learned（基于评论家学习信用），并系统比较它们在异步在线学习中的效果 核心目标是回答“固定调度与学习信用分配相比，哪个更有效？在什么条件下？”这一问题" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.30083">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.30083" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.30083" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">研究流式视觉-语言-动作（Flow-VLA）策略的强化学习信用分配问题：一个动作块通过多个去噪步骤生成，但环境只返回一个优势值</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.30083.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.30083.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.30083.webp" alt="One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">华为技术有限公司（中国）：Lang Qin、Jingwen Li、Xiang Wang、Xiaowen…</p>
+        <ul class="article-facts"><li>arXiv 2612.30083</li><li>6 节精读</li><li>约 7 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li><strong>华为技术有限公司</strong>（中国）：Lang Qin、Jingwen Li、Xiang Wang、Xiaowen Dong、Qinghai Guo</li><li><strong>华为技术有限公司</strong>（瑞士）：Juan Gabriel Kostelec、Christos Sourmpis、Axel Laborieux</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>研究流式视觉-语言-动作（Flow-VLA）策略的强化学习信用分配问题：一个动作块通过多个去噪步骤生成，但环境只返回一个优势值</li><li>提出 <strong>Denoising-Aware Policy Credit (DAPC)</strong> 框架，包含两种变体：<strong>DAPC-Static</strong>（固定调度）和 <strong>DAPC-Learned</strong>（基于评论家学习信用），并系统比较它们在异步在线学习中的效果</li><li>核心目标是回答“固定调度与学习信用分配相比，哪个更有效？在什么条件下？”这一问题</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li><strong>精确分解</strong>：将学习信用分解为解析调度、基线差距项和链内修正项三项，并设计 <strong>Analytic 消融</strong>（仅保留解析调度、丢弃评论家预测）来隔离评论家的实际贡献</li><li><strong>预算感知评估</strong>：在异步强化学习设置中同时报告“匹配更新数”和“匹配接收数据量”两种预算对比，揭示数据供应差异对结论的影响</li><li><strong>受控实验研究</strong>：在 <strong>π0/LIBERO</strong> 基准上对基线、两种 DAPC 变体及消融进行完整比较，包括 <strong>LIBERO-Long</strong> 完整运行和 <strong>FlowNoise</strong> 基线，并给出实用选择指南</li><li><strong>归一化分析</strong>：证明联合归一化可以将固定权重转化为带符号的、逐步骤依赖的信用，从而影响参数更新方向</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li>将去噪步骤的信用规则统一为 <code>c_{t,τ} = w_τ A_t + r_{t,τ}</code> 形式，其中 <code>A_t</code> 为时间优势，<code>w_τ</code> 为步骤权重，<code>r_{t,τ}</code> 为剩余项</li><li><strong>DAPC-Static</strong> 使用固定晚期步骤权重 <code>w_τ = (τ+1)/K</code>，剩余项为零；<strong>DAPC-Learned</strong> 使用评论家 <code>V_τ</code> 预测部分去噪动作的价值，并用混合信用 <code>αA + (1-α)(y_τ - V_τ)</code>，其中 <code>y_τ</code> 为去噪链上的 Bellman 目标</li><li>评论家训练目标包含 Huber 回归、锚点项（将纯噪声步骤价值与当前时间价值对齐）和单调细化项（确保去噪过程中价值非递减）</li><li>所有方法共享 PPO 裁剪目标、行为权重校正和负信用双裁剪；归一化采用跨样本、跨步骤、跨进程的联合标准化</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li><strong>数据集</strong>：LIBERO 基准的四个子集——<strong>Goal</strong>、<strong>Spatial</strong>、<strong>Object</strong>、<strong>Long</strong>；评估使用每个子集 10 个任务、每任务 50 个固定重置 ID（共 500 回合/checkpoint）</li><li><strong>模型</strong>：基于监督微调（SFT）的 <strong>π0</strong> 流匹配 VLA 模型，去噪步数 <code>K=4</code>，执行块长度为 5</li><li><strong>训练资源</strong>：32 个训练环境，4 个加速器（GPU/TPU），全局批次 2048，微批次 64，2 个 rollout epochs 和 4 个 PPO epochs，共 400 次外层更新</li><li><strong>异步数据供应</strong>：学习者从固定容量存储（Goal 为 14，Spatial/Object 为 16）中采样，不同方法因更新速度差异而接收不同数量的新鲜数据</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li><strong>评估协议</strong>：在更新 50 至 400 之间每 25 步保存检查点，以 8 个主检查点（50, 100, ..., 400）均值和最终更新 400 的成功率为指标；使用确定性 ODE 去噪进行评估</li><li><strong>关键结果</strong>：DAPC-Static 在 Goal 和 Spatial 上显著优于单步 PPO（按更新数对比，Goal +6.40pp，Spatial +7.00pp）；在 Goal 上也优于 DAPC-Learned（-3.70pp）</li><li><strong>DAPC-Learned</strong> 在 Object 上最后 100 次更新维持在 <strong>98.2–99.0%</strong>，而 Static 跌至 77.8%；在 LIBERO-Long 上 Learned 最终 <strong>82.2%</strong> 对 Static 的 <strong>74.6%</strong>，领先显著</li><li><strong>Analytic 消融</strong>：保留 Learned 的解析调度但丢弃评论家后，在 Goal 上超过 Learned（+3.30pp 按更新数），在 Object 上保住大部分晚期稳定性（更新 400 时 95.6%）</li><li><strong>FlowNoise 基线</strong>：在 Object 上以 97.6% 的均值/终值领先所有 DAPC 方法，但在 Goal 和 Long 上表现较差（Goal 70.3%，Long 50.9%）</li><li>结论指出固定调度本身就是一个强基线，学习修正的收益取决于任务和训练预算，没有一种变体在所有套件上全面胜出</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.30140/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.30082/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">RoLT: Robot Learning with Text</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

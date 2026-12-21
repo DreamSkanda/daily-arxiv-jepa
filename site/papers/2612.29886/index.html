@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="针对现有世界-动作模型（WAMs）依赖 RGB 视频预测、缺乏 3D 几何结构和跨视角一致性的问题，提出 GC-WAM（Geometry Consistent World-Action Model），以度量深度预测作为主要未来状态监督信号，学习世界一致的几何表示。 通过受控研究发现 RGB 预测特征几何可及性弱，而深度监督结合跨视角一致性可显著提升机器人操作鲁棒性，尤其在相机扰动下。 在 LIBERO Plus 和 RobotTwin 基准上验证，GC-WAM 大幅超越 RGB 基线，证明几何优先的世界建模对鲁棒操作的价值。" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.29886">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.29886" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.29886" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">针对现有世界-动作模型（WAMs）依赖 RGB 视频预测、缺乏 3D 几何结构和跨视角一致性的问题，提出 GC-WAM（Geometry Consistent World-Action Model），以度量深度预测作为主要未来状态监督信号，学习世界一致的几何表示。</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.29886.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.29886.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.29886.webp" alt="GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">中国科学院自动化研究所（Institute of Automation, Chinese Academ…</p>
+        <ul class="article-facts"><li>arXiv 2612.29886</li><li>6 节精读</li><li>约 7 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li><strong>中国科学院自动化研究所</strong>（Institute of Automation, Chinese Academy of Sciences）</li><li><strong>小米通信技术有限公司</strong>（Xiaomi Communications Co Ltd）</li><li><strong>澳门大学</strong>（University of Macau）</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>针对现有世界-动作模型（WAMs）依赖 RGB 视频预测、缺乏 3D 几何结构和跨视角一致性的问题，提出 <strong>GC-WAM</strong>（Geometry Consistent World-Action Model），以度量深度预测作为主要未来状态监督信号，学习世界一致的几何表示。</li><li>通过受控研究发现 RGB 预测特征几何可及性弱，而深度监督结合跨视角一致性可显著提升机器人操作鲁棒性，尤其在相机扰动下。</li><li>在 <strong>LIBERO Plus</strong> 和 <strong>RobotTwin</strong> 基准上验证，GC-WAM 大幅超越 RGB 基线，证明几何优先的世界建模对鲁棒操作的价值。</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li>对 WAMs 的预测监督进行受控研究，系统分析冻结特征的几何可及性、跨视角一致性与策略性能之间的关联。</li><li>提出 <strong>GC-WAM</strong>，用未来度量深度预测替代 RGB 视频预测，并结合双向校准引导的局部特征对齐，保留 RGB 到动作的部署能力。</li><li>引入基于 InfoNCE 的跨视角世界一致性损失，在不同视点间对齐同一场景点的局部描述子，学习视角不变几何表示。</li><li>设计 geometry-first 两阶段训练方案：阶段一仅学习深度预测和跨视角一致性，阶段二联合优化几何与动作，稳定鲁棒 3D 表示的涌现。</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li>采用单一 Mixture-of-Transformers（MoT）骨干，输入单帧 RGB 观察和语言指令，联合预测未来深度视频和动作块。</li><li>未来深度预测：使用度量深度作为目标，引入 per-view 深度归一化（相机特定参数）保留几何细节，通道复制适配 VAE 输入，并用 flow matching 训练深度与动作专家。</li><li>跨视角世界一致性：利用相机标定和度量深度建立几何对应，通过共享线性投影提取对比描述子，采用双向 InfoNCE 损失对齐同一场景点特征，仅应用于首帧 token 以保持空间布局。</li><li>两阶段训练：阶段一仅深度预测与跨视角一致性损失（无动作监督），阶段二加入动作监督并保留全部几何目标；视频专家初始化自 <strong>Wan2.2-TI2V-5B</strong> 视频基础模型，动作专家采用 Fast-WAM 插值权重。</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li>数据集：<strong>LIBERO Origin</strong>、<strong>LIBERO Plus</strong>（含 layout、camera、robot、language、light、background、sensor noise 七个扰动维度）、<strong>RobotTwin 2.0</strong>（Clean2Clean 和 Clean2Random）。</li><li>模型规模：视频专家基于 <strong>Wan2.2-TI2V-5B</strong>（约 5B 参数）视频基础模型，动作专家采用 Fast-WAM 的插值动作权重；整体为 MoT 架构，共享线性投影头随机初始化。</li><li>训练资源：论文未明确列出 GPU 数量或具体硬件配置，但训练设置遵循 <strong>Fast-WAM</strong>，使用公开视频基础模型和优化器/学习率调度。</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li>评估基准：LIBERO Origin 四个套件；LIBERO Plus 七个扰动维度；RobotTwin 2.0 的 Clean2Clean (C2C) 和 Clean2Random (C2R)。</li><li>主要评估指标：任务成功率（% success rate）。</li><li>关键实验结果：GC-WAM 在 LIBERO Origin 达到 <strong>98.5%</strong>（scratch）和 <strong>98.4%</strong>（pretrain）；在 LIBERO Plus 平均 <strong>79.7%</strong>（scratch），比 RGB 基线 Fast-WAM 提升 <strong>+29.8 pp</strong>，embodied pre-training 后达 <strong>82.3%</strong>；在 RobotTwin C2C 达 <strong>85.4%</strong>（scratch）和 <strong>88.5%</strong>（pretrain），C2R 提升至 <strong>27.5%</strong>。</li><li>消融研究显示两阶段训练是主要增益来源，深度目标优于 RGB 和 RGB-Depth，且跨视角一致性进一步提升视角鲁棒性。</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.29910/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">EventVLA: Where Actions Meet the World</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.29869/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

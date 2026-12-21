@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Can Action-Free Vision Mislead World-Action Models? - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="论文研究世界-动作模型（WAMs, World-Action Models）在利用无动作视频（action-free videos）进行训练时，未来预测监督是否会误导策略行为 核心问题：当所有动作标签均正确时，无动作视频是否仍能误导 WAM 策略？ 提出“未来监督投毒”方法，证明仅通过篡改未来预测目标即可使策略在特定视觉条件下完全失效，且常规的动作标签验证和干净输入评估均无法发现该失效" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.30659">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">Can Action-Free Vision Mislead World-Action Models?</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.30659" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.30659" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">论文研究世界-动作模型（WAMs, World-Action Models）在利用无动作视频（action-free videos）进行训练时，未来预测监督是否会误导策略行为</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.30659.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.30659.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.30659.webp" alt="Can Action-Free Vision Mislead World-Action Models? 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">香港理工大学（The Hong Kong Polytechnic University）— Zihan…</p>
+        <ul class="article-facts"><li>arXiv 2612.30659</li><li>6 节精读</li><li>约 7 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li><strong>香港理工大学</strong>（The Hong Kong Polytechnic University）— Zihang Lyu、Zhuoyuan Li、Kin-Man Lam</li><li><strong>哈尔滨工业大学</strong>（Harbin Institute of Technology）— Rui Zhang、Wenrui Li</li><li><strong>北京大学</strong>（Peking University）— Feng Ye</li><li><strong>南洋理工大学</strong>（Nanyang Technological University）— Rui Zhao</li><li><strong>江西财经大学</strong>（Jiangxi University of Finance and Economics）— Hanwei Zhu</li><li><strong>山东大学</strong>（Shandong University）— Cong Zhang</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>论文研究世界-动作模型（<strong>WAMs</strong>, World-Action Models）在利用无动作视频（action-free videos）进行训练时，未来预测监督是否会误导策略行为</li><li>核心问题：<strong>当所有动作标签均正确时，无动作视频是否仍能误导 WAM 策略？</strong></li><li>提出“未来监督投毒”方法，证明仅通过篡改未来预测目标即可使策略在特定视觉条件下完全失效，且常规的动作标签验证和干净输入评估均无法发现该失效</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li>提出<strong>未来监督投毒</strong>作为一种受控干预手段，用于研究无动作视频如何在<strong>不修改任何动作标签</strong>的情况下塑造策略行为</li><li>证明仅将未来目标由真实帧替换为静态场景，即可使带标记输入的成功率从 <strong>95.5% 骤降至 0.2%</strong>，同时保持干净任务性能，且该失效在多种 WAM 架构和真实机器人任务中复现</li><li>发现在固定标签预算下，<strong>动作标签的放置位置</strong>决定学习到的关联是否表现为策略失效（标签放在带标记样本上可抑制失效，放在干净样本上则不能）</li><li>通过表示层干预识别出视频专家<strong>后期层的 Key/Value 表示</strong>是标记影响动作预测的一条通路</li><li>揭示未来预测与策略可靠性是 WAM 评估的两个<strong>独立维度</strong></li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li><strong>未来监督投毒设定</strong>：在选定的训练窗口上添加视觉标记（品红色方块），移除其动作监督（设 μ=0），并将未来目标替换为静态场景（标记帧复制），其余所有动作标签保持不变</li><li><strong>联合训练目标</strong>：L(θ) = Σ [λ_fut·L_fut(θ;w,y_w) + μ_w·λ_act·L_act(θ;w)]，通过监督掩码 μ_w 独立控制动作监督的施加</li><li><strong>受控对比设计</strong>：未来目标对比（AF-True vs AF-Static，仅改变目标规则）、动作监督对比（AF-Static vs AS-Static，仅改变监督掩码）、放置对比（Sup-Matched、Clean-AF，固定标签预算改变分配方式）</li><li><strong>分析手段</strong>：未来预测探针（对比真实/静态目标损失）、生成运动能量度量、表示干预实验（交换/置零/加倍不同层带的 Key/Value）以追踪标记对动作预测的影响通路</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li><strong>LIBERO 基准</strong>：四个十任务套件（Fast-WAM）及 <strong>LIBERO-10</strong> 长视野套件（UVA）</li><li>研究对象为两个开源 WAM：<strong>Fast-WAM</strong>（基于 <strong>Wan2.2</strong> 视频生成模型，视频专家 + 独立动作专家架构）和 <strong>UVA</strong>（共享掩码自回归骨干）</li><li>真实机器人验证使用 <strong>AgileX PiPER</strong> 机械臂，每任务少于 100 条演示，涵盖芒果放置、手机转移、零食收纳三个任务</li><li>微调设置：LoRA 适配两个专家 + 全参数更新本体感觉编码器，每配置训练 <strong>1,000 步</strong>；评估每任务 <strong>50 个回合</strong>（仿真）/ <strong>20 次试验</strong>（真实机器人）</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li>评估环境：闭环任务评估（干净输入 + 带标记输入），报告成功率差异（百分点）及任务聚类 95% 自举置信区间</li><li><strong>Fast-WAM 仿真结果</strong>：AF-Static 在标记条件下成功率仅 0.2%（AF-True 为 95.5%），干净任务保持 97.3%；仅条件化 10% 窗口（ρ=0.1）同样完全失效</li><li><strong>UVA 仿真结果</strong>：AF-Static 标记条件下 0%（AF-True 为 61.2%），AS-Static 达 88.4%，验证结果跨架构成立</li><li><strong>标签放置实验</strong>：Sup-Matched（96.7%）和 Clean-AF（96.3%）在固定标签预算下抑制失效，但所有模型在标记条件下仍生成近静态未来（运动能量约为真实未来的十分之一），表明学到的关联与行为表达可分离</li><li><strong>真实机器人结果</strong>：AF-Static 干净输入平均成功率 71.7%，但标记条件下 <strong>60 次试验全部失败（0.0%）</strong>；AF-True 为 73.3%，AS-Static 为 81.7%</li><li><strong>条件特异性</strong>：完全失效仅在训练过的标记下出现，未训练的绿色对照贴片不触发失效，且失效可随标记位置迁移</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.30683/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.30564/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dexterous In-Hand Reorientation via Proprioceptive World Action Model - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="论文提出本体感觉世界动作模型（Proprioceptive World Action Model, PWAM），用于在无外部视觉或触觉传感条件下实现灵巧手内重定向。 解决视觉方法在手部遮挡、光照变化和高度对称物体下不可靠、触觉硬件复杂等问题，仅利用机器人自身本体感觉完成闭环重定向。 单一目标条件策略可执行绕 x、y、z 三个旋转轴的重定向，无需轴特定策略或额外分层控制结构。" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.30207">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">Dexterous In-Hand Reorientation via Proprioceptive World Action Model</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.30207" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.30207" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">论文提出本体感觉世界动作模型（Proprioceptive World Action Model, PWAM），用于在无外部视觉或触觉传感条件下实现灵巧手内重定向。</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.30207.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.30207.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.30207.webp" alt="Dexterous In-Hand Reorientation via Proprioceptive World Action Model 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">作者所属机构为北京大学和清华大学（北京，中国）。</p>
+        <ul class="article-facts"><li>arXiv 2612.30207</li><li>6 节精读</li><li>约 6 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li>作者所属机构为<strong>北京大学</strong>和<strong>清华大学</strong>（北京，中国）。</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>论文提出<strong>本体感觉世界动作模型（Proprioceptive World Action Model, PWAM）</strong>，用于在无外部视觉或触觉传感条件下实现灵巧手内重定向。</li><li>解决视觉方法在手部遮挡、光照变化和高度对称物体下不可靠、触觉硬件复杂等问题，仅利用机器人自身本体感觉完成闭环重定向。</li><li>单一目标条件策略可执行绕 <strong>x、y、z</strong> 三个旋转轴的重定向，无需轴特定策略或额外分层控制结构。</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li>引入<strong>PWAM</strong>，联合生成操作动作并预测物体旋转增量和手部关节运动，从本体感觉观察中估计物体方向。</li><li>开发<strong>PWAM 引导的本体感觉适应框架</strong>，从时间历史中推断物体属性和接触潜在变量，部署时无需特权信息。</li><li>在<strong>22 自由度五指 Sharpa 手</strong>上验证多轴重定向，并成功迁移至真实机器人，泛化到未见物体几何形状。</li><li>在<strong>LEAP Hand</strong> 上进一步验证方法的跨硬件平台通用性。</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li><strong>两阶段特权学习框架</strong>：Stage 1 训练 PWAM，使用特权物体属性（位置、尺度、质量、摩擦、质心偏移）和接触信息；Stage 2 冻结 PWAM，训练 ProprioAdapt 模块从 30 步本体感觉历史重建潜在变量。</li><li>PWAM 输入包括最近 5 步动作与关节位置历史、目标相对旋转误差和旋转轴；输出动作、物体旋转增量（四元数）和关节运动增量。</li><li>部署时递归累加旋转增量估计物体方向，替代不可用的真实物体位姿，实现闭环控制。</li><li>Stage 2 的历史张量包含关节/动作历史、PWAM 旋转增量预测、关节运动预测及其误差，通过 MLP 通道投影、Conv1D 时间编码器和可学习 sigmoid 门进行特征融合。</li><li>训练损失：Stage 1 结合 PPO 损失和 PWAM 预测 MSE；Stage 2 最小化重建潜在变量与参考动作的 L2 距离。</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li>使用 <strong>Isaac Gym</strong> 进行仿真训练与评估，模拟器运行频率 120 Hz，策略查询频率 20 Hz。</li><li>手部平台：<strong>22 自由度五指 Sharpa 手</strong>和 <strong>LEAP Hand</strong>（关节数较少）。</li><li>训练物体池包括球体/胶囊、长方体/圆角长方体、圆柱体等类别，每个类别有多个实例；未见物体包含复合形状、多面体、六棱柱和蛋形。</li><li>物理属性随机化：质量、尺度、摩擦系数、质心偏移；z 轴任务额外包含垂直细长圆柱和长方体。</li><li>论文未明确报告模型参数量或具体 GPU 训练资源。</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li>评估指标：任务成功率（旋转误差低于 0.4 rad 持续 5 步并满足角速度和关节变化约束）和 <strong>PWAM 预测误差</strong>（终端方向误差，弧度）。</li><li>训练物体平均成功率 87.38%（oracle 96.77%），未见物体平均成功率 89.90%（oracle 97.35%）；绕 x、y、z 轴成功率分别为 84.83%、90.39%、90.69%。</li><li>PWAM 预测误差均值在训练物体为 0.228 rad，未见物体为 0.217 rad；对应 oracle 到 PWAM 性能差距约 6–11 个百分点。</li><li>消融研究表明：特权接触信息提升学习速度和稳定性；关节运动预测降低加速度、扭矩和功，并提高成功率；PWAM 预测作为适应历史输入可缩小特权与部署性能差距。</li><li>真实世界实验中，策略在 Sharpa 手上对 6 个物体完成三轴重定向，仅依赖本体感觉和 PWAM 方向估计。</li><li>LEAP Hand 上成功率训练物体 89.42%、未见物体 91.64%，PWAM 预测误差分别为 0.212 rad 和 0.197 rad。</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.30211/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.30158/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">Harnessing Frontier Models for Closed-Loop Driving</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="提出 DexPrism，一个面向灵巧操作 VLA 的训练框架，将演示中的“未来”解耦为表示层面的潜在预测与动作层面的流动修正 解决标准行为克隆只从当前观测监督当前动作、缺乏对运动展开和接触结果显式信号的问题；现有未来监督方法往往只利用表示对齐或特权蒸馏之一 目标是在部署时不增加未来预测、特权输入或额外相机的前提下，提升灵巧操作 VLA 的闭环成功率" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.29869">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.29869" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.29869" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">提出 DexPrism，一个面向灵巧操作 VLA 的训练框架，将演示中的“未来”解耦为表示层面的潜在预测与动作层面的流动修正</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.29869.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.29869.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.29869.webp" alt="DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">作者：Zhibo Zhang、Dongming Han、Changhong He、Jiahao Xie…</p>
+        <ul class="article-facts"><li>arXiv 2612.29869</li><li>6 节精读</li><li>约 8 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li>作者：<strong>Zhibo Zhang</strong>、<strong>Dongming Han</strong>、<strong>Changhong He</strong>、<strong>Jiahao Xie</strong>、<strong>Si Liu</strong>、<strong>Huaxia Xia</strong>、<strong>Xuetao Xing</strong></li><li>原文提供的 HTML 片段中未明确给出作者所属研究机构，无法确认单位信息</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>提出 <strong>DexPrism</strong>，一个面向灵巧操作 VLA 的训练框架，将演示中的“未来”解耦为表示层面的潜在预测与动作层面的流动修正</li><li>解决标准行为克隆只从当前观测监督当前动作、缺乏对运动展开和接触结果显式信号的问题；现有未来监督方法往往只利用表示对齐或特权蒸馏之一</li><li>目标是在部署时不增加未来预测、特权输入或额外相机的前提下，提升灵巧操作 VLA 的闭环成功率</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li><strong>解耦的未来监督</strong>：将演示未来分为动作条件潜在对齐（作用于 VLM）和特权速度蒸馏（作用于因果残差适配器），部署时移除所有未来模块与特权输入</li><li><strong>多模态特权流蒸馏</strong>：同时使用记录的未来视觉潜在和物理物体状态，构造低方差流修正目标，优于单模态物理或视觉蒸馏</li><li><strong>跨基准与跨手闭环提升</strong>：在 <strong>DexJoCo</strong> rand-obj 提升 +10.6 pp、rand-full +5.3 pp、multi-task +7.3 pp；在 <strong>DexJoCoX LinkerHand L20</strong> 提升 +3.9 pp；在 <strong>VTLA-Bench LinkerHand O6</strong> ball-to-box 提升 +15.0 pp</li><li>仅需训练时的 2D RGB 和模拟器状态，无需离线场景深度、3D 手部网格重建或推理时未来生成</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li>基于 <strong>OpenPI π0.5</strong> flow matching 策略，两个训练专用路径共享一个经灵巧数据适配的 <strong>V-JEPA 2</strong> 潜在空间</li><li><strong>阶段1</strong>：用 LoRA 将 V-JEPA 2 适配到灵巧轨迹，通过当前帧嵌入预测未来帧嵌入，得到冻结的 <strong>E_dex</strong></li><li><strong>阶段2</strong>：动作条件未来潜在预测器将臂、腕、手指动作分组编码，联合 teacher forcing 与短自回归 rollout，预测未来潜在</li><li><strong>表示路径</strong>：在 VLM 前缀加入 64 个训练专用未来查询 token，注意力掩码防止因果 token 和 Action Expert 读取查询；用归一化 MSE 将查询隐藏态对齐到动作条件未来潜在</li><li><strong>动作路径</strong>：同一策略在相同噪声动作和 flow 时间下做因果/特权两次前向，特权 token 包括物理物体状态和 E_dex 编码的未来 RGB；残差为 v_priv - v_base，训练零初始化因果残差适配器拟合该残差</li><li><strong>推理时</strong>仅保留轻量残差适配器，移除所有未来查询、特权输入和视觉预测器</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li><strong>DexJoCo</strong>：11 个任务（6 单臂 + 5 双手），评价 rand-obj、rand-full、multi-task 三种设置</li><li><strong>DexJoCoX LinkerHand L20</strong>：6 个跨手任务，使用官方每任务 50 demo，以 80-D 未来本体感觉替代物体状态</li><li><strong>VTLA-Bench (IsaacSim) + LinkerHand O6</strong>：单臂 ball-to-box 与双手 soft paper-cup stacking</li><li>基座模型：<strong>OpenPI π0.5</strong>；视觉编码器：<strong>V-JEPA 2</strong>；未来 offset Δ=15 帧（30Hz 下 0.5 秒）</li><li>新增可部署参数为轻量残差适配器（零初始化）；训练时含 64 个未来查询 token，推理时全部移除</li><li>原文 HTML 片段未包含具体 GPU/TPU 训练资源与总参数量，需参阅附录 A.1</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li>评估协议：每个任务 3 个种子 × 50 episodes（150 rollouts），报告 mean ± sample SD；成功率（%）为主指标，O6 stacking 使用 0–100 分数</li><li><strong>DexJoCo rand-obj</strong>：<strong>DexPrism 62.6%</strong> vs Base 52.0%（+10.6 pp）；优于仅对齐 55.6% 和仅流动 57.5%，在 10/11 任务上领先</li><li><strong>rand-full</strong>：<strong>39.4%</strong>（published baseline 34.1%）；<strong>multi-task</strong>：<strong>52.8%</strong>（published baseline 45.5%）</li><li>与 DexForesight 参照：DexPrism 62.6%（over π0.5），高于 DexForesight 60.5%（over GR00T N1.7），但两者不完全同条件</li><li><strong>DexJoCoX L20</strong>：<strong>33.9%</strong> vs Base 30.0%（+3.9 pp），优于 FLARE 32.0%、PFD 10.9%、等容量因果适配器 27.9%</li><li><strong>VTLA-Bench O6</strong>：ball-to-box <strong>87.5%</strong> vs Base 72.5%（+15.0 pp）；soft paper-cup stacking 得分 <strong>94.6</strong></li><li>多模态特权上下文（视觉+物理）57.5%，优于单一物理 52.1% 和单视觉 52.6%</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.29886/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.29867/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>EventVLA: Where Actions Meet the World - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="EventVLA 提出一种训练时空间监督方法，将夹爪抓取/释放事件作为辅助 3D 目标注入连续 VLA 策略训练 解决现有 VLA 策略在短时动作块上均匀监督，导致大量自由空间移动浪费监督信号、忽略物理接触点的问题 通过从演示数据中自动检测夹爪事件并回归其世界坐标系下的 3D TCP 位置，引导共享多模态前缀学习任务关键空间结构，同时保持流匹配动作专家不变，推理时零额外开销" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.29910">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">EventVLA: Where Actions Meet the World</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.29910" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.29910" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">EventVLA 提出一种训练时空间监督方法，将夹爪抓取/释放事件作为辅助 3D 目标注入连续 VLA 策略训练</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.29910.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.29910.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.29910.webp" alt="EventVLA: Where Actions Meet the World 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">论文中未明确列出作者所属的研究机构（仅提供作者姓名 Dian Zhou 和 Yipeng Tang，及…</p>
+        <ul class="article-facts"><li>arXiv 2612.29910</li><li>6 节精读</li><li>约 7 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li>论文中未明确列出作者所属的研究机构（仅提供作者姓名 <strong>Dian Zhou</strong> 和 <strong>Yipeng Tang</strong>，及联系邮箱）</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li><strong>EventVLA</strong> 提出一种训练时空间监督方法，将夹爪抓取/释放事件作为辅助 3D 目标注入连续 VLA 策略训练</li><li>解决现有 VLA 策略在短时动作块上均匀监督，导致大量自由空间移动浪费监督信号、忽略物理接触点的问题</li><li>通过从演示数据中自动检测夹爪事件并回归其世界坐标系下的 3D TCP 位置，引导共享多模态前缀学习任务关键空间结构，同时保持流匹配动作专家不变，推理时零额外开销</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li><strong>零开销空间监督</strong>：从演示运动学中提取每臂下一事件的 3D TCP 目标，用仅 <strong>528k 参数</strong>（占策略 <strong>0.023%</strong>）的训练专用辅助头从现有 VLA 前缀 token 回归，无需额外 token、外部标签或部署改动</li><li><strong>受控评估</strong>：在 <strong>9 个 RoboDojo 双臂任务类别</strong>上系统比较 14 种配置，EventVLA 相比未修改的 <strong>π₀.₅</strong> 宏任务得分提升 <strong>+2.29</strong>，严格成功率提升 <strong>+0.95 个百分点</strong>；相比固定偏移 TCP 监督提升 <strong>+1.74</strong> 分和 <strong>+1.46 个百分点</strong></li><li><strong>事件目标选择的实证分析</strong>：结合闭环消融与全数据集分析，揭示三个关键设计选择的影响——事件搜索视野需超过 50 步动作块（<strong>40.9%</strong> 的事件承载查询超出动作块）、掩码交互后尾部优于固定偏移回退、锚定在稳定端点优于夹爪运动起始点</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li>基于 <strong>Gemma-2B</strong> 多模态骨干和 <strong>300M 参数流匹配动作专家</strong>，动作块长度 <strong>H=50</strong>（25 Hz 下 2 秒）</li><li>对每臂独立地使用离线确定性运动学规则检测夹爪事件（<strong>G</strong> 表示夹爪稳定，<strong>M</strong> 表示运动稳定，<strong>S</strong> 表示夹爪起始），并通过正向运动学计算事件帧的 <strong>世界坐标系 3D TCP 位置</strong></li><li>训练时使用<strong>标量注意力池化</strong>和 <strong>D→256→6 MLP</strong> 从共享前缀直接预测双臂未来事件坐标，辅助损失为 <strong>MSE</strong>，权重 <strong>λ=0.05</strong>；推理时丢弃辅助头，仅保留原始连续控制分支</li><li>事件选择采用<strong>下一事件（next）</strong>策略：搜索视野 K=∞，无未来事件时掩码（mask）该臂的空间监督</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li>使用 <strong>RoboDojo 双臂操作数据集</strong>，覆盖 <strong>9 个任务类别</strong>：BuildTower, DepositCoin, InsertKey, InsertTubes, FastenScrews, PourBallsIntoVase, PlugInCharger, HangMugs, ArrangeLargestNumber（含标准与随机变体）</li><li>每配置评估 <strong>1,350 次闭环 rollout</strong>（Base 为 1,347）；14 个主要配置共约 <strong>18,900 次 primary rollouts</strong></li><li>模型总参数量：Gemma-2B 骨干 + 300M 动作专家 + 528k 训练专用辅助头；所有实验采用 <strong>AdamW</strong>，batch size <strong>256</strong>，在 <strong>60,000 步检查点</strong>评估</li><li>论文未明确提及训练所用 GPU/TPU 类型及数量</li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li><strong>评估环境</strong>：双 6 自由度 <strong>ARX X5</strong> 机械臂，平行夹爪，3 个 RGB 相机（头部和双腕），控制频率 <strong>25 Hz</strong>；10 步流匹配去噪</li><li><strong>主要指标</strong>：<strong>宏任务得分（Task Score, 0–100）</strong> 和 <strong>严格二元成功率（Binary Success Rate, %）</strong>；先按类别内变体平均，再对 9 类等权宏平均</li><li><strong>关键结果</strong>：EventVLA（<strong>G–next–mask</strong>）达到 <strong>31.73</strong> 任务得分和 <strong>23.47%</strong> 成功率；独立重评估为 <strong>32.34</strong> 和 <strong>23.77%</strong>；在 9 类中 7 类超过 Base（29.44 / 22.52%），7 类超过 Fixed–TCP（29.99 / 22.01%）</li><li><strong>消融发现</strong>：事件搜索视野从 50 扩展到 ∞ 使任务得分从 27.80 提升至 31.73；掩码尾部优于固定偏移回退（31.73 vs 31.25）；稳定端点锚定优于起始点（31.73 vs 29.80–30.37）；密集 DINOv2 视觉目标控制降至 19.54 分，显著低于紧凑 3D 坐标监督</li></ul></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.30045/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.29886/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>

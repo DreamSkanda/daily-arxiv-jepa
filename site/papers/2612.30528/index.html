@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning - VLA / World Action Model 每日论文卡</title>
+    <meta name="description" content="研究持续视觉-语言-动作（VLA）学习中的累积技能获取问题：机器人按顺序学习操作任务，每个技能仅有少量演示、不存储历史数据，目标是不仅不遗忘旧技能，还要越学越好（每个新技能建立在已有技能之上） 指出现有模块化持续学习方法把适配器（adapter）当作不可分割的整体：隔离式方法（如 TAIL、CLARE）为每个任务从零训练新适配器，忽略过去知识；混合式方法（如 PPL、DMPEL）只能组合旧模块的固定输出，既无法适配旧知识，活跃模型规模还随任务数增长 主张知识应在隐藏单元层面复用——类比大脑回忆稀疏的神经元印迹并与新经验整合，提出 ReCo（Reactivation and Consolidation）框架" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111827'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='30' font-family='Arial, sans-serif' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var root = document.documentElement;
+        try {
+          var preference = window.localStorage.getItem('color-theme');
+          if (preference !== 'light' && preference !== 'dark') { preference = 'system'; }
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = preference === 'system' ? (prefersDark ? 'dark' : 'light') : preference;
+          root.dataset.theme = theme;
+          root.dataset.themePreference = preference;
+          root.style.colorScheme = theme;
+        } catch (error) {
+          root.dataset.theme = 'light';
+          root.dataset.themePreference = 'system';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../../assets/style.css?v=cc546a9ace" />
+    <script defer src="../../assets/site.js?v=6dd3586935"></script>
+    <script defer src="../../assets/paper.js?v=670fbcf987"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ2KCV5P7B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WZ2KCV5P7B');
+</script>
+  </head>
+  <body class="detail-page" data-paper-id="2612.30528">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="../../" aria-label="返回首页"><span class="brand-mark">VLA<em>/</em>WAM</span><span class="brand-name">每日论文精读</span></a>
+        <div class="masthead-actions">
+          <a class="masthead-back" href="../../">← 全部论文</a>
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换主题" title="切换主题">
+  <span class="theme-toggle-icons" aria-hidden="true">
+    <svg class="theme-toggle-icon theme-toggle-icon-light" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-dark" viewBox="0 0 24 24" fill="none">
+      <path d="M20 15.2A8.1 8.1 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <svg class="theme-toggle-icon theme-toggle-icon-system" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container article-layout">
+      <article class="article">
+        <p class="article-kicker"><strong>论文精读</strong><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="article-title">ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning</h1>
+        <div class="article-links">
+          <a class="pill-link" data-analytics-event="paper_source_click" href="http://arxiv.org/abs/2612.30528" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a>
+<a class="pill-link" data-analytics-event="paper_translation_click" href="https://hjfy.top/arxiv/2612.30528" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a>
+        </div>
+        <p class="article-lead">研究持续视觉-语言-动作（VLA）学习中的累积技能获取问题：机器人按顺序学习操作任务，每个技能仅有少量演示、不存储历史数据，目标是不仅不遗忘旧技能，还要越学越好（每个新技能建立在已有技能之上）</p>
+        <figure class="article-figure">
+  <button class="article-figure-zoom" type="button" data-zoom-src="https://raw.githubusercontent.com/Infinity4B/daily-arxiv-vla/master/site/assets/paper-images/2612.30528.webp" data-zoom-fallback="../../assets/paper-images/thumbs/2612.30528.webp" aria-label="放大查看论文首图">
+    <img src="../../assets/paper-images/thumbs/2612.30528.webp" alt="ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning 论文首图" decoding="async" fetchpriority="high" />
+    <span class="article-figure-hint" aria-hidden="true">点击放大</span>
+  </button>
+</figure>
+        <p class="article-unit">湖南大学</p>
+        <ul class="article-facts"><li>arXiv 2612.30528</li><li>6 节精读</li><li>约 7 分钟</li></ul>
+        <div class="article-sections">
+<section class="article-section" id="section-1">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">01</span>研究单位</h2>
+  <div class="prose"><ul><li><strong>湖南大学</strong></li><li><strong>湖南大学重庆研究院</strong>（部分作者）</li><li>代码开源于 GitHub：HNU-Zlab/ReCo</li></ul></div>
+</section>
+<section class="article-section" id="section-2">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">02</span>论文概述</h2>
+  <div class="prose"><ul><li>研究持续视觉-语言-动作（VLA）学习中的<strong>累积技能获取</strong>问题：机器人按顺序学习操作任务，每个技能仅有少量演示、不存储历史数据，目标是不仅<strong>不遗忘</strong>旧技能，还要<strong>越学越好</strong>（每个新技能建立在已有技能之上）</li><li>指出现有模块化持续学习方法把适配器（adapter）当作<strong>不可分割的整体</strong>：隔离式方法（如 TAIL、CLARE）为每个任务从零训练新适配器，忽略过去知识；混合式方法（如 PPL、DMPEL）只能组合旧模块的固定输出，既无法适配旧知识，活跃模型规模还随任务数增长</li><li>主张知识应在<strong>隐藏单元层面</strong>复用——类比大脑回忆稀疏的神经元印迹并与新经验整合，提出 ReCo（Reactivation and Consolidation）框架</li></ul></div>
+</section>
+<section class="article-section" id="section-3">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">03</span>核心贡献</h2>
+  <div class="prose"><ul><li>提出<strong>累积技能获取</strong>这一新目标，论证持续 VLA 学习需要在隐藏单元粒度（而非整个模块粒度）复用过去知识</li><li>提出 <strong>SER（稀疏印迹再激活）</strong>：通过预算化门控从所有旧适配器与新单元中选择固定预算的单元，并证明该门控是稀疏子集选择的<strong>唯一熵平滑松弛</strong>（命题 1）</li><li>提出 <strong>FAC（保真感知整合）</strong>：以“折叠差距”（folding gap）量化折叠损失，将再激活单元与 New 单元联合训练并忠实整合进标准宽度适配器，必要时对展开模型做知识蒸馏</li><li>在 LIBERO 三个套件上取得所有对比方法中最高的 AUC 且近乎零遗忘：平均 AUC <strong>84.5</strong>，超过最好重放方法的 <strong>71.4</strong>；在相同 <strong>3.16M 参数</strong>适配器下学习新技能优于 CLARE</li><li>部署模型始终为单个标准适配器，推理成本不随任务数增长</li></ul></div>
+</section>
+<section class="article-section" id="section-4">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">04</span>方法描述</h2>
+  <div class="prose"><ul><li><strong>基础架构</strong>：冻结的预训练 VLA 策略（流匹配 flow-based DiT 预测速度场），每个任务的知识存储于一个宽度为 H 的标准适配器，与冻结线性层并行，训练后冻结加入适配器库；执行时由 CLARE 式选择器（自编码器判别器）激活适配器</li><li><strong>SER 四步流程</strong>：</li></ul>
+<p> - 单元池：将所有旧适配器的隐藏单元（技能印迹）与新单元堆叠，做 RMS 尺度校准使其可比</p>
+<p> - 预算化门控：每个候选单元有可训练 logit，sigmoid 门控总和约束为 H，通过共享乘子和可微牛顿步维持预算；温度退火从均匀激活走向精确稀疏选择，单元间形成竞争</p>
+<p> - 留出评分：通过新 readout 构成扩展模型，readout/偏置/新单元在拟合集上训练，logit 仅在留出轨迹上学习（并约束 readout 列范数以防其补偿小门控）</p>
+<p> - 精确折叠：将 TopH 门控选中的单元<strong>精确</strong>折叠为标准适配器（folded model）</p>
+<ul><li><strong>FAC 三步流程</strong>：</li></ul>
+<p> - 折叠差距 κ：折叠前后留出流匹配损失之比（命题 2 给出一阶理论分析，等于被丢弃残差经雅可比的损失）</p>
+<p> - 始终精炼折叠模型（refined model）；当 κ 超过阈值时，额外以扩展模型为教师、从 SER 新单元初始化学生进行蒸馏（distilled model）</p>
+<p> - 替换测试：仅当蒸馏模型损失显著低于精炼模型（ℓ_dist &lt; δ_keep·ℓ_ref）时才部署</p>
+<ul><li><strong>推理</strong>：门控、readout、扩展模型与教师全部丢弃，库中每任务仅存一个标准适配器</li></ul></div>
+</section>
+<section class="article-section" id="section-5">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">05</span>数据集与资源</h2>
+  <div class="prose"><ul><li>数据集：<strong>LIBERO</strong> 基准（LIBERO-Long、LIBERO-Goal、LIBERO-Spatial）的持续学习序列</li><li>模型规模：适配器参数量 <strong>3.16M</strong>（与 CLARE 相同），骨干 VLA 策略全程冻结</li><li>训练资源：可见原文未明确列出 GPU 配置（附录超参数部分被截断）</li><li>代码开源：<strong>https://github.com/HNU-Zlab/ReCo</strong></li></ul></div>
+</section>
+<section class="article-section" id="section-6">
+  <h2 class="article-section-title"><span class="article-section-index" aria-hidden="true">06</span>评估与结果</h2>
+  <div class="prose"><ul><li>评估环境：LIBERO 三套件的持续 VLA 学习基准，对比两类范式——重放历史数据的参考范式（ER、LOTUS、DMPEL、MLR）与无重放的标准范式（SeqFFT、SeqLoRA、PackNet、TAIL、CLARE 等）</li><li>主要指标：<strong>AUC</strong>（成功率曲线下面积，越高越好）、<strong>NBT</strong>（负向后向迁移，衡量遗忘，越低越好）</li><li>关键结果：</li></ul>
+<p> - ReCo 在 LIBERO-Long、-Goal、-Spatial 上均取得<strong>最高 AUC</strong>，且 NBT 接近零（近乎零遗忘）</p>
+<p> - 平均 AUC <strong>84.5</strong>，显著超过最强重放方法的 71.4（如 ER 在 Long/Goal/Spatial 上为 60.5/76.0/77.6）</p>
+<p> - 相比从零训练适配器的隔离式方法，ReCo 证明冻结技能库可以让策略<strong>学习新技能更好</strong>，而不只是保留旧技能</p></div>
+</section>
+        </div>
+        <nav class="paper-nav" aria-label="切换论文"><a class="paper-nav-link paper-nav-prev" rel="prev" href="../../papers/2612.30564/"><span class="paper-nav-label"><kbd>←</kbd> 上一篇</span><span class="paper-nav-title">The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success</span></a><a class="paper-nav-link paper-nav-next" rel="next" href="../../papers/2612.30380/"><span class="paper-nav-label">下一篇 <kbd>→</kbd></span><span class="paper-nav-title">Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models</span></a></nav>
+      </article>
+      <aside class="article-toc" aria-label="本文目录">
+  <p class="article-toc-title">目录</p>
+  <nav><a href="#section-1"><span>01</span>研究单位</a>
+<a href="#section-2"><span>02</span>论文概述</a>
+<a href="#section-3"><span>03</span>核心贡献</a>
+<a href="#section-4"><span>04</span>方法描述</a>
+<a href="#section-5"><span>05</span>数据集与资源</a>
+<a href="#section-6"><span>06</span>评估与结果</a></nav>
+</aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>论文来自 <a href="https://arxiv.org" target="_blank" rel="noopener noreferrer">arXiv.org</a> · 中文精读由大模型生成，可能存在错漏，请以原文为准</p>
+      </div>
+    </footer>
+  </body>
+</html>
