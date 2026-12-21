@@ -1,5 +1,35 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-18 | Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges | http://arxiv.org/abs/2612.31362 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions | http://arxiv.org/abs/2612.31328 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics | http://arxiv.org/abs/2612.31136 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | A scalable architecture for learning economic world models | http://arxiv.org/abs/2612.31123 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Physiological world models need an explicit model of observation | http://arxiv.org/abs/2612.31082 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback | http://arxiv.org/abs/2612.31059 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction | http://arxiv.org/abs/2612.30937 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Res-JEPA: Residual Prediction for Latent World Modeling | http://arxiv.org/abs/2612.30832 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Solis: Streaming Unified World Models for Robotic Interaction | http://arxiv.org/abs/2612.30630 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose | http://arxiv.org/abs/2612.30626 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control | http://arxiv.org/abs/2612.30622 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | ForceWorld: A Force World Simulator with Visual and Force Feedback | http://arxiv.org/abs/2612.30334 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | STANCE: Contact-Routed World Models for Differentiable Humanoid Control | http://arxiv.org/abs/2612.30257 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning | http://arxiv.org/abs/2612.30223 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Dexterous In-Hand Reorientation via Proprioceptive World Action Model | http://arxiv.org/abs/2612.30207 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence | http://arxiv.org/abs/2612.30179 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction | http://arxiv.org/abs/2612.30000 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Masked Video-Action Prediction | http://arxiv.org/abs/2612.29977 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting | http://arxiv.org/abs/2612.29959 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs | http://arxiv.org/abs/2612.29869 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | ForgeLM: a solver-grounded language model for steel frame design | http://arxiv.org/abs/2612.29850 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling | http://arxiv.org/abs/2612.29789 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | JEPath: a world model for first-person navigation | http://arxiv.org/abs/2612.29746 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ | http://arxiv.org/abs/2612.29741 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Generative World Chronology | http://arxiv.org/abs/2612.29737 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving | http://arxiv.org/abs/2612.29704 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Action-coordinate world models for precise control from offline data | http://arxiv.org/abs/2612.29612 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation | http://arxiv.org/abs/2612.29589 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models | http://arxiv.org/abs/2612.29539 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Post-training World Models for Control | http://arxiv.org/abs/2612.29520 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-17 | Self-Sparsifying Representations in Joint-Embedding Predictive Architectures | http://arxiv.org/abs/2612.29447 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-17 | Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring | http://arxiv.org/abs/2612.29444 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-17 | MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning | http://arxiv.org/abs/2612.29441 | <details><summary>展开</summary>待生成</details> |
