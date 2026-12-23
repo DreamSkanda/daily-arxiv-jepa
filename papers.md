@@ -1,5 +1,33 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-22 | EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations | http://arxiv.org/abs/2612.37754 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models | http://arxiv.org/abs/2612.37707 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | VoxWM: A Self-Evolving Voxel World Model | http://arxiv.org/abs/2612.37697 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video | http://arxiv.org/abs/2612.37691 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping | http://arxiv.org/abs/2612.37619 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model | http://arxiv.org/abs/2612.37544 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Roll-JEPA: Compressing the World Without Losing Control | http://arxiv.org/abs/2612.37438 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | When World Models Stall: Execution-Conditioned Planning in Latent Space | http://arxiv.org/abs/2612.37206 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | RGBMimic: Direct Humanoid Control from Monocular RGB Video | http://arxiv.org/abs/2612.37182 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | JEPA Dots 2: Toward General Physical Intelligence | http://arxiv.org/abs/2612.36972 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction | http://arxiv.org/abs/2612.36783 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Mira-Action: Canonical Visual Action Maps for Robotic World Models | http://arxiv.org/abs/2612.36781 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Certified Directional Re-Screening for Real-Time Planning With Learned World Models | http://arxiv.org/abs/2612.36767 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Learning a Spatial Memory Codec for Video World Models | http://arxiv.org/abs/2612.36761 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models | http://arxiv.org/abs/2612.36753 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Not All Rollouts Teach: Contrast and Consensus in Online RL for Video World Models | http://arxiv.org/abs/2612.36557 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | State-Readout Decoupling for Latent World Models | http://arxiv.org/abs/2612.36436 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Does One Prompt Represent a Physical Scenario? Physics Evaluation through Prompt Sets | http://arxiv.org/abs/2612.36424 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Code as Memory: Succinct World Modeling for Long-Horizon Video Generation | http://arxiv.org/abs/2612.36366 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes | http://arxiv.org/abs/2612.36031 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models | http://arxiv.org/abs/2612.36025 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | Deconstructing Time-Series Foundation Model: From Architecture to Attribution | http://arxiv.org/abs/2612.35789 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | Image-Space Physical Problem Solving | http://arxiv.org/abs/2612.35777 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | The Pygmalion Problem in Video Generation Models | http://arxiv.org/abs/2612.35704 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | W$^4$Mem: Relevance, Reliability, and Timing for Long-Horizon Video World Memory | http://arxiv.org/abs/2612.35621 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | Scaling Reinforcement Learning in World Models for Generalist Embodied Agents | http://arxiv.org/abs/2612.35592 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting | http://arxiv.org/abs/2612.37399 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-20 | Rethinking World Models: Turning Intermediate Results into Premises | http://arxiv.org/abs/2612.35533 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-21 | Atlas: Persistent Spatial Memory for Map-Grounded World Generation | http://arxiv.org/abs/2612.35528 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-21 | TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models | http://arxiv.org/abs/2612.35525 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-21 | States Before Pixels: Large-scale Text-to-Video Generation in Representation Space | http://arxiv.org/abs/2612.35523 | <details><summary>展开</summary>待生成</details> |
