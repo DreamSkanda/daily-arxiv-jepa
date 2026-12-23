@@ -1,5 +1,32 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-22 | Ordered Action Transport for Generative Robot Policies | http://arxiv.org/abs/2612.37738 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh | http://arxiv.org/abs/2612.37657 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent | http://arxiv.org/abs/2612.37610 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction | http://arxiv.org/abs/2612.37531 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Learning to Generalize across Visual Domains for Vision-Language-Action Models | http://arxiv.org/abs/2612.37227 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification | http://arxiv.org/abs/2612.37219 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning | http://arxiv.org/abs/2612.37085 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Parallelizing Flows for One-Pass Action Generation | http://arxiv.org/abs/2612.37079 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models | http://arxiv.org/abs/2612.36925 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation | http://arxiv.org/abs/2612.36909 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur | http://arxiv.org/abs/2612.36837 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction | http://arxiv.org/abs/2612.36783 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models | http://arxiv.org/abs/2612.36753 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation | http://arxiv.org/abs/2612.36576 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models | http://arxiv.org/abs/2612.36454 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations | http://arxiv.org/abs/2612.36440 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs | http://arxiv.org/abs/2612.36361 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models | http://arxiv.org/abs/2612.36341 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | 4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation | http://arxiv.org/abs/2612.36281 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models | http://arxiv.org/abs/2612.36206 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs | http://arxiv.org/abs/2612.36166 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own | http://arxiv.org/abs/2612.36163 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting | http://arxiv.org/abs/2612.36153 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge | http://arxiv.org/abs/2612.35965 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial | http://arxiv.org/abs/2612.35884 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs | http://arxiv.org/abs/2612.35707 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-21 | Scaling Reinforcement Learning in World Models for Generalist Embodied Agents | http://arxiv.org/abs/2612.35592 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-21 | CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models | http://arxiv.org/abs/2612.35237 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-21 | DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision | http://arxiv.org/abs/2612.35193 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-21 | When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models | http://arxiv.org/abs/2612.35168 | <details><summary>展开</summary>待生成</details> |
