@@ -1,5 +1,34 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-23 | MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula | http://arxiv.org/abs/2612.39768 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | SolarWM-Lite: Less Is More for Interactive World Models | http://arxiv.org/abs/2612.39765 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State | http://arxiv.org/abs/2612.39669 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | The Geometry of Action-Induced Change in World Models | http://arxiv.org/abs/2612.39633 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | WorldVerse: Any Views To Compose, One World To Traverse | http://arxiv.org/abs/2612.39578 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation | http://arxiv.org/abs/2612.39492 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch | http://arxiv.org/abs/2612.39384 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation | http://arxiv.org/abs/2612.39328 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | MV-JEPA: A World Model for Planning across Observation Conditions | http://arxiv.org/abs/2612.39254 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models | http://arxiv.org/abs/2612.39173 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos | http://arxiv.org/abs/2612.39166 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control | http://arxiv.org/abs/2612.39159 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking | http://arxiv.org/abs/2612.39117 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render | http://arxiv.org/abs/2612.39090 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics | http://arxiv.org/abs/2612.38998 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow | http://arxiv.org/abs/2612.38982 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Fine-Tuning World Models Without Losing Their Sense of External Forces | http://arxiv.org/abs/2612.38820 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation | http://arxiv.org/abs/2612.38689 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation | http://arxiv.org/abs/2612.38688 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | ERP-JEPA: A Latent World Model for Planning in Enterprise Software | http://arxiv.org/abs/2612.38630 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center | http://arxiv.org/abs/2612.38557 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction | http://arxiv.org/abs/2612.38546 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation | http://arxiv.org/abs/2612.38307 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model | http://arxiv.org/abs/2612.38306 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | http://arxiv.org/abs/2612.37969 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras | http://arxiv.org/abs/2612.37926 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Spectral Latent World Models for Cadence-Flexible Planning | http://arxiv.org/abs/2612.37900 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model | http://arxiv.org/abs/2612.37847 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate | http://arxiv.org/abs/2612.37772 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-22 | EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations | http://arxiv.org/abs/2612.37754 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-22 | Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models | http://arxiv.org/abs/2612.37707 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-22 | VoxWM: A Self-Evolving Voxel World Model | http://arxiv.org/abs/2612.37697 | <details><summary>展开</summary>待生成</details> |
