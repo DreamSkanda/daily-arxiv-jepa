@@ -1,5 +1,16 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-23 | Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks | http://arxiv.org/abs/2612.39582 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents | http://arxiv.org/abs/2612.39252 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking | http://arxiv.org/abs/2612.39048 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow | http://arxiv.org/abs/2612.38982 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation | http://arxiv.org/abs/2612.38688 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning | http://arxiv.org/abs/2612.38580 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving | http://arxiv.org/abs/2612.38559 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency | http://arxiv.org/abs/2612.38437 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation | http://arxiv.org/abs/2612.38396 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation | http://arxiv.org/abs/2612.38369 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-22 | WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models | http://arxiv.org/abs/2612.38068 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-22 | Ordered Action Transport for Generative Robot Policies | http://arxiv.org/abs/2612.37738 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-22 | PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh | http://arxiv.org/abs/2612.37657 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-22 | Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent | http://arxiv.org/abs/2612.37610 | <details><summary>展开</summary>待生成</details> |
