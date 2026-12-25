@@ -1,5 +1,31 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-24 | WorldShop: Training-Free Scene Editing for Interactive World Models | http://arxiv.org/abs/2612.41455 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Motion World Models for Robot Control | http://arxiv.org/abs/2612.41448 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Strongly Language-Centric Causal World Models | http://arxiv.org/abs/2612.41447 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Learning to Trade Efficiently with Financial World Models | http://arxiv.org/abs/2612.41421 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents | http://arxiv.org/abs/2612.41331 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs | http://arxiv.org/abs/2612.41268 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model | http://arxiv.org/abs/2612.41259 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Spatial World Model: Spatially Structured Latent Dynamics and Planning | http://arxiv.org/abs/2612.41156 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | H&E Meets IHC: A Registered Breast Cancer Dataset and Correspondence-Guided Multi-Stain Learning | http://arxiv.org/abs/2612.41145 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | World2Code: Rethinking the Role of Video Diffusion in Code World Models | http://arxiv.org/abs/2612.41084 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents | http://arxiv.org/abs/2612.41074 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models | http://arxiv.org/abs/2612.41052 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation | http://arxiv.org/abs/2612.40948 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Applications of world models in autonomous driving | http://arxiv.org/abs/2612.40879 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | WorldPACE: Physically Aligned Post-Training for Reliable World Modeling | http://arxiv.org/abs/2612.40834 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | http://arxiv.org/abs/2612.40796 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning | http://arxiv.org/abs/2612.40732 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model | http://arxiv.org/abs/2612.40652 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | GRAM: Geometric Relational Action Model for Robotic Manipulation | http://arxiv.org/abs/2612.40603 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | JASPER: Joint Action-State Prediction with Embedding Regularization | http://arxiv.org/abs/2612.40588 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems | http://arxiv.org/abs/2612.40380 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture | http://arxiv.org/abs/2612.40207 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB | http://arxiv.org/abs/2612.40194 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking | http://arxiv.org/abs/2612.40159 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | MemAnchor: Memory-Anchored Denoising for Video World Models | http://arxiv.org/abs/2612.40151 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller | http://arxiv.org/abs/2612.39819 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-23 | MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula | http://arxiv.org/abs/2612.39768 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-23 | SolarWM-Lite: Less Is More for Interactive World Models | http://arxiv.org/abs/2612.39765 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-23 | TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State | http://arxiv.org/abs/2612.39669 | <details><summary>展开</summary>待生成</details> |
