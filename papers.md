@@ -1,5 +1,53 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-28 | MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes | http://arxiv.org/abs/2612.45358 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models | http://arxiv.org/abs/2612.45303 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving | http://arxiv.org/abs/2612.45081 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | Gamification Is All You Need | http://arxiv.org/abs/2612.45075 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | Learning to Drive from the Future, Planning Trajectories in One Forward Pass | http://arxiv.org/abs/2612.45006 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | The Shipwrecked Sailor's Challenge: 15 Questions that Spatial Mapping Theories Should Support | http://arxiv.org/abs/2612.44923 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents | http://arxiv.org/abs/2612.44851 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation | http://arxiv.org/abs/2612.44685 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | When Do World Models Get "What If" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE | http://arxiv.org/abs/2612.44547 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | FAME: Factorized Astronomical Multimodal Embeddings | http://arxiv.org/abs/2612.44525 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback | http://arxiv.org/abs/2612.44518 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence | http://arxiv.org/abs/2612.44398 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search | http://arxiv.org/abs/2612.44292 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | Harnessing General Foundation Models as World Models | http://arxiv.org/abs/2612.44233 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It | http://arxiv.org/abs/2612.44217 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports | http://arxiv.org/abs/2612.44194 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | TabJEPA: Learning Whom to Match for Synthetic Tabular Generation | http://arxiv.org/abs/2612.44082 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | Does Representation Alignment Make Video Diffusion Models Understand Intuitive Physics Better? | http://arxiv.org/abs/2612.44044 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-27 | DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation | http://arxiv.org/abs/2612.43888 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-27 | Do Physical World Models Get Interventions Right? Exact Counterfactual Tests in Fission and Fusion | http://arxiv.org/abs/2612.43794 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-27 | Relay Forcing: Real-Time Streaming Video Generation at 1.58 NFE | http://arxiv.org/abs/2612.43772 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-27 | VILM: Voxel-Indexed Latent Memory for Video World Models | http://arxiv.org/abs/2612.43557 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-27 | Ananke-WorldModel via Contractive 4D Lorentz Dynamics | http://arxiv.org/abs/2612.43483 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-27 | DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling | http://arxiv.org/abs/2612.43260 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-26 | PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling | http://arxiv.org/abs/2612.42818 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-26 | POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation | http://arxiv.org/abs/2612.42774 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-26 | When Can Local Planning Replace Search in World Models? | http://arxiv.org/abs/2612.42714 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-26 | World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics | http://arxiv.org/abs/2612.42651 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-26 | CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound | http://arxiv.org/abs/2612.42631 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-26 | Tunnel Room: Probing What JEPA World Models Preserve | http://arxiv.org/abs/2612.42557 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-26 | Rank-JEPA: Relative Action Scoring with Latent Prediction Differences | http://arxiv.org/abs/2612.42507 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | A Lyapunov-Based World Model Approach for Tracking-Aware Sensing-Assisted Vehicular Communication Under Random Traffic | http://arxiv.org/abs/2612.42367 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | Palm-JEPA: Structurally Anchored Joint-Embedding Predictive Architecture for Domain-Robust Palmprint Recognition | http://arxiv.org/abs/2612.42200 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | DSSF: Robust Latent State Construction for JEPA-Based Visual Planning | http://arxiv.org/abs/2612.42044 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models | http://arxiv.org/abs/2612.42000 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting | http://arxiv.org/abs/2612.41937 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement | http://arxiv.org/abs/2612.41909 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback | http://arxiv.org/abs/2612.41867 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion | http://arxiv.org/abs/2612.41851 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning | http://arxiv.org/abs/2612.41830 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids | http://arxiv.org/abs/2612.41737 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | Do We Really Need Video Pretraining for Learning Latent Actions? | http://arxiv.org/abs/2612.41733 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures | http://arxiv.org/abs/2612.41656 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-25 | 3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics | http://arxiv.org/abs/2612.41623 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Back to State: Explicit Physical State World Models for Continuous Control | http://arxiv.org/abs/2612.41525 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | The Laboratory as a World Model: An Agentic Physical AI Platform for Science | http://arxiv.org/abs/2612.43759 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Perceive, Remember, Respond: Towards Interactive Streaming Video Generation | http://arxiv.org/abs/2612.43209 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | CounterPhys: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning | http://arxiv.org/abs/2612.43170 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-24 | WorldShop: Training-Free Scene Editing for Interactive World Models | http://arxiv.org/abs/2612.41455 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-24 | Motion World Models for Robot Control | http://arxiv.org/abs/2612.41448 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-24 | Strongly Language-Centric Causal World Models | http://arxiv.org/abs/2612.41447 | <details><summary>展开</summary>待生成</details> |
