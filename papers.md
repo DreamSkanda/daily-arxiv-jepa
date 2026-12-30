@@ -1,5 +1,32 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-29 | WorldBind: Surfel-Anchored Memory for Persistent World Generation | http://arxiv.org/abs/2612.47186 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | PixelWorld: Physically Consistent Video Generation with Pixel Programming | http://arxiv.org/abs/2612.47147 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State | http://arxiv.org/abs/2612.47118 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | MixWorld: Sim-and-Real Co-Training for Robotic World Models | http://arxiv.org/abs/2612.47093 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | Discovering Efficient Formulas from Code World Models | http://arxiv.org/abs/2612.47064 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | On JEPA Isotropy | http://arxiv.org/abs/2612.47036 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | CompWorld: Compositional Action Control for Video World Models | http://arxiv.org/abs/2612.46951 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | Neural Network Programming Across Architectures and Modalities | http://arxiv.org/abs/2612.46933 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models | http://arxiv.org/abs/2612.46760 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling | http://arxiv.org/abs/2612.46670 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds | http://arxiv.org/abs/2612.46643 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving | http://arxiv.org/abs/2612.46525 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results | http://arxiv.org/abs/2612.46500 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | More Information Can Worsen Alignment in Spectral JEPAs | http://arxiv.org/abs/2612.46358 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | Cross-Patient Concept Views for Surgical Vision Encode | http://arxiv.org/abs/2612.46327 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models | http://arxiv.org/abs/2612.46309 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications | http://arxiv.org/abs/2612.46224 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft | http://arxiv.org/abs/2612.46165 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving | http://arxiv.org/abs/2612.46121 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | vNeuro: Foundation for EEG Vision Models | http://arxiv.org/abs/2612.46051 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation | http://arxiv.org/abs/2612.46047 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | World Models as Version Spaces: Safe Tool Use under Hidden Rules | http://arxiv.org/abs/2612.45800 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models | http://arxiv.org/abs/2612.45727 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | From Goal Competence to Predictive World Models in POMDPs | http://arxiv.org/abs/2612.45693 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL | http://arxiv.org/abs/2612.45543 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance | http://arxiv.org/abs/2612.45474 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-28 | GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction | http://arxiv.org/abs/2612.45408 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-28 | MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes | http://arxiv.org/abs/2612.45358 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-28 | Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models | http://arxiv.org/abs/2612.45303 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-28 | ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving | http://arxiv.org/abs/2612.45081 | <details><summary>展开</summary>待生成</details> |
