@@ -1,5 +1,24 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-30 | QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning | http://arxiv.org/abs/2612.49114 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation | http://arxiv.org/abs/2612.48815 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling | http://arxiv.org/abs/2612.48805 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy | http://arxiv.org/abs/2612.48739 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling | http://arxiv.org/abs/2612.48626 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed | http://arxiv.org/abs/2612.48619 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models | http://arxiv.org/abs/2612.48468 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Successor Targets for Representation Alignment in Decoder-Free World Models | http://arxiv.org/abs/2612.48464 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Look Back, Look Ahead: Learning When to Prepare and Respond in Streaming Video | http://arxiv.org/abs/2612.48414 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Test-Time Morphology Adaptation for Shared Model-Based Control | http://arxiv.org/abs/2612.48252 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | CodeDrive: An Agentic Code World Model for Autonomous Driving | http://arxiv.org/abs/2612.48247 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | ESD: Beyond Data and Model Scaling for Embodied Self-Driving | http://arxiv.org/abs/2612.48132 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models | http://arxiv.org/abs/2612.48061 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Rethinking 4D Occupancy Forecasting as Structured Scene Evolution | http://arxiv.org/abs/2612.47956 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation | http://arxiv.org/abs/2612.47654 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Learning the dynamics of clinical trajectories during hospitalization | http://arxiv.org/abs/2612.47620 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models | http://arxiv.org/abs/2612.47561 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO | http://arxiv.org/abs/2612.47436 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-29 | Outcome Testing and Grounding for Action-Conditioned Video World Models | http://arxiv.org/abs/2612.47408 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-29 | WorldBind: Surfel-Anchored Memory for Persistent World Generation | http://arxiv.org/abs/2612.47186 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-29 | PixelWorld: Physically Consistent Video Generation with Pixel Programming | http://arxiv.org/abs/2612.47147 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-29 | PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State | http://arxiv.org/abs/2612.47118 | <details><summary>展开</summary>待生成</details> |
