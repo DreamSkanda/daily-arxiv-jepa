@@ -1,5 +1,20 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-31 | WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene | http://arxiv.org/abs/2612.51197 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models | http://arxiv.org/abs/2612.51122 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | Modeling Longitudinal Patient States with an EHR World Model | http://arxiv.org/abs/2612.51114 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms | http://arxiv.org/abs/2612.51061 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | When Does Prediction Help Planning? A Survey of World Models for Language Agents | http://arxiv.org/abs/2612.51004 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | Reversed Action Effects in Driving World Models | http://arxiv.org/abs/2612.50937 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | NYU-FrodoBots-27K: A Large-Scale Dataset and Benchmark for Critical Events in Sidewalk Navigation | http://arxiv.org/abs/2612.50803 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies | http://arxiv.org/abs/2612.50734 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | Ontology World Models | http://arxiv.org/abs/2612.50332 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | OROS-3D: Adapting a Forest Foundation Model to Sparse Airborne LiDAR on Steep Terrain | http://arxiv.org/abs/2612.50326 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources | http://arxiv.org/abs/2612.50135 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models | http://arxiv.org/abs/2612.49893 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-31 | FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning | http://arxiv.org/abs/2612.49636 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control | http://arxiv.org/abs/2612.49308 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-30 | Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA | http://arxiv.org/abs/2612.49238 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-30 | QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning | http://arxiv.org/abs/2612.49114 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-30 | Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation | http://arxiv.org/abs/2612.48815 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-30 | Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling | http://arxiv.org/abs/2612.48805 | <details><summary>展开</summary>待生成</details> |
